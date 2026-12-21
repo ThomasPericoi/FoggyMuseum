@@ -8,6 +8,8 @@ export const normalize = (value) =>
     .trim();
 
 /* Paris-time calendar helpers keep daily challenges aligned across time zones. */
+export const DAILY_START_DATE = "2026-12-21";
+
 export function validDate(date) {
   return (
     /^\d{4}-\d{2}-\d{2}$/.test(date) &&
@@ -40,12 +42,12 @@ export function nextDailyTime(now = Date.now()) {
 }
 export function exhibitionNumber(date) {
   return (
-    Math.floor((Date.parse(date) - Date.parse("2026-12-20")) / 86400000) + 1
+    Math.floor((Date.parse(date) - Date.parse(DAILY_START_DATE)) / 86400000) + 1
   );
 }
 
 /* Pure game rules: these functions don't read from the DOM or browser storage. */
-export function dailyPainting(rotation, date, startDate = "2026-12-21") {
+export function dailyPainting(rotation, date, startDate = DAILY_START_DATE) {
   const day = Math.floor((Date.parse(date) - Date.parse(startDate)) / 86400000);
   // Normalize negative offsets too, so historical challenge links still rotate.
   return rotation[

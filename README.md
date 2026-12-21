@@ -28,7 +28,7 @@ Open http://localhost:8080. No install, build, backend or API keys. Use an HTTP 
 - `js/game.js`: pure rules, search and Paris-time daily selection.
 - `js/app.js`: UI, image handling, persistence and sharing.
 - `data/paintings.json`: catalogue, source links, rights, descriptions and aliases.
-- `data/daily.json`: a single rotation of 60 artworks. Exhibition 1 is 20 December 2026.
+- `data/daily.json`: a single rotation of 90 artworks. Exhibition 1 is 21 December 2026.
 - `assets/paintings/`: locally bundled reproductions; no external runtime requests.
 
 The implementation follows the sibling LyricsGuessr’s static HTML/CSS/JavaScript module architecture and date-based daily links. That project is unchanged.

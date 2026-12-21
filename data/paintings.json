@@ -1,12 +1,57 @@
 [
   {
+    "id": "almond-blossom",
+    "shareId": "P9L9EK",
+    "title": "Almond Blossom",
+    "aliases": [
+      "Amandier en fleurs",
+      "Almond Blossoms",
+      "Amandelbloesem"
+    ],
+    "artist": "Vincent van Gogh",
+    "date": "1890",
+    "movement": "Post-Impressionism",
+    "difficulty": "Medium",
+    "collection": "Van Gogh Museum, Amsterdam",
+    "description": "Flowering branches spread across a blue sky in a painting celebrating the birth of Van Gogh’s nephew.",
+    "image": "assets/paintings/vincent-van-gogh_almond-blossom.jpg",
+    "source": "https://en.wikipedia.org/wiki/Almond_Blossoms",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Vincent van Gogh / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "ambassadors",
+    "shareId": "IO7E3V",
+    "title": "The Ambassadors",
+    "aliases": [
+      "Les Ambassadeurs",
+      "Jean de Dinteville and Georges de Selve"
+    ],
+    "artist": "Hans Holbein the Younger",
+    "date": "1533",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "National Gallery, London",
+    "description": "Two men stand beside scientific instruments and luxurious objects, while a distorted skull crosses the foreground.",
+    "image": "assets/paintings/hans-holbein-the-younger_the-ambassadors.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Holbein_Ambassadors.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Hans Holbein the Younger / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
     "id": "american-gothic",
     "shareId": "WYW8H4",
     "title": "American Gothic",
     "aliases": [],
     "artist": "Grant Wood",
     "date": "1930",
-    "movement": "American Regionalism",
+    "movement": "Realism",
     "difficulty": "Medium",
     "collection": "Art Institute of Chicago",
     "description": "A farmer and his daughter stand before a Gothic-windowed house in an exacting, enigmatic portrait of rural America.",
@@ -16,16 +61,20 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Grant Wood / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "anatomy-lesson",
     "shareId": "QX9ER2",
     "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
-    "aliases": ["La Leçon d’anatomie du docteur Tulp"],
+    "aliases": [
+      "La Leçon d’anatomie du docteur Tulp",
+      "The Anatomy Lesson",
+      "De anatomische les van Dr. Nicolaes Tulp"
+    ],
     "artist": "Rembrandt van Rijn",
     "date": "1632",
-    "movement": "Dutch Golden Age painting",
+    "movement": "Baroque",
     "difficulty": "Hard",
     "collection": "Mauritshuis, The Hague",
     "description": "Dr. Tulp demonstrates the structures of a forearm to a group of observers. Rembrandt transforms a professional group portrait into a concentrated scene of instruction.",
@@ -35,16 +84,20 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Rembrandt van Rijn / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "arnolfini",
     "shareId": "CWGZ4H",
     "title": "Arnolfini Portrait",
-    "aliases": ["The Arnolfini Wedding"],
+    "aliases": [
+      "The Arnolfini Wedding",
+      "The Arnolfini Marriage",
+      "The Arnolfini Double Portrait"
+    ],
     "artist": "Jan van Eyck",
     "date": "1434",
-    "movement": "Early Netherlandish painting",
+    "movement": "Renaissance",
     "difficulty": "Hard",
     "collection": "National Gallery, London",
     "description": "Two figures stand in a richly furnished interior. A small convex mirror reflects the room from another angle, revealing figures at the doorway.",
@@ -54,7 +107,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jan van Eyck / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "automat",
@@ -63,7 +116,7 @@
     "aliases": [],
     "artist": "Edward Hopper",
     "date": "1927",
-    "movement": "American Realism",
+    "movement": "Realism",
     "difficulty": "Hard",
     "collection": "Des Moines Art Center",
     "description": "A solitary woman sits with a cup in an automat restaurant. The dark window and repeated lights deepen the quiet separation between her and the city.",
@@ -73,13 +126,15 @@
     "license": "Public domain (US)",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Automat-edward-hopper-1927.jpg#Licensing",
     "imageCredit": "Edward Hopper / Wikimedia Commons",
-    "rights": "Public domain in the United States (published in 1927); Commons tags PD-Art / PD-old-auto-expired, deathyear 1967. Protection may differ by country."
+    "rights": "Public domain in the United States; protection may remain in other jurisdictions, including countries applying a life-plus-70 term without a shorter-term exception."
   },
   {
     "id": "bal-moulin",
     "shareId": "3468A6",
     "title": "Bal du moulin de la Galette",
-    "aliases": [],
+    "aliases": [
+      "Dance at Le Moulin de la Galette"
+    ],
     "artist": "Pierre-Auguste Renoir",
     "date": "1876",
     "movement": "Impressionism",
@@ -92,13 +147,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Pierre-Auguste Renoir / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "ballet-class",
     "shareId": "ZQVCDW",
     "title": "The Ballet Class",
-    "aliases": ["La Classe de danse"],
+    "aliases": [
+      "La Classe de danse",
+      "The Dance Class"
+    ],
     "artist": "Edgar Degas",
     "date": "1874–1876",
     "movement": "Impressionism",
@@ -111,13 +169,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Edgar Degas / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "bandaged-ear",
     "shareId": "K7AXVZ",
     "title": "Self-Portrait with Bandaged Ear",
-    "aliases": ["Autoportrait à l’oreille bandée"],
+    "aliases": [
+      "Autoportrait à l’oreille bandée"
+    ],
     "artist": "Vincent van Gogh",
     "date": "1889",
     "movement": "Post-Impressionism",
@@ -130,13 +190,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Vincent van Gogh / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "bedroom",
     "shareId": "TBUXFG",
     "title": "Bedroom in Arles",
-    "aliases": ["The Bedroom"],
+    "aliases": [
+      "The Bedroom",
+      "De slaapkamer"
+    ],
     "artist": "Vincent van Gogh",
     "date": "1888",
     "movement": "Post-Impressionism",
@@ -149,16 +212,18 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Vincent van Gogh / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "birth-venus",
     "shareId": "PDW9ZQ",
     "title": "The Birth of Venus",
-    "aliases": [],
+    "aliases": [
+      "La nascita di Venere"
+    ],
     "artist": "Sandro Botticelli",
     "date": "c. 1484–1486",
-    "movement": "Early Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Easy",
     "collection": "Uffizi Galleries, Florence",
     "description": "Botticelli imagines the goddess arriving at the shore, combining classical mythology with the graceful line of the Florentine Renaissance.",
@@ -168,13 +233,38 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Sandro Botticelli / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "black-square",
+    "shareId": "N7H6GT",
+    "title": "Black Square",
+    "aliases": [
+      "Carré noir",
+      "Black Suprematist Square",
+      "Чёрный квадрат"
+    ],
+    "artist": "Kazimir Malevich",
+    "date": "1915",
+    "movement": "Abstract art",
+    "difficulty": "Easy",
+    "collection": "Tretyakov Gallery, Moscow",
+    "description": "A black quadrilateral on a white ground reduces painting to a radical arrangement of elementary forms.",
+    "image": "assets/paintings/kazimir-malevich_black-square.jpg",
+    "source": "https://en.wikipedia.org/wiki/Black_Square_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Malevich.black-square.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Kazimir Malevich / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "boating-party",
     "shareId": "MUE6VJ",
     "title": "Luncheon of the Boating Party",
-    "aliases": ["Le Déjeuner des canotiers"],
+    "aliases": [
+      "Le Déjeuner des canotiers"
+    ],
     "artist": "Pierre-Auguste Renoir",
     "date": "1880–1881",
     "movement": "Impressionism",
@@ -187,13 +277,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Pierre-Auguste Renoir / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "cafe-terrace",
     "shareId": "EKT467",
     "title": "Café Terrace at Night",
-    "aliases": ["Terrasse du café le soir"],
+    "aliases": [
+      "Terrasse du café le soir",
+      "The Café Terrace on the Place du Forum"
+    ],
     "artist": "Vincent van Gogh",
     "date": "1888",
     "movement": "Post-Impressionism",
@@ -206,13 +299,38 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Vincent van Gogh / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "calling-saint-matthew",
+    "shareId": "393L6M",
+    "title": "The Calling of Saint Matthew",
+    "aliases": [
+      "La Vocation de saint Matthieu",
+      "The Calling of St Matthew",
+      "Vocazione di san Matteo"
+    ],
+    "artist": "Caravaggio",
+    "date": "1599–1600",
+    "movement": "Baroque",
+    "difficulty": "Hard",
+    "collection": "San Luigi dei Francesi, Rome",
+    "description": "A shaft of light crosses a dark room as Christ calls Matthew away from his companions.",
+    "image": "assets/paintings/caravaggio_the-calling-of-saint-matthew.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Calling_of_Saint_Matthew.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Caravaggio / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "card-players",
     "shareId": "6ZW2Z7",
     "title": "The Card Players",
-    "aliases": ["Les Joueurs de cartes"],
+    "aliases": [
+      "Les Joueurs de cartes"
+    ],
     "artist": "Paul Cézanne",
     "date": "c. 1894–1895",
     "movement": "Post-Impressionism",
@@ -225,13 +343,17 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Paul Cézanne / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "cardsharp",
     "shareId": "6HSD78",
     "title": "The Card Sharp with the Ace of Diamonds",
-    "aliases": ["Le Tricheur à l’as de carreau", "Le Tricheur"],
+    "aliases": [
+      "Le Tricheur à l’as de carreau",
+      "Le Tricheur",
+      "The Cheat with the Ace of Diamonds"
+    ],
     "artist": "Georges de La Tour",
     "date": "c. 1636–1638",
     "movement": "Baroque",
@@ -244,13 +366,59 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Georges de La Tour / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "carnation-lily-lily-rose",
+    "shareId": "KPUURY",
+    "title": "Carnation, Lily, Lily, Rose",
+    "aliases": [
+      "Carnation, Lily, Lily and Rose"
+    ],
+    "artist": "John Singer Sargent",
+    "date": "1885–1886",
+    "movement": "Impressionism",
+    "difficulty": "Hard",
+    "collection": "Tate Britain, London",
+    "description": "Two children light paper lanterns among flowers in a garden at dusk, capturing the fleeting balance of natural and artificial light.",
+    "image": "assets/paintings/john-singer-sargent_carnation-lily-lily-rose.jpg",
+    "source": "https://en.wikipedia.org/wiki/Carnation,_Lily,_Lily,_Rose",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Sargent_Carnation_Lily_Lily_Rose.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "John Singer Sargent / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "composition-red-blue-yellow",
+    "shareId": "7XXMAM",
+    "title": "Composition with Red, Blue and Yellow",
+    "aliases": [
+      "Composition II in Red, Blue, and Yellow",
+      "Compositie met rood, blauw en geel",
+      "Composition avec rouge, bleu et jaune"
+    ],
+    "artist": "Piet Mondrian",
+    "date": "1930",
+    "movement": "Abstract art",
+    "difficulty": "Easy",
+    "collection": "Kunsthaus Zürich, Zurich",
+    "description": "Black horizontal and vertical lines divide the canvas into white areas and blocks of primary colour.",
+    "image": "assets/paintings/piet-mondrian_composition-with-red-blue-and-yellow.jpg",
+    "source": "https://en.wikipedia.org/wiki/Composition_with_Red_Blue_and_Yellow",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Piet Mondrian / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "composition-vii",
     "shareId": "9KSKCR",
     "title": "Composition VII",
-    "aliases": ["Composition 7"],
+    "aliases": [
+      "Composition 7"
+    ],
     "artist": "Wassily Kandinsky",
     "date": "1913",
     "movement": "Abstract art",
@@ -263,13 +431,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Wassily Kandinsky / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "coronation-napoleon",
     "shareId": "WCDBAT",
     "title": "The Coronation of Napoleon",
-    "aliases": ["Le Sacre de Napoléon"],
+    "aliases": [
+      "Le Sacre de Napoléon"
+    ],
     "artist": "Jacques-Louis David",
     "date": "1805–1807",
     "movement": "Neoclassicism",
@@ -282,16 +452,39 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jacques-Louis David / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "cradle",
+    "shareId": "VK73OZ",
+    "title": "The Cradle",
+    "aliases": [
+      "Le Berceau"
+    ],
+    "artist": "Berthe Morisot",
+    "date": "1872",
+    "movement": "Impressionism",
+    "difficulty": "Hard",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "A mother watches her sleeping child through a translucent veil in an intimate domestic scene.",
+    "image": "assets/paintings/berthe-morisot_the-cradle.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Cradle_(Morisot)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Le_Berceau_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Berthe Morisot / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "creation-adam",
     "shareId": "G5RRXK",
     "title": "The Creation of Adam",
-    "aliases": [],
+    "aliases": [
+      "Creazione di Adamo"
+    ],
     "artist": "Michelangelo",
     "date": "c. 1508–1512",
-    "movement": "High Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Easy",
     "collection": "Sistine Chapel, Vatican City",
     "description": "Part of the Sistine Chapel ceiling, this fresco depicts God reaching towards Adam. The almost-touching hands concentrate the scene into a single gesture.",
@@ -301,13 +494,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Michelangelo / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "death-marat",
     "shareId": "DSSAGN",
     "title": "The Death of Marat",
-    "aliases": [],
+    "aliases": [
+      "La Mort de Marat"
+    ],
     "artist": "Jacques-Louis David",
     "date": "1793",
     "movement": "Neoclassicism",
@@ -320,16 +515,39 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jacques-Louis David / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "death-sardanapalus",
+    "shareId": "I3HC5B",
+    "title": "The Death of Sardanapalus",
+    "aliases": [
+      "La Mort de Sardanapale"
+    ],
+    "artist": "Eugène Delacroix",
+    "date": "1827",
+    "movement": "Romanticism",
+    "difficulty": "Hard",
+    "collection": "Musée du Louvre, Paris",
+    "description": "A reclining ruler presides over a chaotic scene of destruction, rendered in rich colour and sweeping movement.",
+    "image": "assets/paintings/eugene-delacroix_the-death-of-sardanapalus.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Death_of_Sardanapalus",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_Mort_de_Sardanapale.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Eugène Delacroix / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "dogs-poker",
     "shareId": "529K5U",
     "title": "A Friend in Need",
-    "aliases": ["Dogs Playing Poker"],
+    "aliases": [
+      "Dogs Playing Poker"
+    ],
     "artist": "Cassius Marcellus Coolidge",
     "date": "1903",
-    "movement": "American genre painting",
+    "movement": "Realism",
     "difficulty": "Medium",
     "collection": "Private collection",
     "description": "Dogs gather around a poker table, with a discreet exchange of cards beneath it. Coolidge gives the animals human expressions and gestures in this comic scene.",
@@ -339,13 +557,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Cassius Marcellus Coolidge / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "dream-rousseau",
     "shareId": "CECL9K",
     "title": "The Dream",
-    "aliases": ["Le Rêve"],
+    "aliases": [
+      "Le Rêve"
+    ],
     "artist": "Henri Rousseau",
     "date": "1910",
     "movement": "Naïve art",
@@ -358,16 +578,19 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Henri Rousseau / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "ermine",
     "shareId": "3YUDXD",
     "title": "Lady with an Ermine",
-    "aliases": ["La Dame à l’hermine"],
+    "aliases": [
+      "La Dame à l’hermine",
+      "Dama con l’ermellino"
+    ],
     "artist": "Leonardo da Vinci",
     "date": "c. 1489–1491",
-    "movement": "High Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Medium",
     "collection": "Czartoryski Museum, Kraków",
     "description": "Cecilia Gallerani turns while holding an ermine. The portrait joins the sitter’s poised expression to the animal’s alert movement.",
@@ -377,13 +600,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Leonardo da Vinci / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "fighting-temeraire",
     "shareId": "JHZJQP",
     "title": "The Fighting Temeraire",
-    "aliases": [],
+    "aliases": [
+      "The Fighting Temeraire tugged to her last berth to be broken up, 1838"
+    ],
     "artist": "J. M. W. Turner",
     "date": "1839",
     "movement": "Romanticism",
@@ -396,13 +621,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "J. M. W. Turner / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "floor-scrapers",
     "shareId": "YYW6SX",
     "title": "The Floor Scrapers",
-    "aliases": ["Les Raboteurs de parquet"],
+    "aliases": [
+      "Les Raboteurs de parquet",
+      "The Floor Planers"
+    ],
     "artist": "Gustave Caillebotte",
     "date": "1875",
     "movement": "Impressionism",
@@ -415,16 +643,42 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Gustave Caillebotte / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "fourth-estate",
+    "shareId": "JWQKUQ",
+    "title": "The Fourth Estate",
+    "aliases": [
+      "Il quarto stato",
+      "The Fourth State"
+    ],
+    "artist": "Giuseppe Pellizza da Volpedo",
+    "date": "1901",
+    "movement": "Post-Impressionism",
+    "difficulty": "Hard",
+    "collection": "Galleria d’Arte Moderna, Milan",
+    "description": "A group of workers advances towards the viewer in a monumental composition built from finely divided touches of colour.",
+    "image": "assets/paintings/giuseppe-pellizza-da-volpedo_the-fourth-estate.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Fourth_Estate_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Quarto_Stato.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Giuseppe Pellizza da Volpedo / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "garden-delights",
     "shareId": "VVCXDC",
     "title": "The Garden of Earthly Delights",
-    "aliases": ["Le Jardin des délices"],
+    "aliases": [
+      "Le Jardin des délices",
+      "El jardín de las delicias",
+      "De tuin der lusten"
+    ],
     "artist": "Hieronymus Bosch",
     "date": "c. 1490–1510",
-    "movement": "Northern Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Hard",
     "collection": "Museo del Prado, Madrid",
     "description": "This triptych moves from the Garden of Eden to a crowded earthly paradise and a dark vision of punishment, filled with fantastical creatures and unsettling detail.",
@@ -434,13 +688,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Hieronymus Bosch / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "gleaners",
     "shareId": "BQNM43",
     "title": "The Gleaners",
-    "aliases": ["Des glaneuses"],
+    "aliases": [
+      "Des glaneuses",
+      "Les Glaneuses"
+    ],
     "artist": "Jean-François Millet",
     "date": "1857",
     "movement": "Realism",
@@ -453,16 +710,19 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jean-François Millet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "grande-jatte",
     "shareId": "YWLYGN",
     "title": "A Sunday Afternoon on the Island of La Grande Jatte",
-    "aliases": ["A Sunday on La Grande Jatte"],
+    "aliases": [
+      "A Sunday on La Grande Jatte",
+      "Un dimanche après-midi à l’Île de la Grande Jatte"
+    ],
     "artist": "Georges Seurat",
     "date": "1884–1886",
-    "movement": "Neo-Impressionism",
+    "movement": "Post-Impressionism",
     "difficulty": "Medium",
     "collection": "Art Institute of Chicago",
     "description": "Small touches of contrasting colour assemble into a carefully ordered scene of leisure beside the Seine.",
@@ -472,13 +732,39 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Georges Seurat / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "grande-odalisque",
+    "shareId": "7BPDR4",
+    "title": "Grande Odalisque",
+    "aliases": [
+      "La Grande Odalisque",
+      "The Grand Odalisque"
+    ],
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "date": "1814",
+    "movement": "Neoclassicism",
+    "difficulty": "Medium",
+    "collection": "Musée du Louvre, Paris",
+    "description": "A reclining woman turns towards the viewer, her elongated silhouette set against luxurious fabrics and a dark background.",
+    "image": "assets/paintings/jean-auguste-dominique-ingres_grande-odalisque.jpg",
+    "source": "https://en.wikipedia.org/wiki/Grande_Odalisque",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Grandeodalisque.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Jean-Auguste-Dominique Ingres / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "great-wave",
     "shareId": "YRRAW4",
     "title": "The Great Wave off Kanagawa",
-    "aliases": ["The Great Wave"],
+    "aliases": [
+      "The Great Wave",
+      "神奈川沖浪裏",
+      "Kanagawa-oki nami ura"
+    ],
     "artist": "Katsushika Hokusai",
     "date": "c. 1831",
     "movement": "Ukiyo-e",
@@ -491,7 +777,74 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Katsushika Hokusai / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "hay-wain",
+    "shareId": "7BM3HS",
+    "title": "The Hay Wain",
+    "aliases": [
+      "La Charrette de foin",
+      "Landscape: Noon"
+    ],
+    "artist": "John Constable",
+    "date": "1821",
+    "movement": "Romanticism",
+    "difficulty": "Medium",
+    "collection": "National Gallery, London",
+    "description": "A horse-drawn wagon crosses shallow water beside a cottage in the Suffolk countryside.",
+    "image": "assets/paintings/john-constable_the-hay-wain.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Hay_Wain",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "John Constable / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "horse-fair",
+    "shareId": "FX8Q9W",
+    "title": "The Horse Fair",
+    "aliases": [
+      "Le Marché aux chevaux"
+    ],
+    "artist": "Rosa Bonheur",
+    "date": "1852–1855",
+    "movement": "Realism",
+    "difficulty": "Hard",
+    "collection": "Metropolitan Museum of Art, New York",
+    "description": "Handlers guide powerful horses through a Parisian market in a monumental study of animal movement.",
+    "image": "assets/paintings/rosa-bonheur_the-horse-fair.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Horse_Fair",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur,_The_Horse_Fair,_1852%E2%80%9355.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Rosa Bonheur / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "hunters-in-the-snow",
+    "shareId": "ISJAM9",
+    "title": "The Hunters in the Snow",
+    "aliases": [
+      "Les Chasseurs dans la neige",
+      "Hunters in the Snow",
+      "The Return of the Hunters",
+      "Jagers in de sneeuw"
+    ],
+    "artist": "Pieter Bruegel the Elder",
+    "date": "1565",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Kunsthistorisches Museum, Vienna",
+    "description": "Hunters return to a snow-covered village overlooking a broad winter landscape.",
+    "image": "assets/paintings/pieter-bruegel-the-elder_the-hunters-in-the-snow.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Pieter Bruegel the Elder / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "ikb-191",
@@ -510,13 +863,15 @@
     "license": "Public domain (PD-ineligible)",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-ineligible",
     "imageCredit": "Yves Klein / Wikimedia Commons",
-    "rights": "Commons tags PD-ineligible: the monochrome is considered below the threshold of originality. This is not a Creative Commons licence."
+    "rights": "Commons labels this reproduction PD-ineligible; copyright eligibility may vary by jurisdiction."
   },
   {
     "id": "impression-sunrise",
     "shareId": "YP885C",
     "title": "Impression, Sunrise",
-    "aliases": ["Impression, soleil levant"],
+    "aliases": [
+      "Impression, soleil levant"
+    ],
     "artist": "Claude Monet",
     "date": "1872",
     "movement": "Impressionism",
@@ -529,16 +884,66 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Claude Monet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "isle-of-the-dead",
+    "shareId": "ZJOS8T",
+    "title": "Isle of the Dead",
+    "aliases": [
+      "L’Île des morts",
+      "Die Toteninsel"
+    ],
+    "artist": "Arnold Böcklin",
+    "date": "1883",
+    "movement": "Symbolism",
+    "difficulty": "Hard",
+    "collection": "Alte Nationalgalerie, Berlin",
+    "description": "A small boat approaches a rocky island enclosed by dark cypresses in the third version of Böcklin’s mysterious composition.",
+    "image": "assets/paintings/arnold-bocklin_isle-of-the-dead.jpg",
+    "source": "https://en.wikipedia.org/wiki/Isle_of_the_Dead_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_(Alte_Nationalgalerie,_Berlin).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Arnold Böcklin / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "ivan-the-terrible",
+    "shareId": "R8P5VN",
+    "title": "Ivan the Terrible and His Son Ivan",
+    "aliases": [
+      "Ivan the Terrible and His Son Ivan on November 16, 1581",
+      "Ivan the Terrible Killing His Son",
+      "Иван Грозный и сын его Иван 16 ноября 1581 года",
+      "Ivan le Terrible et son fils Ivan"
+    ],
+    "artist": "Ilya Repin",
+    "date": "1883–1885",
+    "movement": "Realism",
+    "difficulty": "Medium",
+    "collection": "Tretyakov Gallery, Moscow",
+    "description": "Repin imagines the horrified tsar embracing his dying son in a richly furnished room, drawing on a disputed historical account.",
+    "image": "assets/paintings/ilya-repin_ivan-the-terrible-and-his-son-ivan.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ivan_the_Terrible_and_His_Son_Ivan",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_el_Terrible_y_su_hijo,_por_Ili%C3%A1_Repin.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageCredit": "Ilya Repin / Wikimedia Commons",
+    "rights": "Public domain reproduction (PD-Art); local reuse restrictions may apply."
   },
   {
     "id": "jeuner-herbe",
     "shareId": "YEK4AK",
     "title": "The Luncheon on the Grass",
-    "aliases": ["Le Déjeuner sur l’herbe"],
+    "aliases": [
+      "Le Déjeuner sur l’herbe",
+      "Le Bain",
+      "The Bath"
+    ],
     "artist": "Édouard Manet",
     "date": "1863",
-    "movement": "Realism / early modernism",
+    "movement": "Realism",
     "difficulty": "Medium",
     "collection": "Musée d’Orsay, Paris",
     "description": "Manet places a nude woman beside two fully dressed men at a picnic. Rejected by the official Salon, the painting became a focus of controversy in 1863.",
@@ -548,16 +953,41 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Édouard Manet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "judith-slaying-holofernes",
+    "shareId": "VAS2NH",
+    "title": "Judith Slaying Holofernes",
+    "aliases": [
+      "Judith décapitant Holopherne",
+      "Judith Beheading Holofernes",
+      "Giuditta decapita Oloferne"
+    ],
+    "artist": "Artemisia Gentileschi",
+    "date": "c. 1620",
+    "movement": "Baroque",
+    "difficulty": "Hard",
+    "collection": "Uffizi Galleries, Florence",
+    "description": "Judith and her maid enact the biblical story in a composition marked by dramatic lighting and physical intensity.",
+    "image": "assets/paintings/artemisia-gentileschi_judith-slaying-holofernes.jpg",
+    "source": "https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Florence)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Giuditta_decapita_Oloferne_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Artemisia Gentileschi / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "kiss",
     "shareId": "H7H3C3",
     "title": "The Kiss",
-    "aliases": [],
+    "aliases": [
+      "Der Kuss"
+    ],
     "artist": "Gustav Klimt",
     "date": "1907–1908",
-    "movement": "Vienna Secession / Symbolism",
+    "movement": "Symbolism",
     "difficulty": "Medium",
     "collection": "Belvedere, Vienna",
     "description": "An embracing couple is enveloped in gold and ornament, dissolving the boundary between figures and decoration.",
@@ -567,16 +997,39 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Gustav Klimt / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "lady-of-shalott",
+    "shareId": "OHZ8GU",
+    "title": "The Lady of Shalott",
+    "aliases": [
+      "La Dame de Shalott"
+    ],
+    "artist": "John William Waterhouse",
+    "date": "1888",
+    "movement": "Pre-Raphaelitism",
+    "difficulty": "Hard",
+    "collection": "Tate Britain, London",
+    "description": "Inspired by Tennyson’s poem, a woman sits in a boat as it carries her towards Camelot.",
+    "image": "assets/paintings/john-william-waterhouse_the-lady-of-shalott.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Lady_of_Shalott_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Waterhouse-ladyofshalot.png",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "John William Waterhouse / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "las-meninas",
     "shareId": "VYZ8SS",
     "title": "Las Meninas",
-    "aliases": ["The Ladies-in-waiting"],
+    "aliases": [
+      "The Ladies-in-waiting"
+    ],
     "artist": "Diego Velázquez",
     "date": "1656",
-    "movement": "Spanish Baroque",
+    "movement": "Baroque",
     "difficulty": "Medium",
     "collection": "Museo del Prado, Madrid",
     "description": "The young Infanta and her attendants share the scene with the painter himself. A mirror complicates the relationship between the royal sitters, the artist and the viewer.",
@@ -586,16 +1039,20 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Diego Velázquez / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "last-supper",
     "shareId": "BJAZGA",
     "title": "The Last Supper",
-    "aliases": ["La Cène"],
+    "aliases": [
+      "La Cène",
+      "Il Cenacolo",
+      "L’Ultima Cena"
+    ],
     "artist": "Leonardo da Vinci",
     "date": "1495–1498",
-    "movement": "High Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Easy",
     "collection": "Santa Maria delle Grazie, Milan",
     "description": "Leonardo depicts the apostles reacting to Christ’s announcement that one of them will betray him. The mural was painted for a convent refectory in Milan.",
@@ -605,13 +1062,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Leonardo da Vinci / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "liberty",
     "shareId": "WDMCBY",
     "title": "Liberty Leading the People",
-    "aliases": ["La Liberté guidant le peuple"],
+    "aliases": [
+      "La Liberté guidant le peuple"
+    ],
     "artist": "Eugène Delacroix",
     "date": "1830",
     "movement": "Romanticism",
@@ -624,16 +1083,64 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Eugène Delacroix / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "madame-charles-max",
+    "shareId": "2CY2TM",
+    "title": "Portrait of Madame Charles Max",
+    "aliases": [
+      "Madame Charles Max",
+      "Madame Max",
+      "Ritratto di Madame Charles Max"
+    ],
+    "artist": "Giovanni Boldini",
+    "date": "1896",
+    "movement": "Realism",
+    "difficulty": "Hard",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "A full-length portrait of Jeanne Max combines a poised expression with sweeping brushstrokes that animate her evening gown.",
+    "image": "assets/paintings/giovanni-boldini_portrait-of-madame-charles-max.jpg",
+    "source": "https://en.wikipedia.org/wiki/Madame_Charles_Max",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Madame_Max,_Boldini.png",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Giovanni Boldini / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "medusa",
+    "shareId": "BPIENF",
+    "title": "Medusa",
+    "aliases": [
+      "Méduse",
+      "Testa di Medusa"
+    ],
+    "artist": "Caravaggio",
+    "date": "c. 1597",
+    "movement": "Baroque",
+    "difficulty": "Medium",
+    "collection": "Uffizi Galleries, Florence",
+    "description": "The mythological Gorgon appears on a convex shield, her expression arrested in a moment of terror.",
+    "image": "assets/paintings/caravaggio_medusa.jpg",
+    "source": "https://en.wikipedia.org/wiki/Medusa_(Caravaggio)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Medusa_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Caravaggio / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "mona-lisa",
     "shareId": "4FN672",
     "title": "Mona Lisa",
-    "aliases": ["La Gioconda", "La Joconde"],
+    "aliases": [
+      "La Gioconda",
+      "La Joconde"
+    ],
     "artist": "Leonardo da Vinci",
     "date": "c. 1503–1519",
-    "movement": "High Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Easy",
     "collection": "Musée du Louvre, Paris",
     "description": "Soft transitions of light and shadow lend an elusive expression to this Renaissance portrait.",
@@ -643,13 +1150,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Leonardo da Vinci / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "napoleon-alps",
     "shareId": "FBBTCE",
     "title": "Napoleon Crossing the Alps",
-    "aliases": [],
+    "aliases": [
+      "Bonaparte Crossing the Alps",
+      "Napoléon franchissant le Grand-Saint-Bernard"
+    ],
     "artist": "Jacques-Louis David",
     "date": "1801",
     "movement": "Neoclassicism",
@@ -662,16 +1172,18 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jacques-Louis David / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "night-watch",
     "shareId": "FDMGNU",
     "title": "The Night Watch",
-    "aliases": [],
+    "aliases": [
+      "De Nachtwacht"
+    ],
     "artist": "Rembrandt van Rijn",
     "date": "1642",
-    "movement": "Dutch Golden Age painting",
+    "movement": "Baroque",
     "difficulty": "Medium",
     "collection": "Rijksmuseum, Amsterdam",
     "description": "Light and movement turn a civic guard group portrait into a dramatic scene of collective action.",
@@ -681,16 +1193,18 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Rembrandt van Rijn / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "nighthawks",
     "shareId": "LFZ88F",
     "title": "Nighthawks",
-    "aliases": ["Les Noctambules"],
+    "aliases": [
+      "Les Noctambules"
+    ],
     "artist": "Edward Hopper",
     "date": "1942",
-    "movement": "American Realism",
+    "movement": "Realism",
     "difficulty": "Medium",
     "collection": "Art Institute of Chicago",
     "description": "A brightly lit diner stands against a dark city street. Its few occupants appear close together yet absorbed in separate silences.",
@@ -700,7 +1214,52 @@
     "license": "Public domain (US)",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg#Licensing",
     "imageCredit": "Edward Hopper / Wikimedia Commons",
-    "rights": "Public domain in the United States because copyright was not renewed (PD-old-auto-1964). The Commons page notes that protection may remain in countries using a life-based term."
+    "rights": "Public domain in the United States; protection may remain in other jurisdictions, including countries applying a life-plus-70 term without a shorter-term exception."
+  },
+  {
+    "id": "nightmare",
+    "shareId": "PRVZOT",
+    "title": "The Nightmare",
+    "aliases": [
+      "Le Cauchemar",
+      "Der Nachtmahr"
+    ],
+    "artist": "Henry Fuseli",
+    "date": "1781",
+    "movement": "Romanticism",
+    "difficulty": "Medium",
+    "collection": "Detroit Institute of Arts",
+    "description": "A sleeping woman is visited by a sinister creature while a horse emerges from the darkness.",
+    "image": "assets/paintings/henry-fuseli_the-nightmare.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Nightmare",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:John_Henry_Fuseli_-_The_Nightmare.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Henry Fuseli / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "ninth-wave",
+    "shareId": "2HZU2K",
+    "title": "The Ninth Wave",
+    "aliases": [
+      "La Neuvième Vague",
+      "Девятый вал",
+      "Devyaty val"
+    ],
+    "artist": "Ivan Aivazovsky",
+    "date": "1850",
+    "movement": "Romanticism",
+    "difficulty": "Hard",
+    "collection": "State Russian Museum, Saint Petersburg",
+    "description": "Shipwreck survivors cling to wreckage beneath a luminous sky and towering waves.",
+    "image": "assets/paintings/ivan-aivazovsky_the-ninth-wave.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Ninth_Wave",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Ivan Aivazovsky / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "olympia",
@@ -709,7 +1268,7 @@
     "aliases": [],
     "artist": "Édouard Manet",
     "date": "1863",
-    "movement": "Realism / early modernism",
+    "movement": "Realism",
     "difficulty": "Medium",
     "collection": "Musée d’Orsay, Paris",
     "description": "A reclining woman meets the viewer’s gaze as a servant presents flowers. Its contemporary subject and direct treatment provoked controversy at the Paris Salon.",
@@ -719,13 +1278,36 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Édouard Manet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "ophelia",
+    "shareId": "7B8WLI",
+    "title": "Ophelia",
+    "aliases": [
+      "Ophélie"
+    ],
+    "artist": "John Everett Millais",
+    "date": "1851–1852",
+    "movement": "Pre-Raphaelitism",
+    "difficulty": "Medium",
+    "collection": "Tate Britain, London",
+    "description": "Shakespeare’s Ophelia floats among meticulously observed plants in a scene of tragic stillness.",
+    "image": "assets/paintings/john-everett-millais_ophelia.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ophelia_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "John Everett Millais / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "origin-world",
     "shareId": "Z2K8KT",
     "title": "The Origin of the World",
-    "aliases": ["L’Origine du monde"],
+    "aliases": [
+      "L’Origine du monde"
+    ],
     "artist": "Gustave Courbet",
     "date": "1866",
     "movement": "Realism",
@@ -738,16 +1320,41 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Gustave Courbet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "paris-street-rainy-day",
+    "shareId": "2HSGKE",
+    "title": "Paris Street; Rainy Day",
+    "aliases": [
+      "Rue de Paris, temps de pluie",
+      "Paris Street, Rainy Day"
+    ],
+    "artist": "Gustave Caillebotte",
+    "date": "1877",
+    "movement": "Impressionism",
+    "difficulty": "Medium",
+    "collection": "Art Institute of Chicago",
+    "description": "Umbrella-carrying pedestrians cross a spacious Parisian intersection in a carefully constructed urban scene.",
+    "image": "assets/paintings/gustave-caillebotte_paris-street-rainy-day.jpg",
+    "source": "https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street,_Rainy_Day_-_1964.336_-_Art_Institute_of_Chicago.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Gustave Caillebotte / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "pearl-earring",
     "shareId": "WAKTYS",
     "title": "Girl with a Pearl Earring",
-    "aliases": [],
+    "aliases": [
+      "Meisje met de parel",
+      "Girl with a Turban"
+    ],
     "artist": "Johannes Vermeer",
     "date": "c. 1665",
-    "movement": "Dutch Golden Age painting",
+    "movement": "Baroque",
     "difficulty": "Easy",
     "collection": "Mauritshuis, The Hague",
     "description": "Neither a formal portrait nor a narrative scene, this study of an imagined figure turns a fleeting glance into an enduring encounter.",
@@ -757,16 +1364,18 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Johannes Vermeer / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "pearl-milkmaid",
     "shareId": "LMYNZC",
     "title": "The Milkmaid",
-    "aliases": [],
+    "aliases": [
+      "Het melkmeisje"
+    ],
     "artist": "Johannes Vermeer",
     "date": "c. 1658",
-    "movement": "Dutch Golden Age painting",
+    "movement": "Baroque",
     "difficulty": "Medium",
     "collection": "Rijksmuseum, Amsterdam",
     "description": "A kitchen maid pours milk into a vessel in a quiet interior. Vermeer gives everyday work a remarkable stillness through light and careful observation.",
@@ -776,13 +1385,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Johannes Vermeer / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "poppies",
     "shareId": "ETBCB6",
     "title": "Poppies",
-    "aliases": ["Les Coquelicots"],
+    "aliases": [
+      "Les Coquelicots"
+    ],
     "artist": "Claude Monet",
     "date": "1873",
     "movement": "Impressionism",
@@ -795,16 +1406,18 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Claude Monet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "primavera",
     "shareId": "AVF3YG",
     "title": "Primavera",
-    "aliases": [],
+    "aliases": [
+      "Spring"
+    ],
     "artist": "Sandro Botticelli",
     "date": "c. 1480",
-    "movement": "Early Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Medium",
     "collection": "Uffizi Galleries, Florence",
     "description": "Figures from classical mythology gather in a flourishing garden. Botticelli’s allegory of spring remains open to several interpretations.",
@@ -814,13 +1427,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Sandro Botticelli / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "raft-medusa",
     "shareId": "4XNDDH",
     "title": "The Raft of the Medusa",
-    "aliases": ["Le Radeau de la Méduse"],
+    "aliases": [
+      "Le Radeau de la Méduse"
+    ],
     "artist": "Théodore Géricault",
     "date": "1818–1819",
     "movement": "Romanticism",
@@ -833,13 +1448,37 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Théodore Géricault / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "return-prodigal-son",
+    "shareId": "ODLWFE",
+    "title": "The Return of the Prodigal Son",
+    "aliases": [
+      "Le Retour du fils prodigue",
+      "De terugkeer van de verloren zoon"
+    ],
+    "artist": "Rembrandt van Rijn",
+    "date": "c. 1668",
+    "movement": "Baroque",
+    "difficulty": "Medium",
+    "collection": "State Hermitage Museum, Saint Petersburg",
+    "description": "A father embraces his kneeling son in a quiet scene of reconciliation drawn from the biblical parable.",
+    "image": "assets/paintings/rembrandt-van-rijn_the-return-of-the-prodigal-son.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Return_of_the_Prodigal_Son_(Rembrandt)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Return_of_the_Prodigal_Son.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Rembrandt van Rijn / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "rouen-cathedral",
     "shareId": "SJR6PL",
     "title": "Rouen Cathedral",
-    "aliases": ["La Cathédrale de Rouen"],
+    "aliases": [
+      "La Cathédrale de Rouen"
+    ],
     "artist": "Claude Monet",
     "date": "1893",
     "movement": "Impressionism",
@@ -852,13 +1491,63 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Claude Monet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "saint-jerome-writing",
+    "shareId": "J8R4KM",
+    "title": "Saint Jerome Writing",
+    "aliases": [
+      "Saint Jerome",
+      "St. Jerome Writing",
+      "San Girolamo",
+      "San Girolamo scrivente",
+      "Saint Jérôme écrivant"
+    ],
+    "artist": "Caravaggio",
+    "date": "1605–1606",
+    "movement": "Baroque",
+    "difficulty": "Hard",
+    "collection": "Galleria Borghese, Rome",
+    "description": "Saint Jerome bends over an open book beside a skull, his red robe and extended arm emerging from a dark background.",
+    "image": "assets/paintings/caravaggio_saint-jerome-writing.jpg",
+    "source": "https://en.wikipedia.org/wiki/Saint_Jerome_Writing_(Caravaggio,_Rome)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Saint_Jerome_-_Galleria_Borghese.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageCredit": "Caravaggio / Galleria Borghese / Wikimedia Commons",
+    "rights": "Public domain reproduction (PD-Art); local reuse restrictions may apply."
+  },
+  {
+    "id": "salvator-mundi",
+    "shareId": "S9V4MD",
+    "title": "Salvator Mundi",
+    "aliases": [
+      "Saviour of the World",
+      "Savior of the World"
+    ],
+    "artist": "Leonardo da Vinci",
+    "date": "c. 1500",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Private collection",
+    "description": "Christ raises one hand in blessing and holds a transparent orb. The attribution to Leonardo da Vinci remains debated.",
+    "image": "assets/paintings/leonardo-da-vinci_salvator-mundi.jpg",
+    "source": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Salvator_Mundi,_c.1500,_oil_on_walnut,_45.4_%C3%97_65.6_cm.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageCredit": "Leonardo da Vinci (attributed) / Getty Images / Wikimedia Commons",
+    "rights": "Public domain reproduction (PD-Art); local reuse restrictions may apply."
   },
   {
     "id": "saturn",
     "shareId": "UH9RU5",
     "title": "Saturn Devouring His Son",
-    "aliases": ["Saturne dévorant un de ses fils"],
+    "aliases": [
+      "Saturne dévorant un de ses fils",
+      "Saturno devorando a su hijo"
+    ],
     "artist": "Francisco Goya",
     "date": "c. 1820–1823",
     "movement": "Romanticism",
@@ -871,16 +1560,18 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Francisco Goya / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "school-athens",
     "shareId": "3QYM6N",
     "title": "The School of Athens",
-    "aliases": [],
+    "aliases": [
+      "Scuola di Atene"
+    ],
     "artist": "Raphael",
     "date": "1509–1511",
-    "movement": "High Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Medium",
     "collection": "Apostolic Palace, Vatican City",
     "description": "Raphael gathers philosophers of antiquity beneath monumental arches, with Plato and Aristotle at the centre of an imagined intellectual conversation.",
@@ -890,16 +1581,19 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Raphael / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "scream",
     "shareId": "2ZR5KE",
     "title": "The Scream",
-    "aliases": [],
+    "aliases": [
+      "Skrik",
+      "Der Schrei"
+    ],
     "artist": "Edvard Munch",
     "date": "1893",
-    "movement": "Symbolism / early Expressionism",
+    "movement": "Expressionism",
     "difficulty": "Easy",
     "collection": "National Museum, Oslo",
     "description": "A figure beneath a turbulent sky gives visual form to an overwhelming moment of anxiety.",
@@ -909,16 +1603,19 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Edvard Munch / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "seed-areoi",
     "shareId": "672UHC",
     "title": "The Seed of the Areoi",
-    "aliases": ["Te aa no areois"],
+    "aliases": [
+      "Te aa no areois",
+      "The Seed of the Arioi"
+    ],
     "artist": "Paul Gauguin",
     "date": "1892",
-    "movement": "Post-Impressionism / Synthetism",
+    "movement": "Post-Impressionism",
     "difficulty": "Expert",
     "collection": "Museum of Modern Art, New York",
     "description": "A seated figure evokes Gauguin’s interpretation of Polynesian mythology. Flat colour and a formal pose combine observations of Tahiti with imagery drawn from other artistic traditions.",
@@ -928,16 +1625,18 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Paul Gauguin / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "sistine-madonna",
     "shareId": "RXGGHD",
     "title": "Sistine Madonna",
-    "aliases": [],
+    "aliases": [
+      "Madonna Sistina"
+    ],
     "artist": "Raphael",
     "date": "c. 1513–1514",
-    "movement": "High Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Expert",
     "collection": "Gemäldegalerie Alte Meister, Dresden",
     "description": "Raphael depicts the Madonna and Child above two saints and a pair of cherubs. Commissioned for a church in Piacenza, the painting later entered the Dresden collection.",
@@ -947,13 +1646,38 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Raphael / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "sleeping-gypsy",
+    "shareId": "5VTV8B",
+    "title": "The Sleeping Gypsy",
+    "aliases": [
+      "La Bohémienne endormie",
+      "The Sleeping Gypsy Woman"
+    ],
+    "artist": "Henri Rousseau",
+    "date": "1897",
+    "movement": "Naïve art",
+    "difficulty": "Medium",
+    "collection": "Museum of Modern Art, New York",
+    "description": "A lion approaches a sleeping traveller in a moonlit desert, creating an atmosphere of improbable calm.",
+    "image": "assets/paintings/henri-rousseau_the-sleeping-gypsy.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Sleeping_Gypsy",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Henri Rousseau / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "starry-night",
     "shareId": "7L6JBF",
     "title": "The Starry Night",
-    "aliases": ["Starry Night"],
+    "aliases": [
+      "Starry Night",
+      "De sterrennacht"
+    ],
     "artist": "Vincent van Gogh",
     "date": "1889",
     "movement": "Post-Impressionism",
@@ -966,13 +1690,15 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Vincent van Gogh / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "sunflowers",
     "shareId": "XHS4Q2",
     "title": "Sunflowers",
-    "aliases": [],
+    "aliases": [
+      "Zonnebloemen"
+    ],
     "artist": "Vincent van Gogh",
     "date": "1888",
     "movement": "Post-Impressionism",
@@ -985,13 +1711,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Vincent van Gogh / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "swing",
     "shareId": "X2XLJ9",
     "title": "The Swing",
-    "aliases": [],
+    "aliases": [
+      "Les Hasards heureux de l’escarpolette",
+      "The Happy Accidents of the Swing"
+    ],
     "artist": "Jean-Honoré Fragonard",
     "date": "c. 1767",
     "movement": "Rococo",
@@ -1004,13 +1733,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jean-Honoré Fragonard / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "third-may",
     "shareId": "ZMQNMX",
     "title": "The Third of May 1808",
-    "aliases": [],
+    "aliases": [
+      "El tres de mayo de 1808",
+      "The Third of May 1808 in Madrid"
+    ],
     "artist": "Francisco Goya",
     "date": "1814",
     "movement": "Romanticism",
@@ -1023,16 +1755,65 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Francisco Goya / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "tower-of-babel",
+    "shareId": "BOV6J2",
+    "title": "The Tower of Babel",
+    "aliases": [
+      "La Tour de Babel",
+      "The Great Tower of Babel",
+      "De toren van Babel"
+    ],
+    "artist": "Pieter Bruegel the Elder",
+    "date": "1563",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Kunsthistorisches Museum, Vienna",
+    "description": "An immense unfinished tower dominates a harbour landscape, turning the biblical story into a study of human ambition.",
+    "image": "assets/paintings/pieter-bruegel-the-elder_the-tower-of-babel.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Pieter Bruegel the Elder / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "triumph-of-death",
+    "shareId": "CT53SS",
+    "title": "The Triumph of Death",
+    "aliases": [
+      "De triomf van de dood",
+      "El triunfo de la Muerte",
+      "Le Triomphe de la mort"
+    ],
+    "artist": "Pieter Bruegel the Elder",
+    "date": "c. 1562",
+    "movement": "Renaissance",
+    "difficulty": "Hard",
+    "collection": "Museo del Prado, Madrid",
+    "description": "An army of skeletons overwhelms a vast landscape in an allegory of the inevitability of death.",
+    "image": "assets/paintings/pieter-bruegel-the-elder_the-triumph-of-death.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Triumph_of_Death",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Pieter Bruegel the Elder / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
     "id": "vertumnus",
     "shareId": "YFHU84",
     "title": "Vertumnus",
-    "aliases": ["Vertumne"],
+    "aliases": [
+      "Vertumne",
+      "Vertumno"
+    ],
     "artist": "Giuseppe Arcimboldo",
     "date": "1591",
-    "movement": "Mannerism",
+    "movement": "Renaissance",
     "difficulty": "Medium",
     "collection": "Skokloster Castle, Sweden",
     "description": "Fruit, vegetables and flowers form a portrait of Emperor Rudolf II as Vertumnus, the Roman god associated with seasonal change.",
@@ -1042,16 +1823,19 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Giuseppe Arcimboldo / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "vitruvian-man",
     "shareId": "ARFE2T",
     "title": "Vitruvian Man",
-    "aliases": ["L’Homme de Vitruve"],
+    "aliases": [
+      "L’Homme de Vitruve",
+      "Uomo vitruviano"
+    ],
     "artist": "Leonardo da Vinci",
     "date": "c. 1490",
-    "movement": "High Renaissance",
+    "movement": "Renaissance",
     "difficulty": "Easy",
     "collection": "Gallerie dell’Accademia, Venice",
     "description": "A figure in overlapping poses fits within a circle and a square. Leonardo’s drawing examines the proportions of the human body through art, measurement and geometry.",
@@ -1061,7 +1845,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Leonardo da Vinci / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "wanderer",
@@ -1083,7 +1867,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Caspar David Friedrich / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "washington-delaware",
@@ -1102,13 +1886,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Emanuel Leutze / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "water-lilies",
     "shareId": "9KYBSA",
     "title": "Water Lilies",
-    "aliases": ["Les Nymphéas"],
+    "aliases": [
+      "Les Nymphéas",
+      "Nymphéas"
+    ],
     "artist": "Claude Monet",
     "date": "1906",
     "movement": "Impressionism",
@@ -1121,13 +1908,16 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Claude Monet / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "whistlers-mother",
     "shareId": "WJFCX2",
     "title": "Whistler’s Mother",
-    "aliases": ["Arrangement in Grey and Black No. 1"],
+    "aliases": [
+      "Arrangement in Grey and Black No. 1",
+      "Arrangement in Grey and Black No. 1: Portrait of the Artist’s Mother"
+    ],
     "artist": "James McNeill Whistler",
     "date": "1871",
     "movement": "Aestheticism",
@@ -1140,6 +1930,28 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "James McNeill Whistler / Wikimedia Commons",
-    "rights": "Public domain reproduction, as recorded on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "yellow-cow",
+    "shareId": "NF8WH2",
+    "title": "The Yellow Cow",
+    "aliases": [
+      "Yellow Cow",
+      "Die gelbe Kuh"
+    ],
+    "artist": "Franz Marc",
+    "date": "1911",
+    "movement": "Expressionism",
+    "difficulty": "Medium",
+    "collection": "Solomon R. Guggenheim Museum, New York",
+    "description": "A bright yellow cow leaps across a landscape of simplified forms and vivid contrasting colours.",
+    "image": "assets/paintings/franz-marc_the-yellow-cow.jpg",
+    "source": "https://en.wikipedia.org/wiki/Yellow_Cow",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_Yellow_Cow-1911.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Franz Marc / Wikimedia Commons",
+    "rights": "Public domain artwork; reproduction rights not independently verified."
   }
 ]
