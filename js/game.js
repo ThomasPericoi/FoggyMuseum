@@ -45,7 +45,7 @@ export function exhibitionNumber(date) {
 }
 
 /* Pure game rules: these functions don't read from the DOM or browser storage. */
-export function dailyPainting(rotation, date, startDate = "2026-12-20") {
+export function dailyPainting(rotation, date, startDate = "2026-12-21") {
   const day = Math.floor((Date.parse(date) - Date.parse(startDate)) / 86400000);
   // Normalize negative offsets too, so historical challenge links still rotate.
   return rotation[
@@ -71,7 +71,7 @@ export function submit(state, id, paintings) {
   return { ...state, guesses: [...state.guesses, id] };
 }
 
-/* Search each word across title, aliases, artist and date; keep results stable. */
+/* Search each word across title, aliases, artist, date and artistic movement. */
 export function search(paintings, query, guesses = []) {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   return paintings
@@ -80,7 +80,7 @@ export function search(paintings, query, guesses = []) {
         !guesses.includes(p.id) &&
         terms.every((term) =>
           normalize(
-            [p.title, p.artist, p.date, ...p.aliases].join(" "),
+            [p.title, p.artist, p.date, p.movement, ...p.aliases].join(" "),
           ).includes(term),
         ),
     )

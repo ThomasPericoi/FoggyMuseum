@@ -154,7 +154,7 @@ function choose(index) {
   $("guess").value = matches[index].title;
   closeSuggestions();
   $("submit").disabled = !imageReady;
-  $("hint").textContent = `${matches[index].artist} · ${matches[index].date}`;
+  $("hint").textContent = `${matches[index].artist} · ${matches[index].date} · ${matches[index].movement}`;
 }
 function suggest() {
   if (!state || !imageReady || evaluate(state).finished) return;
@@ -172,7 +172,7 @@ function suggest() {
     const title = document.createElement("span");
     title.textContent = p.title;
     const detail = document.createElement("small");
-    detail.textContent = `${p.artist} · ${p.date}`;
+    detail.textContent = `${p.artist} · ${p.date} · ${p.movement}`;
     item.append(title, detail);
     let touchStart;
     item.onpointerdown = (event) => {
@@ -210,8 +210,8 @@ function suggest() {
   $("suggestions").hidden = !matches.length;
   $("guess").setAttribute("aria-expanded", String(!!matches.length));
   $("hint").textContent = matches.length
-    ? "Select a painting from the collection."
-    : "No matching paintings. Try an artist or another title.";
+    ? "Select a painting from the collection. Search by artistic style too."
+    : "No matching paintings. Try an artist, style or another title.";
 }
 $("guess").addEventListener("input", suggest);
 $("guess").addEventListener("focus", () => {
