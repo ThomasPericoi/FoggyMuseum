@@ -428,6 +428,44 @@ input::placeholder {
   color: var(--muted);
   margin: 7px 0 0;
 }
+.site-footer {
+  display: flex;
+  justify-content: center;
+  padding: 8px var(--page-gutter) 24px;
+}
+.signature {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-family: "DynaPuff", system-ui, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.signature:hover,
+.signature:focus-visible {
+  color: var(--green);
+  text-decoration: none;
+}
+.signature-logo {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  overflow: visible;
+}
+.signature-logo-pupil {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 180ms ease;
+}
+.signature:hover .signature-logo-pupil,
+.signature:focus-visible .signature-logo-pupil {
+  transform: translateX(30px);
+}
+.signature-tagline {
+  transform: scaleY(1.75) skewX(5deg);
+}
 
 #countdown {
   font-variant-numeric: tabular-nums;
@@ -796,6 +834,9 @@ dialog ol {
   .wordmark {
     font-size: 24px;
   }
+  .site-footer {
+    padding-bottom: 20px;
+  }
 
   h1 {
     font-size: 29px;
@@ -849,6 +890,15 @@ dialog ol {
   }
   .next-exhibition {
     padding: 22px 0;
+  }
+}
+@media (min-width: 575px) {
+  .signature {
+    font-size: 16px;
+  }
+  .signature-logo {
+    width: 48px;
+    height: 48px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
