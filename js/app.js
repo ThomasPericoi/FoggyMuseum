@@ -3,6 +3,7 @@ import { renderAttempts } from "./components/attempts.js";
 import { renderMuseumLabel } from "./components/museum-label.js";
 import {
   BLUR,
+  BLUR_SCALE,
   validDate,
   dateInParis,
   nextDailyTime,
@@ -306,18 +307,15 @@ function saveAndRender() {
 function renderPainting() {
   if (!state) return;
   const { finished, attempts } = evaluate(state);
-  byId("painting").style.setProperty(
-    "--blur",
-    `${finished ? 0 : BLUR[attempts]}px`,
-  );
+  const blur = finished
+    ? 0
+    : BLUR[attempts] * BLUR_SCALE[painting.difficulty];
+  byId("painting").style.setProperty("--blur", `${blur}px`);
   // Extend the blurred image under the clipped frame so its edges never fade out.
   const shortSide =
     Math.min(byId("painting").clientWidth, byId("painting").clientHeight) ||
     300;
-  byId("painting").style.setProperty(
-    "--zoom",
-    finished ? 1 : 1 + (BLUR[attempts] * 5) / shortSide,
-  );
+  byId("painting").style.setProperty("--zoom", 1 + (blur * 5) / shortSide);
   byId("painting").classList.toggle("revealed", finished);
   byId("painting").alt = finished
     ? `${painting.title}, ${painting.artist}, ${painting.date}`

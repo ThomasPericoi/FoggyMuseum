@@ -1,5 +1,6 @@
 /* Normalize user-entered titles and artist names for accent-insensitive search. */
-export const BLUR = [34, 24, 15, 7, 2.5];
+export const BLUR = [30, 21, 13, 6, 2];
+export const BLUR_SCALE = { Easy: 1.25, Medium: 1, Hard: 0.75, Expert: 0.55 };
 export const normalize = (value) =>
   String(value)
     .normalize("NFKD")
