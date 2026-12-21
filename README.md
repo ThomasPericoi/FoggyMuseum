@@ -48,6 +48,7 @@ favicon.svg
 js/
   app.js
   game.js
+  frames.js
   console.js
   ascii-printer.min.js
   components/
@@ -56,6 +57,7 @@ data/
   daily.json
 assets/
   paintings/
+  frames/
   social-preview.png
   social-preview.svg
 ```
@@ -94,6 +96,9 @@ Keep catalogue entries and public IDs stable. Public IDs are permanent challenge
 references and are not derived from catalogue positions. Add each new `id` to
 the `rotation` array in [`data/daily.json`](data/daily.json) to include it in
 daily mode.
+
+Frames are assigned automatically and never depend on the painting, so there is
+no frame field to add. Their textures live in [`assets/frames/`](assets/frames/).
 
 Search matching is case and accent insensitive. Aliases should contain established
 alternative titles or translations, not misspellings or repeated artist names.

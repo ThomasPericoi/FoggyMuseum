@@ -14,6 +14,7 @@ import {
   search,
   validState,
 } from "./game.js";
+import { FRAME_COUNT, frameFor } from "./frames.js";
 
 /*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
 
@@ -367,6 +368,15 @@ byId("share").onclick = async () => {
     byId("share-text"),
   );
 };
+/** Dress the figure in frame `number` and preload its texture with the painting. */
+function showFrame(number) {
+  const { style, scale, image } = frameFor(number);
+  const figure = byId("painting-frame");
+  figure.dataset.frame = style;
+  figure.style.setProperty("--frame-scale", scale);
+  figure.style.setProperty("--frame-image", `url("${image}")`);
+  new Image().src = image;
+}
 function loadImage() {
   // Until the image is ready, disable guesses so no action can reveal stale content.
   imageReady = false;
@@ -474,6 +484,9 @@ async function start() {
     };
   delete state.visit; // Discard the old statistics identifier on restored games.
   painting = paintings.find((p) => p.id === id);
+  if (mode === "random")
+    state.frame ??= Math.floor(Math.random() * FRAME_COUNT);
+  showFrame(mode === "daily" ? exhibitionNumber(date) - 1 : state.frame);
   byId("difficulty").textContent =
     `Estimated difficulty · ${painting.difficulty}`;
   if (mode === "random") {
