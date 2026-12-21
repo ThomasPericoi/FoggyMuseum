@@ -1,3 +1,4 @@
+/* Normalize user-entered titles and artist names for accent-insensitive search. */
 export const BLUR = [34, 24, 15, 7, 2.5];
 export const normalize = (value) =>
   String(value)
@@ -5,6 +6,8 @@ export const normalize = (value) =>
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .trim();
+
+/* Paris-time calendar helpers keep daily challenges aligned across time zones. */
 export function validDate(date) {
   return (
     /^\d{4}-\d{2}-\d{2}$/.test(date) &&
@@ -27,6 +30,7 @@ export function nextDailyTime(now = Date.now()) {
   const today = dateInParis(now);
   let low = now,
     high = now + 48 * 3600000;
+  // Binary-search the next Paris date boundary; its elapsed length varies with DST.
   while (high - low > 1) {
     const middle = Math.floor((high + low) / 2);
     if (dateInParis(middle) === today) low = middle;
@@ -39,8 +43,11 @@ export function exhibitionNumber(date) {
     Math.floor((Date.parse(date) - Date.parse("2026-12-20")) / 86400000) + 1
   );
 }
+
+/* Pure game rules: these functions don't read from the DOM or browser storage. */
 export function dailyPainting(rotation, date, startDate = "2026-12-20") {
   const day = Math.floor((Date.parse(date) - Date.parse(startDate)) / 86400000);
+  // Normalize negative offsets too, so historical challenge links still rotate.
   return rotation[
     ((day % rotation.length) + rotation.length) % rotation.length
   ];
@@ -54,6 +61,7 @@ export function evaluate(state) {
   };
 }
 export function submit(state, id, paintings) {
+  // Ignore finished games, unknown works and duplicate guesses without mutating state.
   if (
     evaluate(state).finished ||
     (id !== null &&
@@ -62,6 +70,8 @@ export function submit(state, id, paintings) {
     return state;
   return { ...state, guesses: [...state.guesses, id] };
 }
+
+/* Search each word across title, aliases, artist and date; keep results stable. */
 export function search(paintings, query, guesses = []) {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   return paintings
@@ -80,6 +90,8 @@ export function search(paintings, query, guesses = []) {
         a.id.localeCompare(b.id),
     );
 }
+
+/* Validate saved progress before restoring it from localStorage. */
 export function validState(state, paintings, expected) {
   if (
     !state ||

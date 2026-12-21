@@ -18,6 +18,7 @@ Open http://localhost:8080. No install, build, backend or API keys. Use an HTTP 
 - **Random:** each artwork has a permanent six-character public ID and a direct URL such as `?painting=ABC234`. The ID is displayed as a read-only reference above the painting. Copy its link to share the challenge, or use Random / Another painting to draw a different work. Random draws exclude paintings already correctly identified on this browser, including daily games. Shared IDs remain accessible. Progress is saved separately per artwork and survives refresh or switching challenges.
 - Search titles, aliases, artists or dates. Matching ignores case and accents. Suggestions are sorted alphabetically by title. Use arrow keys and Enter to select a suggestion, then submit. A painting can only be guessed once per visit.
 - Wrong guesses and skips use one of five attempts. The final attempt remains slightly blurred. A correct guess, five misses or confirmed reveal shows the full artwork.
+- After the artwork is revealed, use **View full-size artwork** to open a full-screen view, including on mobile.
 - Game progress stays in this browser’s localStorage; no statistics are collected. Sharing copies only a score, attempt indicators and a link, never the answer. “Copy link” shares the exact random challenge before or after playing; the result button includes the same link. Public IDs contain no title or artist, and each player keeps their own progress.
 
 ## Project

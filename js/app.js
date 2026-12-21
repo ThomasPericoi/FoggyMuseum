@@ -21,11 +21,13 @@ let paintings,
   matches = [],
   selected = null,
   active = -1,
+  touchSelectionPending = false,
   imageReady = false;
 const read = (key) => {
   try {
     return JSON.parse(localStorage.getItem(key));
   } catch {
+    // Treat malformed or unavailable saved data like a missing save.
     return null;
   }
 };
@@ -62,6 +64,7 @@ $("daily-link").onclick = () => {
 };
 // Random selection and stable challenge links
 function randomPool(excludeId) {
+  // Avoid drawing the current work or any painting already identified on this browser.
   const solved = new Set();
   if (state && evaluate(state).won) solved.add(state.painting);
   try {
@@ -100,6 +103,7 @@ $("next-random").onclick = openRandomPainting;
 $("random-link").onclick = openRandomPainting;
 $("change-random").onclick = openRandomPainting;
 function challengeURL() {
+  // Build links from the active challenge, not from unrelated query parameters.
   const url = new URL(location.href);
   url.search = new URLSearchParams(
     mode === "daily" ? { daily: date } : { painting: painting.shareId },
@@ -170,7 +174,35 @@ function suggest() {
     const detail = document.createElement("small");
     detail.textContent = `${p.artist} · ${p.date}`;
     item.append(title, detail);
-    item.onpointerdown = (e) => e.preventDefault();
+    let touchStart;
+    item.onpointerdown = (event) => {
+      if (event.pointerType === "touch") {
+        // Keep the input focused while a tap is in progress on touch screens.
+        event.preventDefault();
+        touchSelectionPending = true;
+        touchStart = { id: event.pointerId, x: event.clientX, y: event.clientY };
+      } else {
+        event.preventDefault();
+      }
+    };
+    item.onpointerup = (event) => {
+      if (event.pointerType !== "touch" || touchStart?.id !== event.pointerId)
+        return;
+      const moved = Math.hypot(
+        event.clientX - touchStart.x,
+        event.clientY - touchStart.y,
+      );
+      touchStart = null;
+      touchSelectionPending = false;
+      // Fallback for mobile browsers that suppress click when pointerdown is canceled.
+      if (moved < 12) choose(i);
+      else if (document.activeElement !== $("guess")) closeSuggestions();
+    };
+    item.onpointercancel = () => {
+      touchStart = null;
+      touchSelectionPending = false;
+      if (document.activeElement !== $("guess")) closeSuggestions();
+    };
     item.onpointermove = () => highlight(i);
     item.onclick = () => choose(i);
     $("suggestions").append(item);
@@ -185,7 +217,12 @@ $("guess").addEventListener("input", suggest);
 $("guess").addEventListener("focus", () => {
   if (!selected) suggest();
 });
-$("guess").addEventListener("blur", closeSuggestions);
+$("guess").addEventListener("blur", () => {
+  // Let a touch selection finish before the blur closes the list.
+  setTimeout(() => {
+    if (!touchSelectionPending) closeSuggestions();
+  }, 0);
+});
 $("guess").addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     closeSuggestions();
@@ -237,6 +274,7 @@ function makeGuess(id) {
   else $("guess").focus();
 }
 function saveAndRender() {
+  // Keep the saved progress and visible game state in sync after each action.
   write(storageKey, state);
   render();
 }
@@ -264,6 +302,7 @@ new ResizeObserver(renderPainting).observe($("painting"));
 function render() {
   const { won, finished, attempts } = evaluate(state);
   renderPainting();
+  $("artwork-open").hidden = !finished || !imageReady;
   $("attempts").replaceChildren();
   for (let i = 0; i < 5; i++) {
     const dot = document.createElement("span");
@@ -315,6 +354,14 @@ function render() {
   }
 }
 // Result sharing and artwork loading
+$("artwork-open").onclick = () => {
+  if (!imageReady || !evaluate(state).finished) return;
+  $("artwork-fullscreen").src = painting.image;
+  $("artwork-fullscreen").alt = `${painting.title}, ${painting.artist}, ${painting.date}`;
+  $("artwork-caption").textContent = `${painting.title} · ${painting.artist}, ${painting.date}`;
+  $("artwork-dialog").showModal();
+};
+$("artwork-close").onclick = () => $("artwork-dialog").close();
 $("share").onclick = async () => {
   const { won, attempts } = evaluate(state);
   const squares = Array.from({ length: 5 }, (_, i) =>
@@ -328,6 +375,7 @@ $("share").onclick = async () => {
   );
 };
 function loadImage() {
+  // Until the image is ready, disable guesses so no action can reveal stale content.
   imageReady = false;
   closeSuggestions();
   render();
@@ -351,6 +399,7 @@ function loadImage() {
 $("retry-image").onclick = loadImage;
 // Catalogue loading and challenge restoration
 async function start() {
+  // Load both data files together, then validate them before restoring a challenge.
   const responses = await Promise.all(
     ["paintings", "daily"].map(async (name) => {
       const r = await fetch(`data/${name}.json`);

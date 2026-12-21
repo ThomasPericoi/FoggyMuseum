@@ -190,6 +190,9 @@ main {
   overflow: hidden;
   background: #d9d4c8;
 }
+#artwork-open {
+  min-height: 44px;
+}
 #painting {
   display: block;
   width: auto;
@@ -426,6 +429,65 @@ dialog {
 }
 dialog::backdrop {
   background: rgba(30, 38, 31, 0.45);
+}
+.artwork-dialog[open] {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding:
+    max(16px, env(safe-area-inset-top))
+    max(16px, env(safe-area-inset-right))
+    max(16px, env(safe-area-inset-bottom))
+    max(16px, env(safe-area-inset-left));
+  border: 0;
+  background: #171a17;
+  color: #f6f4ee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  overflow: hidden;
+}
+.artwork-dialog::backdrop {
+  background: #171a17;
+}
+.artwork-viewer-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.artwork-viewer-header h2 {
+  margin: 0;
+  font-size: 20px;
+  letter-spacing: 0;
+}
+.artwork-dialog .secondary {
+  border-color: #9caa9f;
+  color: #f6f4ee;
+}
+#artwork-fullscreen {
+  display: block;
+  flex: 0 1 auto;
+  max-width: 100%;
+  max-height: calc(100dvh - 120px);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.artwork-caption {
+  width: 100%;
+  min-height: 1.6em;
+  margin: 0;
+  text-align: center;
+  font-size: 12px;
+  color: #d0d2ca;
 }
 dialog p,
 dialog li {

@@ -56,6 +56,9 @@
             <img id="painting" alt="A blurred painting to identify" draggable="false" />
           </div>
         </figure>
+        <button id="artwork-open" class="secondary" type="button" hidden>
+          View full-size artwork
+        </button>
         <div id="image-error" class="image-status" hidden>
           <p>The painting couldn’t be loaded.</p>
           <button id="retry-image" class="secondary">Try again</button>
@@ -130,6 +133,14 @@
       <a id="today-link" href="./" hidden>Visit today’s exhibition</a>
     </div>
   </main>
+  <dialog id="artwork-dialog" class="artwork-dialog" aria-labelledby="artwork-view-title">
+    <div class="artwork-viewer-header">
+      <h2 id="artwork-view-title">Full-size artwork</h2>
+      <button id="artwork-close" class="secondary" type="button">Close</button>
+    </div>
+    <img id="artwork-fullscreen" alt="" />
+    <p id="artwork-caption" class="artwork-caption"></p>
+  </dialog>
   <dialog id="help-dialog" aria-labelledby="help-title">
     <button class="close text-button" data-close aria-label="Close help">
       Close
@@ -155,6 +166,10 @@
       Daily exhibitions change at midnight in Paris. Random mode is always
       open. In Random mode, copy the painting’s link to challenge a friend.
       Your game progress is saved on this browser.
+    </p>
+    <p>
+      After the reveal, select “View full-size artwork” to see the painting
+      at full screen.
     </p>
     <details class="difficulty-guide">
       <summary>About the difficulty levels</summary>
