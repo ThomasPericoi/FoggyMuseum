@@ -1,6 +1,6 @@
 # Foggy Museum
 
-A quiet, daily art guessing game. Identify a blurred painting in five attempts, then discover its museum label. Includes sixty artworks, with per-file Wikimedia Commons rights metadata.
+A quiet, daily art guessing game. Identify a blurred painting in five attempts, then discover its museum label. Includes 100 artworks, with per-file Wikimedia Commons rights metadata.
 
 ## Run
 
@@ -26,9 +26,11 @@ Open http://localhost:8080. No install, build, backend or API keys. Use an HTTP 
 - `index.html`: semantic gallery layout and dialogs.
 - `styles.css`: responsive ivory/forest-green design, system serif/sans-serif typography and reduced-motion support.
 - `js/game.js`: pure rules, search and Paris-time daily selection.
-- `js/app.js`: UI, image handling, persistence and sharing.
+- `js/app.js`: UI orchestration, image handling, persistence and sharing.
+- `js/components/`: native rendering components for attempts, guess history and the museum label.
+- CSS is grouped by component, with shared settings and responsive rules; element IDs remain stable JavaScript hooks. Section headings and the `byId` convention follow the neighbouring LyricsGuessr project.
 - `data/paintings.json`: catalogue, source links, rights, descriptions and aliases.
-- `data/daily.json`: a single rotation of 90 artworks. Exhibition 1 is 21 December 2026.
+- `data/daily.json`: a single rotation of 100 artworks. Exhibition 1 is 21 December 2026.
 - `assets/paintings/`: locally bundled reproductions; no external runtime requests.
 
 The implementation follows the sibling LyricsGuessr’s static HTML/CSS/JavaScript module architecture and date-based daily links. That project is unchanged.
@@ -55,7 +57,7 @@ Catalogue key order: identity (`id`, `shareId`), artwork (`title`, `aliases`, `a
 
 ## Image credits
 
-The catalogue contains 60 playable reproductions downloaded from Wikimedia Commons. Image source and licence links appear in the reveal. Only artworks with a bundled, usable reproduction are included in the catalogue and daily rotation.
+The catalogue contains 100 playable reproductions downloaded from Wikimedia Commons. Image source and licence links appear in the reveal. Only artworks with a bundled, usable reproduction are included in the catalogue and daily rotation.
 
 The `rights` field records important qualifications: Nighthawks is described as public domain in the US due to non-renewal; Automat has a US publication-based public-domain declaration; IKB 191 is tagged PD-ineligible because of its simple monochrome. These are Commons declarations, not universal reuse guarantees. Preserve the exact source, credit and licence when replacing an image.
 

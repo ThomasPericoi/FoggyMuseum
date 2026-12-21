@@ -4,10 +4,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Foggy Museum — Art comes into focus</title>
+  <title>Foggy Museum - Art comes into focus</title>
   <meta name="description"
     content="One painting. Five chances. A daily invitation to look a little closer. Discover familiar masterpieces in a quiet art guessing game." />
-  <meta name="theme-color" content="#f6f4ee" />
+  <meta name="theme-color" content="#f5f1e8" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Foggy Museum — Art comes into focus" />
   <meta property="og:description"
@@ -15,6 +15,8 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
   <script type="module" src="js/app.js"></script>
+  <script defer src="js/ascii-printer.min.js"></script>
+  <script defer src="js/console.js"></script>
 </head>
 
 <body>
@@ -51,9 +53,10 @@
         <div id="image-loading" class="image-status" role="status">
           Hanging today’s painting…
         </div>
-        <figure id="painting-frame" hidden>
+        <figure id="painting-frame" class="artwork-frame" hidden>
           <div class="painting-clip">
-            <img id="painting" alt="A blurred painting to identify" draggable="false" />
+            <img id="painting" class="artwork-image" alt="A blurred painting to identify"
+              draggable="false" />
           </div>
         </figure>
         <button id="artwork-open" class="secondary" type="button" hidden>
@@ -65,22 +68,22 @@
         </div>
       </section>
       <section class="interaction" aria-label="Guess the painting">
-        <p id="difficulty" class="eyebrow" title="Estimated recognisability for a general audience">
-        </p>
+        <p id="difficulty" class="eyebrow difficulty"
+          title="Estimated recognisability for a general audience"></p>
         <div id="attempt-line" class="attempt-line">
           <div id="attempts" class="attempts" aria-label="Five attempts remaining"></div>
           <span id="attempt-label">Glimpse 1 of 5</span>
         </div>
         <div id="play-area">
-          <form id="guess-form" autocomplete="off">
+          <form id="guess-form" class="guess-form" autocomplete="off">
             <label for="guess">Which painting is this?</label>
             <div class="input-row">
               <div class="search-wrap">
-                <input id="guess" disabled aria-describedby="hint"
-                  placeholder="Painting, artist, style or year…" role="combobox" aria-autocomplete="list"
-                  aria-expanded="false" aria-controls="suggestions" autocomplete="off"
-                  spellcheck="false" />
-                <ul id="suggestions" role="listbox" hidden></ul>
+                <input id="guess" class="guess-input" disabled aria-describedby="hint"
+                  placeholder="Painting, artist, style or year…" role="combobox"
+                  aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions"
+                  autocomplete="off" spellcheck="false" />
+                <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
               </div>
               <button id="submit" class="primary" disabled>
                 Submit guess
@@ -98,9 +101,9 @@
               Reveal artwork
             </button>
           </div>
-          <ol id="history" aria-label="Previous guesses"></ol>
+          <ol id="history" class="guess-history" aria-label="Previous guesses"></ol>
         </div>
-        <div id="reveal" hidden tabindex="-1">
+        <div id="reveal" class="museum-label" hidden tabindex="-1">
           <p class="eyebrow" id="result"></p>
           <h2 id="art-title"></h2>
           <p id="art-artist" class="artist"></p>
@@ -136,7 +139,9 @@
   <dialog id="artwork-dialog" class="artwork-dialog" aria-labelledby="artwork-view-title">
     <div class="artwork-viewer-header">
       <h2 id="artwork-view-title">Full-size artwork</h2>
-      <button id="artwork-close" class="secondary" type="button">Close</button>
+      <button id="artwork-close" class="secondary" type="button">
+        Close
+      </button>
     </div>
     <img id="artwork-fullscreen" alt="" />
     <p id="artwork-caption" class="artwork-caption"></p>
@@ -152,7 +157,9 @@
       Identify a familiar painting through the fog. You have five chances.
     </p>
     <ol>
-      <li>Search by painting, artist, artistic style or year and select a title.</li>
+      <li>
+        Search by painting, artist, artistic style or year and select a title.
+      </li>
       <li>
         Each incorrect guess or skipped glimpse brings the work into sharper
         focus.
@@ -168,8 +175,8 @@
       Your game progress is saved on this browser.
     </p>
     <p>
-      After the reveal, select “View full-size artwork” to see the painting
-      at full screen.
+      After the reveal, select “View full-size artwork” to see the painting at
+      full screen.
     </p>
     <details class="difficulty-guide">
       <summary>About the difficulty levels</summary>

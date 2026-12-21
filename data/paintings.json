@@ -1,5 +1,26 @@
 [
   {
+    "id": "absinthe",
+    "shareId": "52HDHA",
+    "title": "L’Absinthe",
+    "aliases": [
+      "The Absinthe Drinker"
+    ],
+    "artist": "Edgar Degas",
+    "date": "1875–1876",
+    "movement": "Impressionism",
+    "difficulty": "Medium",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "Two figures sit side by side in a café, their separation intensified by the empty tables and an off-centre composition.",
+    "image": "assets/paintings/edgar-degas_labsinthe.jpg",
+    "source": "https://en.wikipedia.org/wiki/L%27Absinthe",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Edgar Degas / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+  },
+  {
     "id": "almond-blossom",
     "shareId": "P9L9EK",
     "title": "Almond Blossom",
@@ -108,6 +129,27 @@
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jan van Eyck / Wikimedia Commons",
     "rights": "Public domain reproduction."
+  },
+  {
+    "id": "astronomer",
+    "shareId": "8KAS7A",
+    "title": "The Astronomer",
+    "aliases": [
+      "L’Astronome"
+    ],
+    "artist": "Johannes Vermeer",
+    "date": "1668",
+    "movement": "Dutch Golden Age painting",
+    "difficulty": "Medium",
+    "collection": "Louvre, Paris",
+    "description": "A scholar reaches toward a celestial globe in a room lit by a window, connecting observation, learning and the study of the heavens.",
+    "image": "assets/paintings/johannes-vermeer_the-astronomer.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Astronomer_(Vermeer)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Johannes Vermeer / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
   },
   {
     "id": "automat",
@@ -257,6 +299,27 @@
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Kazimir Malevich / Wikimedia Commons",
     "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "blue-boy",
+    "shareId": "5GP738",
+    "title": "The Blue Boy",
+    "aliases": [
+      "L’Enfant bleu"
+    ],
+    "artist": "Thomas Gainsborough",
+    "date": "c. 1770",
+    "movement": "Rococo",
+    "difficulty": "Medium",
+    "collection": "The Huntington, San Marino",
+    "description": "A boy in a luminous blue costume stands against a dark landscape, recalling the elegance of seventeenth-century portraiture.",
+    "image": "assets/paintings/thomas-gainsborough_the-blue-boy.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Blue_Boy",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_Blue_Boy.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Thomas Gainsborough / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
   },
   {
     "id": "boating-party",
@@ -539,6 +602,27 @@
     "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
+    "id": "death-socrates",
+    "shareId": "2DYEET",
+    "title": "The Death of Socrates",
+    "aliases": [
+      "La Mort de Socrate"
+    ],
+    "artist": "Jacques-Louis David",
+    "date": "1787",
+    "movement": "Neoclassicism",
+    "difficulty": "Medium",
+    "collection": "Metropolitan Museum of Art, New York",
+    "description": "Socrates reaches for the cup of poison while continuing to teach, embodying resolve amid the grief of his followers.",
+    "image": "assets/paintings/jacques-louis-david_the-death-of-socrates.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Death_of_Socrates",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Jacques-Louis David / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+  },
+  {
     "id": "dogs-poker",
     "shareId": "529K5U",
     "title": "A Friend in Need",
@@ -668,6 +752,27 @@
     "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
+    "id": "foxes",
+    "shareId": "87QVRW",
+    "title": "Foxes",
+    "aliases": [
+      "Les Renards"
+    ],
+    "artist": "Franz Marc",
+    "date": "1913",
+    "movement": "Expressionism",
+    "difficulty": "Hard",
+    "collection": "Private collection",
+    "description": "Interlocking red and orange forms transform a group of foxes into a rhythmic composition of sharp planes and vivid colour.",
+    "image": "assets/paintings/franz-marc_foxes.jpg",
+    "source": "https://en.wikipedia.org/wiki/Foxes_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Franz_Marc_F%C3%BCchse_1913.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Franz Marc / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+  },
+  {
     "id": "garden-delights",
     "shareId": "VVCXDC",
     "title": "The Garden of Earthly Delights",
@@ -778,6 +883,27 @@
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Katsushika Hokusai / Wikimedia Commons",
     "rights": "Public domain reproduction."
+  },
+  {
+    "id": "gulf-stream",
+    "shareId": "ZH9GVX",
+    "title": "The Gulf Stream",
+    "aliases": [
+      "Le Gulf Stream"
+    ],
+    "artist": "Winslow Homer",
+    "date": "1899",
+    "movement": "American Realism",
+    "difficulty": "Hard",
+    "collection": "Metropolitan Museum of Art, New York",
+    "description": "A man lies on a damaged boat surrounded by sharks and unsettled seas, with a distant ship on the horizon.",
+    "image": "assets/paintings/winslow-homer_the-gulf-stream.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Gulf_Stream_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Winslow Homer / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
   },
   {
     "id": "hay-wain",
@@ -1107,6 +1233,27 @@
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Giovanni Boldini / Wikimedia Commons",
     "rights": "Public domain artwork; reproduction rights not independently verified."
+  },
+  {
+    "id": "madame-x",
+    "shareId": "TSRG6U",
+    "title": "Portrait of Madame X",
+    "aliases": [
+      "Madame X"
+    ],
+    "artist": "John Singer Sargent",
+    "date": "1884",
+    "movement": "Realism",
+    "difficulty": "Medium",
+    "collection": "Metropolitan Museum of Art, New York",
+    "description": "Virginie Gautreau appears in profile in a black dress. The portrait’s stark silhouette and unconventional presentation caused controversy at the Paris Salon.",
+    "image": "assets/paintings/john-singer-sargent_portrait-of-madame-x.jpg",
+    "source": "https://en.wikipedia.org/wiki/Portrait_of_Madame_X",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "John Singer Sargent / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
   },
   {
     "id": "medusa",
@@ -1671,6 +1818,27 @@
     "rights": "Public domain artwork; reproduction rights not independently verified."
   },
   {
+    "id": "snow-storm",
+    "shareId": "GTHHT2",
+    "title": "The Snow Storm: Hannibal and his Army Crossing the Alps",
+    "aliases": [
+      "Hannibal traversant les Alpes"
+    ],
+    "artist": "J. M. W. Turner",
+    "date": "1812",
+    "movement": "Romanticism",
+    "difficulty": "Hard",
+    "collection": "Tate Britain, London",
+    "description": "A vast curling storm overwhelms the human figures below, turning a historical military crossing into a vision of nature’s power.",
+    "image": "assets/paintings/j-m-w-turner_the-snow-storm-hannibal-and-his-army-crossing-the-alps.jpg",
+    "source": "https://en.wikipedia.org/wiki/Snow_Storm:_Hannibal_and_his_Army_Crossing_the_Alps",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_081.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "J. M. W. Turner / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+  },
+  {
     "id": "starry-night",
     "shareId": "7L6JBF",
     "title": "The Starry Night",
@@ -1734,6 +1902,27 @@
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jean-Honoré Fragonard / Wikimedia Commons",
     "rights": "Public domain reproduction."
+  },
+  {
+    "id": "the-angelus",
+    "shareId": "MY9F7U",
+    "title": "The Angelus",
+    "aliases": [
+      "L’Angélus"
+    ],
+    "artist": "Jean-François Millet",
+    "date": "1857–1859",
+    "movement": "Realism",
+    "difficulty": "Medium",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "Two farm workers pause in a field to pray at the evening bell, giving a rural ritual quiet monumentality.",
+    "image": "assets/paintings/jean-francois-millet_the-angelus.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Angelus_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Jean-François Millet / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
   },
   {
     "id": "third-may",
@@ -1931,6 +2120,27 @@
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "James McNeill Whistler / Wikimedia Commons",
     "rights": "Public domain reproduction."
+  },
+  {
+    "id": "woman-parasol",
+    "shareId": "YBGAD7",
+    "title": "Woman with a Parasol",
+    "aliases": [
+      "La Promenade"
+    ],
+    "artist": "Claude Monet",
+    "date": "1875",
+    "movement": "Impressionism",
+    "difficulty": "Medium",
+    "collection": "National Gallery of Art, Washington, D.C.",
+    "description": "Camille Monet and her son stand on a grassy rise as wind catches her veil and dress. Quick brushwork captures the shifting light of an outdoor moment.",
+    "image": "assets/paintings/claude-monet_woman-with-a-parasol.jpg",
+    "source": "https://en.wikipedia.org/wiki/Woman_with_a_Parasol_–_Madame_Monet_and_Her_Son",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Claude Monet / Wikimedia Commons",
+    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
   },
   {
     "id": "yellow-cow",

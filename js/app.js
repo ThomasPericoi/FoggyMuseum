@@ -1,3 +1,6 @@
+import { renderHistory } from "./components/history.js";
+import { renderAttempts } from "./components/attempts.js";
+import { renderMuseumLabel } from "./components/museum-label.js";
 import {
   BLUR,
   validDate,
@@ -10,8 +13,10 @@ import {
   search,
   validState,
 } from "./game.js";
-// State and browser storage
-const $ = (id) => document.getElementById(id);
+
+/*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
+
+const byId = (id) => document.getElementById(id);
 let paintings,
   state,
   painting,
@@ -35,15 +40,19 @@ function write(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    $("storage-warning").hidden = false;
+    byId("storage-warning").hidden = false;
   }
 }
 const announce = (message) => {
-  $("feedback").textContent = message;
+  byId("feedback").textContent = message;
 };
-// Dialogs and navigation
-$("help-open").onclick = () => $("help-dialog").showModal();
-// Remove the statistics saved by earlier versions; game progress is kept.
+
+/*____________________________________ DIALOGS AND NAVIGATION ____________________________________*/
+
+byId("help-open").onclick = () => byId("help-dialog").showModal();
+
+// Remove legacy statistics while preserving game progress.
+
 try {
   localStorage.removeItem("foggymuseum:results");
 } catch {
@@ -51,18 +60,20 @@ try {
 }
 for (const button of document.querySelectorAll("[data-close]"))
   button.onclick = () => button.closest("dialog").close();
-$("give-up").onclick = () => $("giveup-dialog").showModal();
-$("confirm-giveup").onclick = () => {
-  $("giveup-dialog").close();
+byId("give-up").onclick = () => byId("giveup-dialog").showModal();
+byId("confirm-giveup").onclick = () => {
+  byId("giveup-dialog").close();
   if (!state || !imageReady || evaluate(state).finished) return;
   state.gaveUp = true;
   saveAndRender();
-  $("reveal").focus({ preventScroll: true });
+  byId("reveal").focus({ preventScroll: true });
 };
-$("daily-link").onclick = () => {
-  $("daily-link").href = `?daily=${dateInParis()}`;
+byId("daily-link").onclick = () => {
+  byId("daily-link").href = `?daily=${dateInParis()}`;
 };
-// Random selection and stable challenge links
+
+/*____________________________________ RANDOM SELECTION AND STABLE CHALLENGE LINKS ____________________________________*/
+
 function randomPool(excludeId) {
   // Avoid drawing the current work or any painting already identified on this browser.
   const solved = new Set();
@@ -99,9 +110,9 @@ function openRandomPainting(event) {
   const next = pool[Math.floor(Math.random() * pool.length)];
   location.href = `?${new URLSearchParams({ painting: next.shareId })}`;
 }
-$("next-random").onclick = openRandomPainting;
-$("random-link").onclick = openRandomPainting;
-$("change-random").onclick = openRandomPainting;
+byId("next-random").onclick = openRandomPainting;
+byId("random-link").onclick = openRandomPainting;
+byId("change-random").onclick = openRandomPainting;
 function challengeURL() {
   // Build links from the active challenge, not from unrelated query parameters.
   const url = new URL(location.href);
@@ -124,46 +135,49 @@ async function copyText(text, message, output) {
     announce("Copy the selected text to share this challenge.");
   }
 }
-$("copy-link").onclick = () =>
+byId("copy-link").onclick = () =>
   copyText(
     challengeURL(),
     "Link copied. Your friends will see the same painting.",
-    $("link-output"),
+    byId("link-output"),
   );
-// Search and keyboard interaction
+
+/*____________________________________ SEARCH AND KEYBOARD INTERACTION ____________________________________*/
+
 function closeSuggestions() {
-  $("suggestions").hidden = true;
-  $("guess").setAttribute("aria-expanded", "false");
-  $("guess").removeAttribute("aria-activedescendant");
+  byId("suggestions").hidden = true;
+  byId("guess").setAttribute("aria-expanded", "false");
+  byId("guess").removeAttribute("aria-activedescendant");
   active = -1;
 }
 function highlight(index) {
   active = index;
-  [...$("suggestions").children].forEach((el, i) =>
+  [...byId("suggestions").children].forEach((el, i) =>
     el.setAttribute("aria-selected", String(i === active)),
   );
-  const el = $("suggestions").children[active];
+  const el = byId("suggestions").children[active];
   if (el) {
-    $("guess").setAttribute("aria-activedescendant", el.id);
+    byId("guess").setAttribute("aria-activedescendant", el.id);
     el.scrollIntoView({ block: "nearest" });
   }
 }
 function choose(index) {
   if (!imageReady || !matches[index]) return;
   selected = matches[index].id;
-  $("guess").value = matches[index].title;
+  byId("guess").value = matches[index].title;
   closeSuggestions();
-  $("submit").disabled = !imageReady;
-  $("hint").textContent = `${matches[index].artist} · ${matches[index].date} · ${matches[index].movement}`;
+  byId("submit").disabled = !imageReady;
+  byId("hint").textContent =
+    `${matches[index].artist} · ${matches[index].date} · ${matches[index].movement}`;
 }
 function suggest() {
   if (!state || !imageReady || evaluate(state).finished) return;
   selected = null;
-  $("submit").disabled = true;
-  matches = search(paintings, $("guess").value, state.guesses);
-  $("suggestions").replaceChildren();
+  byId("submit").disabled = true;
+  matches = search(paintings, byId("guess").value, state.guesses);
+  byId("suggestions").replaceChildren();
   active = -1;
-  $("guess").removeAttribute("aria-activedescendant");
+  byId("guess").removeAttribute("aria-activedescendant");
   for (const [i, p] of matches.entries()) {
     const item = document.createElement("li");
     item.id = `option-${i}`;
@@ -180,7 +194,11 @@ function suggest() {
         // Keep the input focused while a tap is in progress on touch screens.
         event.preventDefault();
         touchSelectionPending = true;
-        touchStart = { id: event.pointerId, x: event.clientX, y: event.clientY };
+        touchStart = {
+          id: event.pointerId,
+          x: event.clientX,
+          y: event.clientY,
+        };
       } else {
         event.preventDefault();
       }
@@ -196,41 +214,41 @@ function suggest() {
       touchSelectionPending = false;
       // Fallback for mobile browsers that suppress click when pointerdown is canceled.
       if (moved < 12) choose(i);
-      else if (document.activeElement !== $("guess")) closeSuggestions();
+      else if (document.activeElement !== byId("guess")) closeSuggestions();
     };
     item.onpointercancel = () => {
       touchStart = null;
       touchSelectionPending = false;
-      if (document.activeElement !== $("guess")) closeSuggestions();
+      if (document.activeElement !== byId("guess")) closeSuggestions();
     };
     item.onpointermove = () => highlight(i);
     item.onclick = () => choose(i);
-    $("suggestions").append(item);
+    byId("suggestions").append(item);
   }
-  $("suggestions").hidden = !matches.length;
-  $("guess").setAttribute("aria-expanded", String(!!matches.length));
-  $("hint").textContent = matches.length
+  byId("suggestions").hidden = !matches.length;
+  byId("guess").setAttribute("aria-expanded", String(!!matches.length));
+  byId("hint").textContent = matches.length
     ? "Select a painting from the collection. Search by artistic style too."
     : "No matching paintings. Try an artist, style or another title.";
 }
-$("guess").addEventListener("input", suggest);
-$("guess").addEventListener("focus", () => {
+byId("guess").addEventListener("input", suggest);
+byId("guess").addEventListener("focus", () => {
   if (!selected) suggest();
 });
-$("guess").addEventListener("blur", () => {
+byId("guess").addEventListener("blur", () => {
   // Let a touch selection finish before the blur closes the list.
   setTimeout(() => {
     if (!touchSelectionPending) closeSuggestions();
   }, 0);
 });
-$("guess").addEventListener("keydown", (e) => {
+byId("guess").addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     closeSuggestions();
     return;
   }
   if (e.key === "ArrowDown" || e.key === "ArrowUp") {
     e.preventDefault();
-    if ($("suggestions").hidden) suggest();
+    if (byId("suggestions").hidden) suggest();
     if (matches.length)
       highlight(
         active < 0
@@ -238,27 +256,29 @@ $("guess").addEventListener("keydown", (e) => {
             ? 0
             : matches.length - 1
           : (active + (e.key === "ArrowDown" ? 1 : -1) + matches.length) %
-          matches.length,
+              matches.length,
       );
-  } else if (e.key === "Enter" && !$("suggestions").hidden && active >= 0) {
+  } else if (e.key === "Enter" && !byId("suggestions").hidden && active >= 0) {
     e.preventDefault();
     choose(active);
   }
 });
-$("guess-form").onsubmit = (e) => {
+byId("guess-form").onsubmit = (e) => {
   e.preventDefault();
   if (selected && imageReady) makeGuess(selected);
 };
-$("skip").onclick = () => {
+byId("skip").onclick = () => {
   if (imageReady) makeGuess(null);
 };
-// Game actions and rendering
+
+/*____________________________________ GAME ACTIONS AND RENDERING ____________________________________*/
+
 function makeGuess(id) {
   const previous = state;
   state = submit(state, id, paintings);
   if (state === previous) return;
   selected = null;
-  $("guess").value = "";
+  byId("guess").value = "";
   closeSuggestions();
   announce(
     id === painting.id
@@ -270,8 +290,8 @@ function makeGuess(id) {
           : "A little more detail is now visible.",
   );
   saveAndRender();
-  if (evaluate(state).finished) $("reveal").focus({ preventScroll: true });
-  else $("guess").focus();
+  if (evaluate(state).finished) byId("reveal").focus({ preventScroll: true });
+  else byId("guess").focus();
 }
 function saveAndRender() {
   // Keep the saved progress and visible game state in sync after each action.
@@ -281,88 +301,58 @@ function saveAndRender() {
 function renderPainting() {
   if (!state) return;
   const { finished, attempts } = evaluate(state);
-  $("painting").style.setProperty(
+  byId("painting").style.setProperty(
     "--blur",
     `${finished ? 0 : BLUR[attempts]}px`,
   );
   // Extend the blurred image under the clipped frame so its edges never fade out.
   const shortSide =
-    Math.min($("painting").clientWidth, $("painting").clientHeight) || 300;
-  $("painting").style.setProperty(
+    Math.min(byId("painting").clientWidth, byId("painting").clientHeight) ||
+    300;
+  byId("painting").style.setProperty(
     "--zoom",
     finished ? 1 : 1 + (BLUR[attempts] * 5) / shortSide,
   );
-  $("painting").classList.toggle("revealed", finished);
-  $("painting").alt = finished
+  byId("painting").classList.toggle("revealed", finished);
+  byId("painting").alt = finished
     ? `${painting.title}, ${painting.artist}, ${painting.date}`
     : "A blurred painting to identify";
 }
-new ResizeObserver(renderPainting).observe($("painting"));
+new ResizeObserver(renderPainting).observe(byId("painting"));
 
 function render() {
   const { won, finished, attempts } = evaluate(state);
   renderPainting();
-  $("artwork-open").hidden = !finished || !imageReady;
-  $("attempts").replaceChildren();
-  for (let i = 0; i < 5; i++) {
-    const dot = document.createElement("span");
-    dot.className = `attempt${i < attempts ? (state.guesses[i] === painting.id ? " won" : " used") : ""}`;
-    dot.setAttribute("aria-hidden", "true");
-    $("attempts").append(dot);
-  }
-  $("attempts").setAttribute(
-    "aria-label",
-    `${attempts} of 5 attempts used${won ? ", painting identified" : ""}`,
-  );
-  $("attempt-label").textContent = finished
-    ? won
-      ? `Identified in ${attempts} of 5`
-      : "The full picture"
-    : `Glimpse ${attempts + 1} of 5`;
-  $("play-area").hidden = finished;
-  $("reveal").hidden = !finished;
-  $("submit").disabled = !selected || !imageReady || finished;
-  $("guess").disabled = !imageReady || finished;
-  $("skip").disabled = !imageReady || finished;
-  $("give-up").disabled = !imageReady || finished;
-  $("history").replaceChildren();
-  state.guesses.forEach((id, i) => {
-    const li = document.createElement("li");
-    const name = document.createElement("span");
-    name.textContent = `0${i + 1}  ${id ? paintings.find((p) => p.id === id).title : "Glimpse skipped"}`;
-    const result = document.createElement("span");
-    result.textContent = id === painting.id ? "Identified" : "—";
-    li.append(name, result);
-    $("history").append(li);
-  });
+  byId("artwork-open").hidden = !finished || !imageReady;
+  renderAttempts(state, painting, { won, finished, attempts });
+  byId("play-area").hidden = finished;
+  byId("reveal").hidden = !finished;
+  byId("submit").disabled = !selected || !imageReady || finished;
+  byId("guess").disabled = !imageReady || finished;
+  byId("skip").disabled = !imageReady || finished;
+  byId("give-up").disabled = !imageReady || finished;
+  renderHistory(state, painting, paintings);
   if (finished) {
-    $("result").textContent = won ? "PAINTING IDENTIFIED" : "ARTWORK REVEALED";
-    $("art-title").textContent = painting.title;
-    $("art-artist").textContent = `${painting.artist} · ${painting.date}`;
-    $("art-collection").textContent = painting.collection;
-    $("art-description").textContent = [painting.movement, painting.description]
-      .filter(Boolean)
-      .join(" — ");
-    $("art-description").hidden = !painting.movement && !painting.description;
-    $("art-source").href = painting.source;
-    $("art-source").title = "Read about this artwork on English Wikipedia";
-    $("art-image-source").href = painting.imageSource;
-    $("art-image-source").textContent = painting.imageCredit;
-    $("art-license").href = painting.licenseUrl;
-    $("art-license").textContent = painting.license;
-    $("art-license").title = painting.rights;
+    byId("result").textContent = won
+      ? "PAINTING IDENTIFIED"
+      : "ARTWORK REVEALED";
+    renderMuseumLabel(painting);
   }
 }
-// Result sharing and artwork loading
-$("artwork-open").onclick = () => {
+
+/*____________________________________ RESULT SHARING AND ARTWORK LOADING ____________________________________*/
+
+byId("artwork-open").onclick = () => {
   if (!imageReady || !evaluate(state).finished) return;
-  $("artwork-fullscreen").src = painting.image;
-  $("artwork-fullscreen").alt = `${painting.title}, ${painting.artist}, ${painting.date}`;
-  $("artwork-caption").textContent = `${painting.title} · ${painting.artist}, ${painting.date}`;
-  $("artwork-dialog").showModal();
+  byId("artwork-fullscreen").src = painting.image;
+  byId("artwork-fullscreen").alt =
+    `${painting.title}, ${painting.artist}, ${painting.date}`;
+  byId("artwork-caption").textContent =
+    `${painting.title} · ${painting.artist}, ${painting.date}`;
+  byId("artwork-dialog").showModal();
 };
-$("artwork-close").onclick = () => $("artwork-dialog").close();
-$("share").onclick = async () => {
+byId("artwork-close").onclick = () => byId("artwork-dialog").close();
+byId("share").onclick = async () => {
   const { won, attempts } = evaluate(state);
   const squares = Array.from({ length: 5 }, (_, i) =>
     i >= attempts ? "⬜" : state.guesses[i] === painting.id ? "🟩" : "🟥",
@@ -371,7 +361,7 @@ $("share").onclick = async () => {
   await copyText(
     text,
     "Your spoiler-free result has been copied.",
-    $("share-text"),
+    byId("share-text"),
   );
 };
 function loadImage() {
@@ -379,25 +369,27 @@ function loadImage() {
   imageReady = false;
   closeSuggestions();
   render();
-  $("painting-frame").hidden = true;
-  $("image-error").hidden = true;
-  $("image-loading").hidden = false;
-  $("painting").onload = () => {
+  byId("painting-frame").hidden = true;
+  byId("image-error").hidden = true;
+  byId("image-loading").hidden = false;
+  byId("painting").onload = () => {
     imageReady = true;
-    $("image-loading").hidden = true;
-    $("painting-frame").hidden = false;
+    byId("image-loading").hidden = true;
+    byId("painting-frame").hidden = false;
     render();
   };
-  $("painting").onerror = () => {
+  byId("painting").onerror = () => {
     imageReady = false;
-    $("image-loading").hidden = true;
-    $("image-error").hidden = false;
+    byId("image-loading").hidden = true;
+    byId("image-error").hidden = false;
     render();
   };
-  $("painting").src = painting.image;
+  byId("painting").src = painting.image;
 }
-$("retry-image").onclick = loadImage;
-// Catalogue loading and challenge restoration
+byId("retry-image").onclick = loadImage;
+
+/*____________________________________ CATALOGUE LOADING AND CHALLENGE RESTORATION ____________________________________*/
+
 async function start() {
   // Load both data files together, then validate them before restoring a challenge.
   const responses = await Promise.all(
@@ -431,11 +423,11 @@ async function start() {
     throw Error(
       "This exhibition date is unavailable. Visit today’s exhibition using Daily above.",
     );
-  $("daily-link").setAttribute(
+  byId("daily-link").setAttribute(
     "aria-current",
     mode === "daily" ? "page" : "false",
   );
-  $("random-link").setAttribute(
+  byId("random-link").setAttribute(
     "aria-current",
     mode === "random" ? "page" : "false",
   );
@@ -473,34 +465,35 @@ async function start() {
   state = validState(saved, paintings, id)
     ? saved
     : {
-      painting: id,
-      guesses: [],
-      gaveUp: false,
-    };
+        painting: id,
+        guesses: [],
+        gaveUp: false,
+      };
   delete state.visit; // Discard the old statistics identifier on restored games.
   painting = paintings.find((p) => p.id === id);
-  $("difficulty").textContent = `Estimated difficulty · ${painting.difficulty}`;
+  byId("difficulty").textContent =
+    `Estimated difficulty · ${painting.difficulty}`;
   if (mode === "random") {
     history.replaceState(
       null,
       "",
       `?${new URLSearchParams({ painting: painting.shareId })}`,
     );
-    $("random-controls").hidden = false;
-    $("painting-code").textContent = painting.shareId;
+    byId("random-controls").hidden = false;
+    byId("painting-code").textContent = painting.shareId;
   }
-  $("exhibition").textContent =
+  byId("exhibition").textContent =
     mode === "daily"
       ? `EXHIBITION No. ${String(exhibitionNumber(date)).padStart(3, "0")}`
       : "RANDOM EXHIBITION";
-  $("date").textContent =
+  byId("date").textContent =
     mode === "daily"
       ? new Intl.DateTimeFormat("en-GB", {
-        day: "numeric",
-        month: "long",
-        year: "numeric",
-        timeZone: "UTC",
-      }).format(new Date(date))
+          day: "numeric",
+          month: "long",
+          year: "numeric",
+          timeZone: "UTC",
+        }).format(new Date(date))
       : "";
   write(storageKey, state);
   render();
@@ -510,22 +503,22 @@ async function start() {
     const now = Date.now();
     if (now >= deadline) deadline = nextDailyTime(now);
     const s = Math.ceil((deadline - now) / 1000);
-    $("countdown").textContent = [
+    byId("countdown").textContent = [
       Math.floor(s / 3600),
       Math.floor((s % 3600) / 60),
       s % 60,
     ]
       .map((n) => String(n).padStart(2, "0"))
       .join(" : ");
-    $("today-link").hidden = mode !== "daily" || date === dateInParis();
+    byId("today-link").hidden = mode !== "daily" || date === dateInParis();
   }
   tick();
   setInterval(tick, 1000);
 }
 start().catch((error) => {
-  $("image-loading").textContent = error.message;
-  $("attempt-line")?.setAttribute("hidden", "");
-  $("play-area").hidden = true;
+  byId("image-loading").textContent = error.message;
+  byId("attempt-line")?.setAttribute("hidden", "");
+  byId("play-area").hidden = true;
   announce(
     "Please use Daily to return to the current exhibition, or refresh to retry.",
   );
