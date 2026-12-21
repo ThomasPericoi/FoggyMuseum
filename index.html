@@ -83,7 +83,7 @@
   <header class="site-header">
     <a class="wordmark" href="./">Foggy<span>Museum</span><span class="brand-dot">.</span></a>
     <nav aria-label="Information">
-      <button class="text-button" id="help-open">How to play</button>
+      <button class="inline-link text-button" id="help-open">How to play</button>
     </nav>
   </header>
   <main aria-label="FoggyMuseum art guessing game">
@@ -98,11 +98,11 @@
     <div id="random-controls" class="random-controls" hidden>
       <div class="challenge-reference">
         <span class="challenge-code">ID <span id="painting-code"></span></span>
-        <button id="copy-link" class="text-button" type="button">
+        <button id="copy-link" class="inline-link text-button" type="button">
           Copy link
         </button>
       </div>
-      <button id="change-random" class="text-button" type="button">
+      <button id="change-random" class="inline-link text-button" type="button">
         Another painting
       </button>
       <textarea id="link-output" aria-label="Copy this painting’s link" readonly hidden></textarea>
@@ -118,12 +118,12 @@
               draggable="false" />
           </div>
         </figure>
-        <button id="artwork-open" class="secondary" type="button" hidden>
+        <button id="artwork-open" class="button button--arrow secondary" type="button" hidden>
           View full-size artwork
         </button>
         <div id="image-error" class="image-status" hidden>
           <p>The painting couldn’t be loaded.</p>
-          <button id="retry-image" class="secondary">Try again</button>
+          <button id="retry-image" class="button secondary">Try again</button>
         </div>
       </section>
       <section class="interaction" aria-label="Guess the painting">
@@ -144,7 +144,7 @@
                   autocomplete="off" spellcheck="false" />
                 <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
               </div>
-              <button id="submit" class="primary" disabled>
+              <button id="submit" class="button primary button--arrow" disabled>
                 Submit guess
               </button>
             </div>
@@ -153,10 +153,10 @@
             Select a painting from the collection.
           </p>
           <div class="guess-actions">
-            <button id="skip" class="text-button" disabled>
+            <button id="skip" class="inline-link text-button" disabled>
               Skip a glimpse
             </button>
-            <button id="give-up" class="text-button" disabled>
+            <button id="give-up" class="inline-link text-button" disabled>
               Reveal artwork
             </button>
           </div>
@@ -168,16 +168,16 @@
           <p id="art-artist" class="artist"></p>
           <p id="art-collection" class="collection"></p>
           <p id="art-description" class="description"></p>
-          <a id="art-source" target="_blank" rel="noopener noreferrer" class="source">Artwork
+          <a id="art-source" target="_blank" rel="noopener noreferrer" class="inline-link source">Artwork
             information: Wikipedia</a>
           <p class="image-credit">
-            <a id="art-image-source" target="_blank" rel="noopener noreferrer"></a>
+            <a class="inline-link" id="art-image-source" target="_blank" rel="noopener noreferrer"></a>
             ·
-            <a id="art-license" target="_blank" rel="noopener noreferrer"></a>
+            <a class="inline-link" id="art-license" target="_blank" rel="noopener noreferrer"></a>
           </p>
           <div class="result-actions">
-            <button id="share" class="primary">Share your visit</button><button id="next-random"
-              class="secondary">
+            <button id="share" class="button primary button--arrow">Share your visit</button><button id="next-random"
+              class="button button--arrow secondary">
               Discover another
             </button>
           </div>
@@ -192,7 +192,7 @@
     </div>
     <div class="next-exhibition">
       <p>Next exhibition opens in <span id="countdown">—</span></p>
-      <a id="today-link" href="./" hidden>Visit today’s exhibition</a>
+      <a class="inline-link" id="today-link" href="./" hidden>Visit today’s exhibition</a>
     </div>
   </main>
   <footer class="site-footer">
@@ -222,7 +222,7 @@
   <dialog id="artwork-dialog" class="artwork-dialog" aria-labelledby="artwork-view-title">
     <div class="artwork-viewer-header">
       <h2 id="artwork-view-title">Full-size artwork</h2>
-      <button id="artwork-close" class="secondary" type="button">
+      <button id="artwork-close" class="button secondary" type="button">
         Close
       </button>
     </div>
@@ -230,7 +230,7 @@
     <p id="artwork-caption" class="artwork-caption"></p>
   </dialog>
   <dialog id="help-dialog" aria-labelledby="help-title">
-    <button class="close text-button" data-close aria-label="Close help">
+    <button class="inline-link close text-button" data-close aria-label="Close help">
       Close
     </button>
     <p class="eyebrow">FoggyMuseum</p>
@@ -286,13 +286,13 @@
         harder ones clearer. Recognition varies with cultural background.
       </p>
     </details>
-    <button class="primary" data-close>Start looking</button>
+    <button class="button button--arrow primary" data-close>Start looking</button>
   </dialog>
   <dialog id="giveup-dialog" aria-labelledby="giveup-title">
     <h2 id="giveup-title">Reveal the artwork?</h2>
     <p>This will end your current visit and reveal the painting.</p>
     <div class="result-actions">
-      <button class="secondary" data-close>Keep looking</button><button class="primary"
+      <button class="button secondary" data-close>Keep looking</button><button class="button primary button--arrow"
         id="confirm-giveup">Reveal painting</button>
     </div>
   </dialog>
