@@ -208,9 +208,6 @@ main {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 12px;
-  background: var(--gallery);
-  border: 1px solid var(--line);
   gap: 20px;
 }
 
