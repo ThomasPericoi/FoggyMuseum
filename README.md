@@ -100,7 +100,8 @@ alternative titles or translations, not misspellings or repeated artist names.
 Artwork descriptions should be short original summaries rather than copied text.
 
 The difficulty label is an editorial estimate of recognition for a general
-audience. It does not change the blur levels or number of attempts.
+audience. It also scales the blur (easier paintings stay foggier, harder ones
+clearer) but not the number of attempts.
 
 ## Deployment
 
