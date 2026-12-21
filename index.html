@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Foggy Museum — Art comes into focus</title>
+  <meta name="description"
+    content="One painting. Five chances. A daily invitation to look a little closer. Discover familiar masterpieces in a quiet art guessing game." />
+  <meta name="theme-color" content="#f6f4ee" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Foggy Museum — Art comes into focus" />
+  <meta property="og:description"
+    content="One painting. Five chances. Discover a masterpiece, one glimpse at a time." />
+  <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="js/app.js"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#guess">Skip to guess</a>
+  <header class="site-header">
+    <a class="wordmark" href="./">Foggy<span>Museum</span><span class="brand-dot">.</span></a>
+    <nav aria-label="Information">
+      <button class="text-button" id="help-open">How to play</button>
+    </nav>
+  </header>
+  <main aria-label="FoggyMuseum art guessing game">
+    <div class="exhibition-bar">
+      <div class="exhibition-name">
+        <span id="exhibition">EXHIBITION No. 001</span><span class="date" id="date"></span>
+      </div>
+      <nav class="modes" aria-label="Game mode">
+        <a id="daily-link" href="./">Daily</a><a id="random-link" href="?mode=random">Random </a>
+      </nav>
+    </div>
+    <div id="random-controls" class="random-controls" hidden>
+      <div class="challenge-reference">
+        <span class="challenge-code">ID <span id="painting-code"></span></span>
+        <button id="copy-link" class="text-button" type="button">
+          Copy link
+        </button>
+      </div>
+      <button id="change-random" class="text-button" type="button">
+        Another painting
+      </button>
+      <textarea id="link-output" aria-label="Copy this painting’s link" readonly hidden></textarea>
+    </div>
+    <div class="exhibition-room">
+      <section class="gallery" aria-label="The painting">
+        <div id="image-loading" class="image-status" role="status">
+          Hanging today’s painting…
+        </div>
+        <figure id="painting-frame" hidden>
+          <div class="painting-clip">
+            <img id="painting" alt="A blurred painting to identify" draggable="false" />
+          </div>
+        </figure>
+        <div id="image-error" class="image-status" hidden>
+          <p>The painting couldn’t be loaded.</p>
+          <button id="retry-image" class="secondary">Try again</button>
+        </div>
+      </section>
+      <section class="interaction" aria-label="Guess the painting">
+        <p id="difficulty" class="eyebrow" title="Estimated recognisability for a general audience">
+        </p>
+        <div id="attempt-line" class="attempt-line">
+          <div id="attempts" class="attempts" aria-label="Five attempts remaining"></div>
+          <span id="attempt-label">Glimpse 1 of 5</span>
+        </div>
+        <div id="play-area">
+          <form id="guess-form" autocomplete="off">
+            <label for="guess">Which painting is this?</label>
+            <div class="input-row">
+              <div class="search-wrap">
+                <input id="guess" disabled aria-describedby="hint"
+                  placeholder="Painting, artist or year…" role="combobox" aria-autocomplete="list"
+                  aria-expanded="false" aria-controls="suggestions" autocomplete="off"
+                  spellcheck="false" />
+                <ul id="suggestions" role="listbox" hidden></ul>
+              </div>
+              <button id="submit" class="primary" disabled>
+                Submit guess
+              </button>
+            </div>
+          </form>
+          <p id="hint" class="input-hint">
+            Select a painting from the collection.
+          </p>
+          <div class="guess-actions">
+            <button id="skip" class="text-button" disabled>
+              Skip a glimpse
+            </button>
+            <button id="give-up" class="text-button" disabled>
+              Reveal artwork
+            </button>
+          </div>
+          <ol id="history" aria-label="Previous guesses"></ol>
+        </div>
+        <div id="reveal" hidden tabindex="-1">
+          <p class="eyebrow" id="result"></p>
+          <h2 id="art-title"></h2>
+          <p id="art-artist" class="artist"></p>
+          <p id="art-collection" class="collection"></p>
+          <p id="art-description" class="description"></p>
+          <a id="art-source" target="_blank" rel="noopener noreferrer" class="source">Artwork
+            information: Wikipedia</a>
+          <p class="image-credit">
+            <a id="art-image-source" target="_blank" rel="noopener noreferrer"></a>
+            ·
+            <a id="art-license" target="_blank" rel="noopener noreferrer"></a>
+          </p>
+          <div class="result-actions">
+            <button id="share" class="primary">Share your visit</button><button id="next-random"
+              class="secondary">
+              Discover another
+            </button>
+          </div>
+          <textarea id="share-text" aria-label="Copy your result" readonly hidden></textarea>
+        </div>
+        <p id="feedback" role="status" class="feedback"></p>
+        <p id="storage-warning" class="feedback" hidden>
+          Browser storage is unavailable. Progress will last for this visit
+          only.
+        </p>
+      </section>
+    </div>
+    <div class="next-exhibition">
+      <p>Next exhibition opens in <span id="countdown">—</span></p>
+      <a id="today-link" href="./" hidden>Visit today’s exhibition</a>
+    </div>
+  </main>
+  <dialog id="help-dialog" aria-labelledby="help-title">
+    <button class="close text-button" data-close aria-label="Close help">
+      Close
+    </button>
+    <p class="eyebrow">FoggyMuseum</p>
+    <h2 id="help-title"><em>Art comes into focus</em></h2>
+
+    <p>
+      Identify a familiar painting through the fog. You have five chances.
+    </p>
+    <ol>
+      <li>Search by painting, artist or year and select a title.</li>
+      <li>
+        Each incorrect guess or skipped glimpse brings the work into sharper
+        focus.
+      </li>
+      <li>
+        Find the painting, or stay for the full reveal after your fifth
+        attempt.
+      </li>
+    </ol>
+    <p>
+      Daily exhibitions change at midnight in Paris. Random mode is always
+      open. In Random mode, copy the painting’s link to challenge a friend.
+      Your game progress is saved on this browser.
+    </p>
+    <details class="difficulty-guide">
+      <summary>About the difficulty levels</summary>
+      <dl>
+        <div>
+          <dt>Easy</dt>
+          <dd>Recognisable to almost everyone.</dd>
+        </div>
+        <div>
+          <dt>Medium</dt>
+          <dd>Fairly well-known works.</dd>
+        </div>
+        <div>
+          <dt>Hard</dt>
+          <dd>Less familiar, a little more niche.</dd>
+        </div>
+        <div>
+          <dt>Expert</dt>
+          <dd>Mostly known to art enthusiasts.</dd>
+        </div>
+      </dl>
+      <p>
+        Editorial estimates of familiarity, not blur. Recognition varies with
+        cultural background.
+      </p>
+    </details>
+    <button class="primary" data-close>Start looking</button>
+  </dialog>
+  <dialog id="giveup-dialog" aria-labelledby="giveup-title">
+    <h2 id="giveup-title">Reveal the artwork?</h2>
+    <p>This will end your current visit and reveal the painting.</p>
+    <div class="result-actions">
+      <button class="secondary" data-close>Keep looking</button><button class="primary"
+        id="confirm-giveup">Reveal painting</button>
+    </div>
+  </dialog>
+  <noscript>
+    <p class="noscript">Please enable JavaScript to enter the gallery.</p>
+  </noscript>
+  <script data-goatcounter="https://foggy-museum.goatcounter.com/count" async
+    src="//gc.zgo.at/count.js"></script>
+</body>
+
+</html>

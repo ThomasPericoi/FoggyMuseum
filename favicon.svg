@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>FoggyMuseum</title>
+  <rect width="64" height="64" rx="8" fill="#f6f4ee"/>
+  <path fill="#24483c" fill-rule="evenodd" d="M12 8h40v48H12zm5 5v38h30V13z"/>
+  <path fill="none" stroke="#9a8458" stroke-width="2" d="M22 18h20v28H22z"/>
+  <path fill="#24483c" d="M24 39l7-9 9 12H24z"/>
+  <circle cx="37" cy="25" r="3" fill="#9a8458"/>
+</svg>
