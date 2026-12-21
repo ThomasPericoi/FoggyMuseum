@@ -204,12 +204,11 @@ main {
 
 /*____________________________________ ARTWORK PRESENTATION ____________________________________*/
 .gallery {
-  min-height: 380px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: clamp(20px, 3vw, 36px);
+  padding: 12px;
   background: var(--gallery);
   border: 1px solid var(--line);
   gap: 20px;
@@ -227,6 +226,13 @@ main {
 .painting-clip {
   overflow: hidden;
   background: #d9d4c8;
+}
+
+.artwork-image,
+#artwork-fullscreen {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  user-select: none;
 }
 
 #artwork-open {
@@ -428,11 +434,13 @@ input::placeholder {
   color: var(--muted);
   margin: 7px 0 0;
 }
+
 .site-footer {
   display: flex;
   justify-content: center;
   padding: 8px var(--page-gutter) 24px;
 }
+
 .signature {
   display: inline-flex;
   align-items: center;
@@ -443,26 +451,31 @@ input::placeholder {
   font-weight: 700;
   text-decoration: none;
 }
+
 .signature:hover,
 .signature:focus-visible {
   color: var(--green);
   text-decoration: none;
 }
+
 .signature-logo {
   width: 32px;
   height: 32px;
   flex: 0 0 auto;
   overflow: visible;
 }
+
 .signature-logo-pupil {
   transform-box: fill-box;
   transform-origin: center;
   transition: transform 180ms ease;
 }
+
 .signature:hover .signature-logo-pupil,
 .signature:focus-visible .signature-logo-pupil {
   transform: translateX(30px);
 }
+
 .signature-tagline {
   transform: scaleY(1.75) skewX(5deg);
 }
@@ -558,9 +571,7 @@ dialog::backdrop {
   max-width: none;
   max-height: none;
   margin: 0;
-  padding: max(16px, env(safe-area-inset-top))
-    max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom))
-    max(16px, env(safe-area-inset-left));
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
   border: 0;
   background: #171a17;
   color: #f6f4ee;
@@ -797,43 +808,54 @@ dialog ol {
   :root {
     --content-width: 1120px;
   }
+
   .artwork-image {
     max-height: 520px;
   }
 }
+
 @media (max-width: 850px) {
   .exhibition-room {
     grid-template-columns: 1fr;
     gap: 28px;
     padding: 28px 0 32px;
   }
+
   .gallery {
     min-height: 0;
   }
+
   .artwork-image {
     max-height: 340px;
   }
+
   .interaction {
     max-width: 520px;
   }
+
   .input-row {
     flex-direction: row;
   }
+
   .attempt-line {
     margin: 12px 0 20px;
   }
+
   .date {
     display: none;
   }
 }
+
 @media (max-width: 520px) {
   .site-header {
     padding: 16px 20px;
     gap: 12px;
   }
+
   .wordmark {
     font-size: 24px;
   }
+
   .site-footer {
     padding-bottom: 20px;
   }
@@ -842,65 +864,83 @@ dialog ol {
     font-size: 29px;
     letter-spacing: -1px;
   }
+
   h2 {
     font-size: 29px;
   }
+
   .exhibition-bar {
     gap: 12px;
   }
+
   .exhibition-name {
     font-size: 9px;
     gap: 8px;
     letter-spacing: 1px;
   }
+
   .modes {
     gap: 16px;
   }
+
   .random-controls {
     gap: 4px 12px;
   }
+
   .challenge-reference {
     gap: 14px;
   }
+
   .random-controls .text-button {
     font-size: 11px;
   }
+
   .artwork-image {
     max-height: 280px;
   }
+
   .exhibition-room {
     gap: 24px;
     padding: 24px 0 32px;
   }
+
   .guess-form label {
     font-size: 25px;
     margin-bottom: 14px;
   }
+
   .input-row {
     flex-direction: column;
   }
+
   .museum-label {
     padding-left: 18px;
   }
-  .result-actions > button {
+
+  .result-actions>button {
     flex: 1 1 140px;
   }
+
   dialog {
     padding: 36px 24px 28px;
   }
+
   .next-exhibition {
     padding: 22px 0;
   }
 }
+
 @media (min-width: 575px) {
   .signature {
     font-size: 16px;
   }
+
   .signature-logo {
     width: 48px;
     height: 48px;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;

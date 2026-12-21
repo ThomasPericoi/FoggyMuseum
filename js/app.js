@@ -17,6 +17,11 @@ import {
 /*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
 
 const byId = (id) => document.getElementById(id);
+for (const image of [byId("painting"), byId("artwork-fullscreen")]) {
+  image.addEventListener("contextmenu", (event) => event.preventDefault());
+  image.addEventListener("dragstart", (event) => event.preventDefault());
+}
+
 let paintings,
   state,
   painting,
@@ -228,7 +233,7 @@ function suggest() {
   byId("suggestions").hidden = !matches.length;
   byId("guess").setAttribute("aria-expanded", String(!!matches.length));
   byId("hint").textContent = matches.length
-    ? "Select a painting from the collection. Search by artistic style too."
+    ? "Select a painting from the collection."
     : "No matching paintings. Try an artist, style or another title.";
 }
 byId("guess").addEventListener("input", suggest);
@@ -256,7 +261,7 @@ byId("guess").addEventListener("keydown", (e) => {
             ? 0
             : matches.length - 1
           : (active + (e.key === "ArrowDown" ? 1 : -1) + matches.length) %
-              matches.length,
+          matches.length,
       );
   } else if (e.key === "Enter" && !byId("suggestions").hidden && active >= 0) {
     e.preventDefault();
@@ -465,10 +470,10 @@ async function start() {
   state = validState(saved, paintings, id)
     ? saved
     : {
-        painting: id,
-        guesses: [],
-        gaveUp: false,
-      };
+      painting: id,
+      guesses: [],
+      gaveUp: false,
+    };
   delete state.visit; // Discard the old statistics identifier on restored games.
   painting = paintings.find((p) => p.id === id);
   byId("difficulty").textContent =
@@ -489,11 +494,11 @@ async function start() {
   byId("date").textContent =
     mode === "daily"
       ? new Intl.DateTimeFormat("en-GB", {
-          day: "numeric",
-          month: "long",
-          year: "numeric",
-          timeZone: "UTC",
-        }).format(new Date(date))
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        timeZone: "UTC",
+      }).format(new Date(date))
       : "";
   write(storageKey, state);
   render();
