@@ -105,6 +105,18 @@ textarea:focus-visible {
   display: none !important;
 }
 
+/* The lights dim between the game and the gallery. Browsers without support just change page. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 0.5s;
+  }
+}
+
 /*____________________________________ HEADER AND EXHIBITION NAVIGATION ____________________________________*/
 .site-header {
   max-width: calc(var(--content-width) + 2 * var(--page-gutter));
@@ -142,6 +154,11 @@ textarea:focus-visible {
   gap: 26px;
 }
 
+
+a.text-button {
+  display: inline-flex;
+  align-items: center;
+}
 
 .eyebrow {
   font-weight: 600;
@@ -964,7 +981,7 @@ dialog ol {
     padding-left: 18px;
   }
 
-  .result-actions>button {
+  .result-actions>* {
     flex: 1 1 140px;
   }
 
