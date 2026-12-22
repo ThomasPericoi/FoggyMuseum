@@ -301,7 +301,7 @@ function render() {
   renderAttempts(state, painting, { won, finished, attempts });
   byId("play-area").hidden = finished;
   byId("reveal").hidden = !finished;
-  byId("see-gallery").hidden = !won;
+  byId("see-gallery").hidden = !won || mode !== "daily";
   byId("submit").disabled = !selected || !imageReady || finished;
   byId("guess").disabled = !imageReady || finished;
   byId("skip").disabled = !imageReady || finished;

@@ -19,11 +19,11 @@ export function write(key, value) {
   }
 }
 
-/** Every valid daily or random game saved on this browser, finished or not. */
-export function savedGames(paintings) {
+/** Every valid game saved on this browser, finished or not, optionally of a single mode. */
+export function savedGames(paintings, mode = "") {
   try {
     return Object.keys(localStorage)
-      .filter((key) => /^foggymuseum:(daily:|random)/.test(key))
+      .filter((key) => key.startsWith(`foggymuseum:${mode}`))
       .map(read)
       .filter((saved) => validState(saved, paintings, saved?.painting));
   } catch {
