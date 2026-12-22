@@ -149,8 +149,9 @@ ASCII artist-name and artwork-title, separated by a hyphen:
 vincent-van-gogh_the-starry-night.jpg
 ```
 
-Always add new artworks at the end of the file and never reorder or remove
-entries: shared gallery links identify paintings by their position.
+Keep the catalogue sorted alphabetically by title. Shared gallery links use
+positions in that alphabetical order; reordering or inserting entries can change
+the paintings represented by previously shared links.
 
 Keep catalogue entries and public IDs stable. Public IDs are permanent challenge
 references and are not derived from catalogue positions. Add each new `id` to
@@ -193,7 +194,7 @@ changes.
 
 ## Credits
 
-The catalogue contains 100 bundled artwork reproductions. Source, licence and
+The catalogue contains 134 catalogue entries. Source, licence and
 credit information is preserved in the catalogue and shown in the museum label
 after reveal.
 
