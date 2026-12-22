@@ -105,7 +105,7 @@ function renderGallery(museum) {
   const ownGames = savedGames(paintings);
   const glimpses = visiting
     ? decodeGallery(code, paintings.length)
-    : collectGlimpses(paintings, ownGames);
+    : collectGlimpses(paintings, savedGames(paintings, "daily"));
   if (visiting) {
     byId("gallery-title").textContent = "A friend’s gallery";
     byId("own-gallery").removeAttribute("aria-current");
@@ -113,10 +113,11 @@ function renderGallery(museum) {
   if (!glimpses)
     throw Error("This gallery link is not valid. Ask your friend to copy it again.");
 
+  const ranked = rankWorks(paintings, glimpses);
   const pins = visiting
     ? decodePins(paintings, link.get("top") ?? "")
-    : savedPins();
-  const works = pinnedFirst(rankWorks(paintings, glimpses), pins);
+    : savedPins().filter((id) => ranked.some(({ painting }) => painting.id === id));
+  const works = pinnedFirst(ranked, pins);
   const todayId = dailyPainting(daily, dateInZone(daily.timezone));
   const hideToday =
     visiting &&
