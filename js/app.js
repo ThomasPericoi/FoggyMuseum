@@ -481,14 +481,9 @@ async function start() {
   function tick() {
     const now = Date.now();
     if (now >= deadline) deadline = nextDailyTime(daily.timezone, now);
-    const s = Math.ceil((deadline - now) / 1000);
-    byId("countdown").textContent = [
-      Math.floor(s / 3600),
-      Math.floor((s % 3600) / 60),
-      s % 60,
-    ]
-      .map((n) => String(n).padStart(2, "0"))
-      .join(" : ");
+    const minutes = Math.ceil((deadline - now) / 60000);
+    const hours = Math.floor(minutes / 60);
+    byId("countdown").textContent = `${hours}h ${String(minutes % 60).padStart(2, "0")}m`;
     byId("today-link").hidden = mode !== "daily" || date === dateInZone(daily.timezone);
   }
   tick();

@@ -42,7 +42,8 @@
     <nav aria-label="Museum">
       <a class="inline-link text-button" href="./">Daily</a>
       <a class="inline-link text-button" href="./?mode=random">Random</a>
-      <a id="own-gallery" class="inline-link text-button" href="gallery.html" aria-current="page">Your gallery</a>
+      <a id="own-gallery" class="inline-link text-button" href="gallery.html"
+        aria-current="page">Your gallery</a>
     </nav>
   </header>
   <main id="main">
@@ -52,8 +53,10 @@
           <h1 id="gallery-title">Your gallery</h1>
           <p id="gallery-summary" class="gallery-summary" role="status">Hanging the paintings…</p>
         </div>
-        <button id="share-gallery" class="button primary button--arrow" type="button" hidden>Share your gallery</button>
-        <a id="gallery-play" class="button primary button--arrow" href="./" hidden>Play today’s painting</a>
+        <button id="share-gallery" class="button primary button--arrow" type="button" hidden>Share
+          your gallery</button>
+        <a id="gallery-play" class="button primary button--arrow" href="./" hidden>Play today’s
+          painting</a>
       </div>
       <p id="share-feedback" class="share-feedback" role="status"></p>
       <textarea id="share-output" aria-label="Copy your gallery link" readonly hidden></textarea>
@@ -62,14 +65,16 @@
       <div id="highlights" class="wall highlights"></div>
       <section id="long-gallery" class="long-gallery" aria-labelledby="long-gallery-title" hidden>
         <h2 id="long-gallery-title">The long gallery</h2>
-        <p class="long-gallery-intro">Early guesses and harder paintings earn richer frames and more light.</p>
+        <p class="long-gallery-intro">Early guesses and harder paintings earn richer frames and more
+          light.</p>
         <ul id="tier-key" class="tier-key" aria-label="Frames by score"></ul>
         <div id="collection" class="wall"></div>
       </section>
     </div>
     <section class="way-out">
       <p id="remaining" class="remaining"></p>
-      <a id="way-out-link" class="button primary button--arrow" href="./?mode=random" hidden>Find another painting</a>
+      <a id="way-out-link" class="button primary button--arrow" href="./?mode=random" hidden>Sharpen
+        your expertise</a>
     </section>
   </main>
   <footer class="site-footer">
@@ -114,7 +119,8 @@
     <article class="work veiled">
       <div class="work-label">
         <p class="work-title">Still in the fog</p>
-        <p class="work-score">This is today’s painting. <a class="inline-link" href="./">Play it</a> to see it here.</p>
+        <p class="work-score">This is today’s painting. <a class="inline-link" href="./">Play it</a>
+          to see it here.</p>
       </div>
     </article>
   </template>
@@ -128,7 +134,8 @@
       <p id="art-artist" class="artist"></p>
       <p id="art-collection" class="collection"></p>
       <p id="art-description" class="description"></p>
-      <a id="art-source" target="_blank" rel="noopener noreferrer" class="inline-link source">Artwork
+      <a id="art-source" target="_blank" rel="noopener noreferrer"
+        class="inline-link source">Artwork
         information: Wikipedia</a>
       <p class="image-credit">
         <a class="inline-link" id="art-image-source" target="_blank" rel="noopener noreferrer"></a>
@@ -136,7 +143,8 @@
         <a class="inline-link" id="art-license" target="_blank" rel="noopener noreferrer"></a>
       </p>
       <div class="result-actions">
-        <button id="work-close" class="button primary" type="button" autofocus>Back to the wall</button>
+        <button id="work-close" class="button primary" type="button" autofocus>Back to the
+          wall</button>
         <button id="work-pin" class="button secondary" type="button">Pin to the top 3</button>
       </div>
     </div>

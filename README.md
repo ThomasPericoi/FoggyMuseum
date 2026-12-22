@@ -20,7 +20,7 @@ and can be opened directly with `?painting=ABC234`.
 - Guessing correctly, reaching the final attempt or revealing the artwork
   shows the full image and museum label.
 - Share a copy of your result or a link to the exact challenge.
-- Visit your gallery to see every painting you identified, best scores first,
+- Visit your gallery to see every daily painting you identified, best scores first,
   and share it with a link.
 
 Progress is saved in the browser, independently for each artwork. Random mode

@@ -140,7 +140,7 @@ function renderGallery(museum) {
   const left = paintings.length - works.length;
   byId("gallery-summary").textContent = works.length
     ? `${works.length} of ${plural(paintings.length, "painting")} identified, ${total.toLocaleString("en")} points.`
-    : "The walls are waiting. Identify a painting and it will hang here.";
+    : "The walls are waiting. Identify a daily painting and it will hang here.";
   byId("share-gallery").hidden = visiting || !works.length;
   byId("gallery-play").hidden = !visiting && works.length > 0;
   byId("share-gallery").onclick = () =>

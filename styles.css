@@ -72,10 +72,8 @@ a {
 .inline-link:not(:disabled):hover,
 .inline-link:not(:disabled):focus-visible {
   color: var(--green);
-  background-color: var(--action-hover);
   text-decoration-color: currentColor;
 }
-
 
 .text-button {
   min-height: 44px;
