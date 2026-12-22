@@ -15,6 +15,9 @@ import {
   validState,
 } from "./game.js";
 import { FRAME_COUNT, frameFor } from "./frames.js";
+import { loadCollection } from "./collection.js";
+import { read, savedGames, write as store } from "./storage.js";
+import { copyText } from "./share.js";
 
 /*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
 
@@ -35,20 +38,8 @@ let paintings,
   active = -1,
   touchSelectionPending = false,
   imageReady = false;
-const read = (key) => {
-  try {
-    return JSON.parse(localStorage.getItem(key));
-  } catch {
-    // Treat malformed or unavailable saved data like a missing save.
-    return null;
-  }
-};
 function write(key, value) {
-  try {
-    localStorage.setItem(key, JSON.stringify(value));
-  } catch {
-    byId("storage-warning").hidden = false;
-  }
+  if (!store(key, value)) byId("storage-warning").hidden = false;
 }
 const announce = (message) => {
   byId("feedback").textContent = message;
@@ -85,21 +76,8 @@ function randomPool(excludeId) {
   // Avoid drawing the current work or any painting already identified on this browser.
   const solved = new Set();
   if (state && evaluate(state).won) solved.add(state.painting);
-  try {
-    for (let i = 0; i < localStorage.length; i++) {
-      const key = localStorage.key(i);
-      if (
-        !key?.startsWith("foggymuseum:daily:") &&
-        !key?.startsWith("foggymuseum:random")
-      )
-        continue;
-      const saved = read(key);
-      if (validState(saved, paintings, saved?.painting) && evaluate(saved).won)
-        solved.add(saved.painting);
-    }
-  } catch {
-    // Without storage, only the current visit is available.
-  }
+  for (const saved of savedGames(paintings))
+    if (evaluate(saved).won) solved.add(saved.painting);
   return paintings.filter(
     (item) => item.id !== excludeId && !solved.has(item.id),
   );
@@ -129,21 +107,12 @@ function challengeURL() {
   url.hash = "";
   return url.href;
 }
-async function copyText(text, message, output) {
-  output.hidden = true;
-  try {
-    await navigator.clipboard.writeText(text);
-    announce(message);
-  } catch {
-    output.hidden = false;
-    output.value = text;
-    output.focus();
-    output.select();
-    announce("Copy the selected text to share this challenge.");
-  }
+async function copyAndAnnounce(text, message, output) {
+  const copied = await copyText(text, output);
+  announce(copied ? message : "Copy the selected text to share this challenge.");
 }
 byId("copy-link").onclick = () =>
-  copyText(
+  copyAndAnnounce(
     challengeURL(),
     "Link copied. Your friends will see the same painting.",
     byId("link-output"),
@@ -331,6 +300,7 @@ function render() {
   renderAttempts(state, painting, { won, finished, attempts });
   byId("play-area").hidden = finished;
   byId("reveal").hidden = !finished;
+  byId("see-gallery").hidden = !won;
   byId("submit").disabled = !selected || !imageReady || finished;
   byId("guess").disabled = !imageReady || finished;
   byId("skip").disabled = !imageReady || finished;
@@ -362,7 +332,7 @@ byId("share").onclick = async () => {
     i >= attempts ? "⬜" : state.guesses[i] === painting.id ? "🟩" : "🟥",
   ).join("");
   const text = `FoggyMuseum ${mode === "daily" ? "#" + exhibitionNumber(date) : "· " + painting.shareId}\n🎨 ${won ? attempts : "X"}/5\n${squares}\n${challengeURL()}`;
-  await copyText(
+  await copyAndAnnounce(
     text,
     "Your spoiler-free result has been copied.",
     byId("share-text"),
@@ -404,19 +374,10 @@ byId("retry-image").onclick = loadImage;
 /*____________________________________ CATALOGUE LOADING AND CHALLENGE RESTORATION ____________________________________*/
 
 async function start() {
-  // Load both data files together, then validate them before restoring a challenge.
-  const responses = await Promise.all(
-    ["paintings", "daily"].map(async (name) => {
-      const r = await fetch(`data/${name}.json`);
-      if (!r.ok)
-        throw Error(
-          "The collection could not be loaded. Please refresh to try again.",
-        );
-      return r.json();
-    }),
-  );
-  paintings = responses[0];
-  const { rotation } = responses[1];
+  // Validate the collection before restoring a challenge.
+  const collection = await loadCollection();
+  paintings = collection.paintings;
+  const { rotation } = collection;
   if (
     !Array.isArray(paintings) ||
     !paintings.every((item) => /^[A-Z2-9]{6}$/.test(item.shareId)) ||
