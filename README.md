@@ -27,6 +27,23 @@ Progress is saved in the browser, independently for each artwork. Random mode
 does not immediately repeat paintings already identified on the same browser.
 No account or personal information is required.
 
+> [!NOTE]
+> **Reset local progress**
+>
+> Open the browser console on Foggy Museum and run:
+>
+> ```js
+> Object.keys(localStorage)
+>   .filter((key) => key.startsWith("foggymuseum:"))
+>   .forEach((key) => localStorage.removeItem(key));
+>
+> location.reload();
+> ```
+>
+> This clears Foggy Museum's saved progress on the current site and browser,
+> including identified artworks, then reloads the page. Other localStorage
+> entries are left untouched.
+
 ## Gallery and scores
 
 | Glimpse | Easy | Medium | Hard | Expert |
@@ -110,7 +127,7 @@ assets/
   used for attempts, guess history and museum labels.
 - [`data/paintings.json`](data/paintings.json) contains the catalogue,
   challenge IDs and artwork metadata.
-- [`data/daily.json`](data/daily.json) contains the daily rotation.
+- [`data/daily.json`](data/daily.json) contains `timezone`, `startDate` and the daily `rotation`. These settings drive artwork selection, exhibition numbering and the midnight countdown; no start date is hardcoded in JavaScript.
 - [`assets/paintings/`](assets/paintings/) contains the bundled artwork
   reproductions.
 

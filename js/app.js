@@ -5,7 +5,7 @@ import {
   BLUR,
   BLUR_SCALE,
   validDate,
-  dateInParis,
+  dateInZone,
   nextDailyTime,
   exhibitionNumber,
   dailyPainting,
@@ -28,6 +28,7 @@ for (const image of [byId("painting"), byId("artwork-fullscreen")]) {
 }
 
 let paintings,
+  daily,
   state,
   painting,
   storageKey,
@@ -67,7 +68,7 @@ byId("confirm-giveup").onclick = () => {
   byId("reveal").focus({ preventScroll: true });
 };
 byId("daily-link").onclick = () => {
-  byId("daily-link").href = `?daily=${dateInParis()}`;
+  if (daily) byId("daily-link").href = `?daily=${dateInZone(daily.timezone)}`;
 };
 
 /*____________________________________ RANDOM SELECTION AND STABLE CHALLENGE LINKS ____________________________________*/
@@ -331,7 +332,7 @@ byId("share").onclick = async () => {
   const squares = Array.from({ length: 5 }, (_, i) =>
     i >= attempts ? "⬜" : state.guesses[i] === painting.id ? "🟩" : "🟥",
   ).join("");
-  const text = `FoggyMuseum ${mode === "daily" ? "#" + exhibitionNumber(date) : "· " + painting.shareId}\n🎨 ${won ? attempts : "X"}/5\n${squares}\n${challengeURL()}`;
+  const text = `FoggyMuseum ${mode === "daily" ? "#" + exhibitionNumber(date, daily.startDate) : "· " + painting.shareId}\n🎨 ${won ? attempts : "X"}/5\n${squares}\n${challengeURL()}`;
   await copyAndAnnounce(
     text,
     "Your spoiler-free result has been copied.",
@@ -377,7 +378,8 @@ async function start() {
   // Validate the collection before restoring a challenge.
   const collection = await loadCollection();
   paintings = collection.paintings;
-  const { rotation } = collection;
+  daily = collection.daily;
+  const { rotation } = daily;
   if (
     !Array.isArray(paintings) ||
     !paintings.every((item) => /^[A-Z2-9]{6}$/.test(item.shareId)) ||
@@ -392,8 +394,8 @@ async function start() {
     params.has("painting") || params.get("mode") === "random"
       ? "random"
       : "daily";
-  date = params.get("daily") || dateInParis();
-  if (mode === "daily" && (!validDate(date) || date > dateInParis()))
+  date = params.get("daily") || dateInZone(daily.timezone);
+  if (mode === "daily" && (!validDate(date) || date > dateInZone(daily.timezone)))
     throw Error(
       "This exhibition date is unavailable. Visit today’s exhibition using Daily above.",
     );
@@ -411,7 +413,7 @@ async function start() {
   const legacy = mode === "random" ? read("foggymuseum:random") : null;
   let id;
   if (mode === "daily") {
-    id = dailyPainting(rotation, date);
+    id = dailyPainting(daily, date);
   } else if (params.has("painting")) {
     const code = params.get("painting").trim().toUpperCase();
     const match = paintings.find((item) => item.shareId === code);
@@ -447,7 +449,7 @@ async function start() {
   painting = paintings.find((p) => p.id === id);
   if (mode === "random")
     state.frame ??= Math.floor(Math.random() * FRAME_COUNT);
-  showFrame(mode === "daily" ? exhibitionNumber(date) - 1 : state.frame);
+  showFrame(mode === "daily" ? exhibitionNumber(date, daily.startDate) - 1 : state.frame);
   byId("difficulty").textContent =
     `Estimated difficulty · ${painting.difficulty}`;
   if (mode === "random") {
@@ -461,7 +463,7 @@ async function start() {
   }
   byId("exhibition").textContent =
     mode === "daily"
-      ? `EXHIBITION No. ${String(exhibitionNumber(date)).padStart(3, "0")}`
+      ? `EXHIBITION No. ${String(exhibitionNumber(date, daily.startDate)).padStart(3, "0")}`
       : "RANDOM EXHIBITION";
   byId("date").textContent =
     mode === "daily"
@@ -475,10 +477,10 @@ async function start() {
   write(storageKey, state);
   render();
   loadImage();
-  let deadline = nextDailyTime();
+  let deadline = nextDailyTime(daily.timezone);
   function tick() {
     const now = Date.now();
-    if (now >= deadline) deadline = nextDailyTime(now);
+    if (now >= deadline) deadline = nextDailyTime(daily.timezone, now);
     const s = Math.ceil((deadline - now) / 1000);
     byId("countdown").textContent = [
       Math.floor(s / 3600),
@@ -487,7 +489,7 @@ async function start() {
     ]
       .map((n) => String(n).padStart(2, "0"))
       .join(" : ");
-    byId("today-link").hidden = mode !== "daily" || date === dateInParis();
+    byId("today-link").hidden = mode !== "daily" || date === dateInZone(daily.timezone);
   }
   tick();
   setInterval(tick, 1000);

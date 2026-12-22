@@ -8,8 +8,7 @@ export const normalize = (value) =>
     .toLowerCase()
     .trim();
 
-/* Paris-time calendar helpers keep daily challenges aligned across time zones. */
-export const DAILY_START_DATE = "2026-12-21";
+/* Calendar helpers use the settings supplied by daily.json. */
 
 export function validDate(date) {
   return (
@@ -18,9 +17,9 @@ export function validDate(date) {
     new Date(date).toISOString().slice(0, 10) === date
   );
 }
-export function dateInParis(now = Date.now()) {
+export function dateInZone(timezone, now = Date.now()) {
   const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Europe/Paris",
+    timeZone: timezone,
     year: "numeric",
     month: "2-digit",
     day: "2-digit",
@@ -29,26 +28,26 @@ export function dateInParis(now = Date.now()) {
     .map((type) => parts.find((p) => p.type === type).value)
     .join("-");
 }
-export function nextDailyTime(now = Date.now()) {
-  const today = dateInParis(now);
+export function nextDailyTime(timezone, now = Date.now()) {
+  const today = dateInZone(timezone, now);
   let low = now,
     high = now + 48 * 3600000;
-  // Binary-search the next Paris date boundary; its elapsed length varies with DST.
+  // Binary-search the next local date boundary; its elapsed length varies with DST.
   while (high - low > 1) {
     const middle = Math.floor((high + low) / 2);
-    if (dateInParis(middle) === today) low = middle;
+    if (dateInZone(timezone, middle) === today) low = middle;
     else high = middle;
   }
   return high;
 }
-export function exhibitionNumber(date) {
+export function exhibitionNumber(date, startDate) {
   return (
-    Math.floor((Date.parse(date) - Date.parse(DAILY_START_DATE)) / 86400000) + 1
+    Math.floor((Date.parse(date) - Date.parse(startDate)) / 86400000) + 1
   );
 }
 
 /* Pure game rules: these functions don't read from the DOM or browser storage. */
-export function dailyPainting(rotation, date, startDate = DAILY_START_DATE) {
+export function dailyPainting({ rotation, startDate }, date) {
   const day = Math.floor((Date.parse(date) - Date.parse(startDate)) / 86400000);
   // Normalize negative offsets too, so historical challenge links still rotate.
   return rotation[

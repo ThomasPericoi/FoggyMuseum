@@ -1,5 +1,5 @@
 import { renderMuseumLabel } from "./components/museum-label.js";
-import { dailyPainting, dateInParis, evaluate } from "./game.js";
+import { dailyPainting, dateInZone, evaluate } from "./game.js";
 import {
   HIGHLIGHTS,
   TIER_FLOORS,
@@ -98,7 +98,7 @@ function savedPins() {
 }
 
 function renderGallery(museum) {
-  const { paintings, rotation } = museum;
+  const { paintings, daily } = museum;
   const link = new URLSearchParams(location.search);
   const code = link.get("works");
   const visiting = code !== null;
@@ -117,7 +117,7 @@ function renderGallery(museum) {
     ? decodePins(paintings, link.get("top") ?? "")
     : savedPins();
   const works = pinnedFirst(rankWorks(paintings, glimpses), pins);
-  const todayId = dailyPainting(rotation, dateInParis());
+  const todayId = dailyPainting(daily, dateInZone(daily.timezone));
   const hideToday =
     visiting &&
     !ownGames.some((game) => game.painting === todayId && evaluate(game).finished);
