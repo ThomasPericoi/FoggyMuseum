@@ -18,7 +18,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Edgar Degas / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "almond-blossom",
@@ -41,7 +41,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Vincent van Gogh / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "ambassadors",
@@ -63,7 +63,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Hans Holbein the Younger / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "american-gothic",
@@ -131,6 +131,30 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "art-of-painting",
+    "shareId": "V8FS2K",
+    "title": "The Art of Painting",
+    "aliases": [
+      "De schilderkunst",
+      "The Allegory of Painting",
+      "The Painter in His Studio",
+      "L’Art de la peinture"
+    ],
+    "artist": "Johannes Vermeer",
+    "date": "c. 1666–1668",
+    "movement": "Baroque",
+    "difficulty": "Hard",
+    "collection": "Kunsthistorisches Museum, Vienna",
+    "description": "A curtain draws us into a studio where a painter, seen from behind, depicts a model dressed as Clio, the muse of history.",
+    "image": "assets/paintings/johannes-vermeer_the-art-of-painting.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Art_of_Painting",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:The_Art_of_Painting.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:The_Art_of_Painting.jpg#Licensing",
+    "imageCredit": "Johannes Vermeer / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "astronomer",
     "shareId": "8KAS7A",
     "title": "The Astronomer",
@@ -139,7 +163,7 @@
     ],
     "artist": "Johannes Vermeer",
     "date": "1668",
-    "movement": "Dutch Golden Age painting",
+    "movement": "Baroque",
     "difficulty": "Medium",
     "collection": "Louvre, Paris",
     "description": "A scholar reaches toward a celestial globe in a room lit by a window, connecting observation, learning and the study of the heavens.",
@@ -149,7 +173,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Johannes Vermeer / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "automat",
@@ -235,6 +259,28 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "bar-folies-bergere",
+    "shareId": "B4NT8U",
+    "title": "A Bar at the Folies-Bergère",
+    "aliases": [
+      "Un bar aux Folies Bergère",
+      "The Bar at the Folies-Bergère"
+    ],
+    "artist": "Édouard Manet",
+    "date": "1882",
+    "movement": "Impressionism",
+    "difficulty": "Medium",
+    "collection": "Courtauld Gallery, London",
+    "description": "A barmaid faces the viewer across a counter of bottles and fruit. Behind her, a mirror reveals a crowded music hall and a customer in a top hat.",
+    "image": "assets/paintings/edouard-manet_a-bar-at-the-folies-bergere.jpg",
+    "source": "https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Berg%C3%A8re",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Manet-BarFolies-Bergere.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Manet-BarFolies-Bergere.jpg#Licensing",
+    "imageCredit": "Édouard Manet / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "bedroom",
     "shareId": "TBUXFG",
     "title": "Bedroom in Arles",
@@ -278,6 +324,28 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "birth-venus-cabanel",
+    "shareId": "C8VL5A",
+    "title": "The Birth of Venus (Cabanel)",
+    "aliases": [
+      "La Naissance de Vénus",
+      "The Birth of Venus"
+    ],
+    "artist": "Alexandre Cabanel",
+    "date": "1863",
+    "movement": "Academic art",
+    "difficulty": "Medium",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "Venus reclines on the crest of a wave beneath a flight of cherubs. Napoleon III bought the painting at the Paris Salon of 1863.",
+    "image": "assets/paintings/alexandre-cabanel_the-birth-of-venus.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Birth_of_Venus_(Cabanel)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:1863_Alexandre_Cabanel_-_The_Birth_of_Venus.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:1863_Alexandre_Cabanel_-_The_Birth_of_Venus.jpg#Licensing",
+    "imageCredit": "Alexandre Cabanel / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "black-square",
     "shareId": "N7H6GT",
     "title": "Black Square",
@@ -298,7 +366,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Kazimir Malevich / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "blue-boy",
@@ -319,7 +387,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Thomas Gainsborough / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "boating-party",
@@ -385,7 +453,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Caravaggio / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "card-players",
@@ -450,7 +518,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "John Singer Sargent / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "composition-red-blue-yellow",
@@ -473,7 +541,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Piet Mondrian / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "composition-vii",
@@ -536,7 +604,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Berthe Morisot / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "creation-adam",
@@ -599,7 +667,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Eugène Delacroix / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "death-socrates",
@@ -620,7 +688,31 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jacques-Louis David / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "descent-from-the-cross",
+    "shareId": "W8P3NE",
+    "title": "The Descent from the Cross",
+    "aliases": [
+      "The Deposition",
+      "El Descendimiento",
+      "De kruisafneming",
+      "La Descente de croix"
+    ],
+    "artist": "Rogier van der Weyden",
+    "date": "c. 1435",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Museo del Prado, Madrid",
+    "description": "The fainting Virgin echoes the curve of Christ’s body as the mourners lower him from the cross.",
+    "image": "assets/paintings/rogier-van-der-weyden_the-descent-from-the-cross.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Descent_from_the_Cross_(van_der_Weyden)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg#Licensing",
+    "imageCredit": "Rogier van der Weyden / Museo del Prado / Google Earth / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "dogs-poker",
@@ -687,6 +779,28 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "fallen-angel",
+    "shareId": "Z7DK3T",
+    "title": "The Fallen Angel",
+    "aliases": [
+      "L’Ange déchu",
+      "Fallen Angel"
+    ],
+    "artist": "Alexandre Cabanel",
+    "date": "1847",
+    "movement": "Academic art",
+    "difficulty": "Medium",
+    "collection": "Musée Fabre, Montpellier",
+    "description": "Cast out of heaven, the angel shields his face with his arm. A single tear catches the light beneath his defiant gaze.",
+    "image": "assets/paintings/alexandre-cabanel_the-fallen-angel.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Fallen_Angel_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Fallen_Angel_%28Alexandre_Cabanel%29.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Fallen_Angel_%28Alexandre_Cabanel%29.jpg#Licensing",
+    "imageCredit": "Alexandre Cabanel / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "fighting-temeraire",
     "shareId": "JHZJQP",
     "title": "The Fighting Temeraire",
@@ -749,7 +863,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Giuseppe Pellizza da Volpedo / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "foxes",
@@ -770,7 +884,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Franz Marc / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "garden-delights",
@@ -796,6 +910,30 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "ghent-altarpiece",
+    "shareId": "G5T8MK",
+    "title": "The Ghent Altarpiece",
+    "aliases": [
+      "Ghent Altarpiece",
+      "The Adoration of the Mystic Lamb",
+      "Het Lam Gods",
+      "L’Agneau mystique"
+    ],
+    "artist": "Hubert and Jan van Eyck",
+    "date": "1432",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Saint Bavo’s Cathedral, Ghent",
+    "description": "The open panels bring angels, prophets and pilgrims together around a meadow where a lamb stands on an altar.",
+    "image": "assets/paintings/hubert-and-jan-van-eyck_the-ghent-altarpiece.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ghent_Altarpiece",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jan_and_Hubert_van_Eyck_-_Ghent_Altarpiece.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Jan_and_Hubert_van_Eyck_-_Ghent_Altarpiece.jpg#Licensing",
+    "imageCredit": "Hubert and Jan van Eyck / Google Arts & Culture / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "gleaners",
     "shareId": "BQNM43",
     "title": "The Gleaners",
@@ -815,6 +953,28 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jean-François Millet / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "goldfinch",
+    "shareId": "F7C2QW",
+    "title": "The Goldfinch",
+    "aliases": [
+      "Het puttertje",
+      "Le Chardonneret"
+    ],
+    "artist": "Carel Fabritius",
+    "date": "1654",
+    "movement": "Baroque",
+    "difficulty": "Medium",
+    "collection": "Mauritshuis, The Hague",
+    "description": "A fine chain links the bird’s leg to its perch. The shadows on the pale wall make the painted feeder appear to project into the room.",
+    "image": "assets/paintings/carel-fabritius_the-goldfinch.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg#Licensing",
+    "imageCredit": "Carel Fabritius / Mauritshuis / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
@@ -859,7 +1019,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jean-Auguste-Dominique Ingres / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "great-wave",
@@ -893,7 +1053,7 @@
     ],
     "artist": "Winslow Homer",
     "date": "1899",
-    "movement": "American Realism",
+    "movement": "Realism",
     "difficulty": "Hard",
     "collection": "Metropolitan Museum of Art, New York",
     "description": "A man lies on a damaged boat surrounded by sharks and unsettled seas, with a distant ship on the horizon.",
@@ -903,7 +1063,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Winslow Homer / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "hay-wain",
@@ -925,7 +1085,31 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "John Constable / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "haystacks",
+    "shareId": "M6WD2S",
+    "title": "Stacks of Wheat (End of Summer)",
+    "aliases": [
+      "The Haystacks",
+      "Haystacks",
+      "Les Meules",
+      "Meules, fin de l’été"
+    ],
+    "artist": "Claude Monet",
+    "date": "1890–1891",
+    "movement": "Impressionism",
+    "difficulty": "Medium",
+    "collection": "Art Institute of Chicago",
+    "description": "Near Giverny, Monet painted the same stacks of harvested grain at different hours and seasons. Here their rounded outlines stand out against the distant fields.",
+    "image": "assets/paintings/claude-monet_stacks-of-wheat-end-of-summer.jpg",
+    "source": "https://en.wikipedia.org/wiki/Haystacks_(Monet)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg#Licensing",
+    "imageCredit": "Claude Monet / Art Institute of Chicago / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "horse-fair",
@@ -946,7 +1130,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Rosa Bonheur / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "hunters-in-the-snow",
@@ -970,7 +1154,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Pieter Bruegel the Elder / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "ikb-191",
@@ -1032,7 +1216,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Arnold Böcklin / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "ivan-the-terrible",
@@ -1056,7 +1240,7 @@
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "imageCredit": "Ilya Repin / Wikimedia Commons",
-    "rights": "Public domain reproduction (PD-Art); local reuse restrictions may apply."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "jeuner-herbe",
@@ -1102,7 +1286,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Artemisia Gentileschi / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "kiss",
@@ -1144,7 +1328,32 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "John William Waterhouse / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "lamentation-christ",
+    "shareId": "L6C9WB",
+    "title": "Lamentation of Christ",
+    "aliases": [
+      "The Lamentation over the Dead Christ",
+      "The Dead Christ",
+      "Cristo morto",
+      "Cristo morto e tre dolenti",
+      "La Lamentation sur le Christ mort"
+    ],
+    "artist": "Andrea Mantegna",
+    "date": "c. 1480",
+    "movement": "Renaissance",
+    "difficulty": "Hard",
+    "collection": "Pinacoteca di Brera, Milan",
+    "description": "Mantegna places the viewer at the foot of the stone slab. The foreshortened body fills nearly the entire canvas.",
+    "image": "assets/paintings/andrea-mantegna_lamentation-of-christ.jpg",
+    "source": "https://en.wikipedia.org/wiki/Lamentation_of_Christ_(Mantegna)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg#Licensing",
+    "imageCredit": "Andrea Mantegna / Pinacoteca di Brera / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "las-meninas",
@@ -1232,7 +1441,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Giovanni Boldini / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "madame-x",
@@ -1253,7 +1462,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "John Singer Sargent / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "medusa",
@@ -1275,7 +1484,31 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Caravaggio / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "melencolia-i",
+    "shareId": "M9L3GX",
+    "title": "Melencolia I",
+    "aliases": [
+      "Melancholia I",
+      "Melencolia 1",
+      "Melancholy",
+      "La Mélancolie"
+    ],
+    "artist": "Albrecht Dürer",
+    "date": "1514",
+    "movement": "Renaissance",
+    "difficulty": "Hard",
+    "collection": "Various collections (engraving)",
+    "description": "A winged figure sits lost in thought among idle tools. A magic square hangs on the wall beside an hourglass.",
+    "image": "assets/paintings/albrecht-durer_melencolia-i.jpg",
+    "source": "https://en.wikipedia.org/wiki/Melencolia_I",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Melancholia_I.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Melancholia_I.jpg#Licensing",
+    "imageCredit": "Albrecht Dürer / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "mona-lisa",
@@ -1319,6 +1552,28 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jacques-Louis David / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "night-cafe",
+    "shareId": "Y3FX7H",
+    "title": "The Night Café",
+    "aliases": [
+      "Le Café de nuit",
+      "The Night Cafe"
+    ],
+    "artist": "Vincent van Gogh",
+    "date": "1888",
+    "movement": "Post-Impressionism",
+    "difficulty": "Medium",
+    "collection": "Yale University Art Gallery, New Haven",
+    "description": "A billiard table casts a long shadow across the yellow floor. Van Gogh set the red walls against a green ceiling to make the café feel unsettling.",
+    "image": "assets/paintings/vincent-van-gogh_the-night-cafe.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Van_Gogh_The_Night_Cafe.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_The_Night_Cafe.jpg#Licensing",
+    "imageCredit": "Vincent van Gogh / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
@@ -1383,7 +1638,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Henry Fuseli / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "ninth-wave",
@@ -1406,7 +1661,30 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Ivan Aivazovsky / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "ognissanti-madonna",
+    "shareId": "G7Q4BM",
+    "title": "Ognissanti Madonna",
+    "aliases": [
+      "Madonna Enthroned",
+      "Maestà di Ognissanti",
+      "La Vierge d’Ognissanti"
+    ],
+    "artist": "Giotto",
+    "date": "c. 1310",
+    "movement": "Gothic",
+    "difficulty": "Hard",
+    "collection": "Uffizi Galleries, Florence",
+    "description": "Angels kneel on the steps of a Gothic throne. Against the gold ground, folds of blue cloth give the seated Virgin a striking sense of weight.",
+    "image": "assets/paintings/giotto_ognissanti-madonna.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ognissanti_Madonna",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Giotto%2C_1267_Around-1337_-_Maest%C3%A0_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Giotto%2C_1267_Around-1337_-_Maest%C3%A0_-_Google_Art_Project.jpg#Licensing",
+    "imageCredit": "Giotto / Google Art Project / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "olympia",
@@ -1446,7 +1724,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "John Everett Millais / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "origin-world",
@@ -1489,7 +1767,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Gustave Caillebotte / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "pearl-earring",
@@ -1556,6 +1834,53 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "portrait-man-turban",
+    "shareId": "V6Y9KT",
+    "title": "Portrait of a Man",
+    "aliases": [
+      "Man in a Red Turban",
+      "Portrait of a Man in a Red Turban",
+      "Portrait of a Man (Self Portrait?)",
+      "L’Homme au turban rouge"
+    ],
+    "artist": "Jan van Eyck",
+    "date": "1433",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "National Gallery, London",
+    "description": "A sharply folded red chaperon frames a face turned towards the viewer. The sitter may be Van Eyck himself.",
+    "image": "assets/paintings/jan-van-eyck_portrait-of-a-man.jpg",
+    "source": "https://en.wikipedia.org/wiki/Portrait_of_a_Man_(Self_Portrait%3F)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29_with_frame.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29_with_frame.jpg#Licensing",
+    "imageCredit": "Jan van Eyck / The Yorck Project / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "praying-hands",
+    "shareId": "H4N8RT",
+    "title": "Praying Hands",
+    "aliases": [
+      "Betende Hände",
+      "Study of the Hands of an Apostle",
+      "Mains en prière"
+    ],
+    "artist": "Albrecht Dürer",
+    "date": "1508",
+    "movement": "Renaissance",
+    "difficulty": "Easy",
+    "collection": "Albertina, Vienna",
+    "description": "White highlights trace the knuckles and fingertips in this study on blue paper for the Heller Altarpiece.",
+    "image": "assets/paintings/albrecht-durer_praying-hands.jpg",
+    "source": "https://en.wikipedia.org/wiki/Praying_Hands_(D%C3%BCrer)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg#Licensing",
+    "imageCredit": "Albrecht Dürer / Google Art Project / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "primavera",
     "shareId": "AVF3YG",
     "title": "Primavera",
@@ -1617,7 +1942,31 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Rembrandt van Rijn / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "rhinoceros",
+    "shareId": "R4N6VP",
+    "title": "The Rhinoceros",
+    "aliases": [
+      "Dürer’s Rhinoceros",
+      "Rhinocerus",
+      "Das Rhinozeros",
+      "Le Rhinocéros de Dürer"
+    ],
+    "artist": "Albrecht Dürer",
+    "date": "1515",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Various collections (woodcut)",
+    "description": "Working from reports of a rhinoceros brought to Lisbon, Dürer imagined its hide as overlapping plates of armour.",
+    "image": "assets/paintings/albrecht-durer_the-rhinoceros.jpg",
+    "source": "https://en.wikipedia.org/wiki/D%C3%BCrer%27s_Rhinoceros",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg#Licensing",
+    "imageCredit": "Albrecht Dürer / Christie’s / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "rouen-cathedral",
@@ -1663,7 +2012,7 @@
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "imageCredit": "Caravaggio / Galleria Borghese / Wikimedia Commons",
-    "rights": "Public domain reproduction (PD-Art); local reuse restrictions may apply."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "salvator-mundi",
@@ -1685,7 +2034,7 @@
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "imageCredit": "Leonardo da Vinci (attributed) / Getty Images / Wikimedia Commons",
-    "rights": "Public domain reproduction (PD-Art); local reuse restrictions may apply."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "saturn",
@@ -1775,6 +2124,78 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "self-portrait-fur",
+    "shareId": "D8K3TV",
+    "title": "Self-Portrait with Fur-Trimmed Robe",
+    "aliases": [
+      "Self-Portrait at Twenty-Eight",
+      "Self-Portrait of 1500",
+      "Selbstbildnis im Pelzrock",
+      "Autoportrait à la fourrure"
+    ],
+    "artist": "Albrecht Dürer",
+    "date": "1500",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Alte Pinakothek, Munich",
+    "description": "Dürer looks straight at the viewer, one hand resting on his fur collar. His initials and the year emerge from the dark background.",
+    "image": "assets/paintings/albrecht-durer_self-portrait-with-fur-trimmed-robe.jpg",
+    "source": "https://en.wikipedia.org/wiki/Self-Portrait_(D%C3%BCrer,_Munich)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg#Licensing",
+    "imageCredit": "Albrecht Dürer / Fooh2017 / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "self-portrait-physalis",
+    "shareId": "E3P9GX",
+    "title": "Self-Portrait with Physalis",
+    "aliases": [
+      "Self-Portrait with Chinese Lantern Plant",
+      "Selbstbildnis mit Lampionfrüchten",
+      "Selbstporträt mit Lampionfrüchten",
+      "Autoportrait aux physalis"
+    ],
+    "artist": "Egon Schiele",
+    "date": "1912",
+    "movement": "Expressionism",
+    "difficulty": "Hard",
+    "collection": "Leopold Museum, Vienna",
+    "description": "Orange lanterns of physalis frame Schiele’s tilted head. The angular stems echo the sharp contours of his hair and shoulders.",
+    "image": "assets/paintings/egon-schiele_self-portrait-with-physalis.jpg",
+    "source": "https://en.wikipedia.org/wiki/Egon_Schiele",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_079.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_079.jpg#Licensing",
+    "imageCredit": "Egon Schiele / The Yorck Project / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "ship-of-fools",
+    "shareId": "S4F8QZ",
+    "title": "The Ship of Fools",
+    "aliases": [
+      "Ship of Fools",
+      "La Nef des fous",
+      "Het narrenschip",
+      "Das Narrenschiff"
+    ],
+    "artist": "Hieronymus Bosch",
+    "date": "c. 1500",
+    "movement": "Renaissance",
+    "difficulty": "Medium",
+    "collection": "Musée du Louvre, Paris",
+    "description": "The passengers sing, eat and drink beneath a leafy mast while a fool sits apart from the crowd. No one seems to be steering.",
+    "image": "assets/paintings/hieronymus-bosch_the-ship-of-fools.jpg",
+    "source": "https://en.wikipedia.org/wiki/Ship_of_Fools_(painting)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg#Licensing",
+    "imageCredit": "Hieronymus Bosch / Shonagon / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "sistine-madonna",
     "shareId": "RXGGHD",
     "title": "Sistine Madonna",
@@ -1815,7 +2236,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Henri Rousseau / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "snow-storm",
@@ -1836,7 +2257,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "J. M. W. Turner / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "starry-night",
@@ -1857,6 +2278,29 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+    "imageCredit": "Vincent van Gogh / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "starry-night-rhone",
+    "shareId": "RH8M4Z",
+    "title": "Starry Night Over the Rhône",
+    "aliases": [
+      "The Starry Night Over the Rhône",
+      "La Nuit étoilée sur le Rhône",
+      "Starry Night over the Rhone"
+    ],
+    "artist": "Vincent van Gogh",
+    "date": "1888",
+    "movement": "Post-Impressionism",
+    "difficulty": "Medium",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "Long streaks of gold from the gas lamps of Arles shimmer on the Rhône. Above them, the stars of the Great Bear shine more softly.",
+    "image": "assets/paintings/vincent-van-gogh_starry-night-over-the-rhone.jpg",
+    "source": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Sternennacht_%C3%BCber_der_Rh%C3%B4ne.jpeg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Sternennacht_%C3%BCber_der_Rh%C3%B4ne.jpeg#Licensing",
     "imageCredit": "Vincent van Gogh / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
@@ -1922,7 +2366,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Jean-François Millet / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "third-may",
@@ -1967,7 +2411,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Pieter Bruegel the Elder / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "triumph-of-death",
@@ -1990,7 +2434,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Pieter Bruegel the Elder / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "vertumnus",
@@ -2140,7 +2584,7 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Claude Monet / Wikimedia Commons",
-    "rights": "Public domain artwork and reproduction, as declared on the linked Wikimedia Commons file page."
+    "rights": "Public domain reproduction."
   },
   {
     "id": "yellow-cow",
@@ -2162,6 +2606,29 @@
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
     "imageCredit": "Franz Marc / Wikimedia Commons",
-    "rights": "Public domain artwork; reproduction rights not independently verified."
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "young-hare",
+    "shareId": "Y3Q6HA",
+    "title": "Young Hare",
+    "aliases": [
+      "A Young Hare",
+      "Feldhase",
+      "Le Lièvre"
+    ],
+    "artist": "Albrecht Dürer",
+    "date": "1502",
+    "movement": "Renaissance",
+    "difficulty": "Easy",
+    "collection": "Albertina, Vienna",
+    "description": "Fine strokes of watercolour and opaque paint pick out individual hairs. A window is reflected in the hare’s eye.",
+    "image": "assets/paintings/albrecht-durer_young-hare.jpg",
+    "source": "https://en.wikipedia.org/wiki/Young_Hare",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Durer_Young_Hare.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Durer_Young_Hare.jpg#Licensing",
+    "imageCredit": "Albrecht Dürer / Web Gallery of Art / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   }
 ]

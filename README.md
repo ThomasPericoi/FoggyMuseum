@@ -168,14 +168,6 @@ The difficulty label is an editorial estimate of recognition for a general
 audience. It raises the gallery score and scales the blur (easier paintings stay
 foggier, harder ones clearer), but not the number of attempts.
 
-## Tests
-
-The gallery rules are covered by tests that only need Node.js:
-
-```sh
-node --test tests/
-```
-
 ## Deployment
 
 Serve the project directory over HTTPS on a static host. Upload `index.html`,
