@@ -149,9 +149,9 @@ ASCII artist-name and artwork-title, separated by a hyphen:
 vincent-van-gogh_the-starry-night.jpg
 ```
 
-Keep the catalogue sorted alphabetically by title. Shared gallery links use
-positions in that alphabetical order; reordering or inserting entries can change
-the paintings represented by previously shared links.
+Keep the catalogue sorted alphabetically by title. Every artwork has a permanent
+`galleryIndex`, used for shared gallery scores and pinned paintings. The current
+indices were assigned from zero in alphabetical order.
 
 Keep catalogue entries and public IDs stable. Public IDs are permanent challenge
 references and are not derived from catalogue positions. Add each new `id` to

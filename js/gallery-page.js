@@ -98,7 +98,9 @@ function savedPins() {
 }
 
 function renderGallery(museum) {
-  const { paintings, daily } = museum;
+  const { daily } = museum;
+  // Shared links use permanent indices, independently of catalogue sorting.
+  const paintings = [...museum.paintings].sort((a, b) => a.galleryIndex - b.galleryIndex);
   const link = new URLSearchParams(location.search);
   const code = link.get("works");
   const visiting = code !== null;

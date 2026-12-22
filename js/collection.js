@@ -20,6 +20,11 @@ export async function loadCollection() {
     !Array.isArray(paintings) ||
     !daily.rotation.every((id) => paintings.some((painting) => painting.id === id))
   ) throw Error("The daily configuration is unavailable.");
+  const indices = paintings.map(({ galleryIndex }) => galleryIndex);
+  if (
+    !indices.every((index) => Number.isInteger(index) && index >= 0 && index < paintings.length) ||
+    new Set(indices).size !== paintings.length
+  ) throw Error("The gallery indices must be unique and contiguous, starting at zero.");
   new Intl.DateTimeFormat("en", { timeZone: daily.timezone }).format();
   return { paintings, daily };
 }

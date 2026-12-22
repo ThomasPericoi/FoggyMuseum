@@ -2,6 +2,7 @@
   {
     "id": "bar-folies-bergere",
     "shareId": "B4NT8U",
+    "galleryIndex": 0,
     "title": "A Bar at the Folies-Bergère",
     "aliases": [
       "Un bar aux Folies Bergère",
@@ -24,6 +25,7 @@
   {
     "id": "dogs-poker",
     "shareId": "529K5U",
+    "galleryIndex": 1,
     "title": "A Friend in Need",
     "aliases": [
       "Dogs Playing Poker"
@@ -45,6 +47,7 @@
   {
     "id": "grande-jatte",
     "shareId": "YWLYGN",
+    "galleryIndex": 2,
     "title": "A Sunday Afternoon on the Island of La Grande Jatte",
     "aliases": [
       "A Sunday on La Grande Jatte",
@@ -67,6 +70,7 @@
   {
     "id": "almond-blossom",
     "shareId": "P9L9EK",
+    "galleryIndex": 3,
     "title": "Almond Blossom",
     "aliases": [
       "Amandier en fleurs",
@@ -90,6 +94,7 @@
   {
     "id": "american-gothic",
     "shareId": "WYW8H4",
+    "galleryIndex": 4,
     "title": "American Gothic",
     "aliases": [],
     "artist": "Grant Wood",
@@ -109,6 +114,7 @@
   {
     "id": "arnolfini",
     "shareId": "CWGZ4H",
+    "galleryIndex": 5,
     "title": "Arnolfini Portrait",
     "aliases": [
       "The Arnolfini Wedding",
@@ -132,6 +138,7 @@
   {
     "id": "automat",
     "shareId": "RSYCHV",
+    "galleryIndex": 6,
     "title": "Automat",
     "aliases": [],
     "artist": "Edward Hopper",
@@ -151,6 +158,7 @@
   {
     "id": "bal-moulin",
     "shareId": "3468A6",
+    "galleryIndex": 7,
     "title": "Bal du moulin de la Galette",
     "aliases": [
       "Dance at Le Moulin de la Galette"
@@ -172,6 +180,7 @@
   {
     "id": "barge-haulers",
     "shareId": "CCLN8M",
+    "galleryIndex": 8,
     "title": "Barge Haulers on the Volga",
     "aliases": [
       "Les Bateliers de la Volga"
@@ -193,6 +202,7 @@
   {
     "id": "bedroom",
     "shareId": "TBUXFG",
+    "galleryIndex": 9,
     "title": "Bedroom in Arles",
     "aliases": [
       "The Bedroom",
@@ -215,6 +225,7 @@
   {
     "id": "black-square",
     "shareId": "N7H6GT",
+    "galleryIndex": 10,
     "title": "Black Square",
     "aliases": [
       "Carré noir",
@@ -238,6 +249,7 @@
   {
     "id": "cafe-terrace",
     "shareId": "EKT467",
+    "galleryIndex": 11,
     "title": "Café Terrace at Night",
     "aliases": [
       "Terrasse du café le soir",
@@ -260,6 +272,7 @@
   {
     "id": "carnation-lily-lily-rose",
     "shareId": "KPUURY",
+    "galleryIndex": 12,
     "title": "Carnation, Lily, Lily, Rose",
     "aliases": [
       "Carnation, Lily, Lily and Rose"
@@ -281,6 +294,7 @@
   {
     "id": "composition-vii",
     "shareId": "9KSKCR",
+    "galleryIndex": 13,
     "title": "Composition VII",
     "aliases": [
       "Composition 7"
@@ -302,6 +316,7 @@
   {
     "id": "composition-red-blue-yellow",
     "shareId": "7XXMAM",
+    "galleryIndex": 14,
     "title": "Composition with Red, Blue and Yellow",
     "aliases": [
       "Composition II in Red, Blue, and Yellow",
@@ -325,6 +340,7 @@
   {
     "id": "dance-ii",
     "shareId": "WXB4HQ",
+    "galleryIndex": 15,
     "title": "Dance II",
     "aliases": [
       "La Danse II"
@@ -346,6 +362,7 @@
   {
     "id": "red-fuji",
     "shareId": "RHEHUF",
+    "galleryIndex": 16,
     "title": "Fine Wind, Clear Morning",
     "aliases": [
       "Red Fuji",
@@ -372,6 +389,7 @@
   {
     "id": "foxes",
     "shareId": "87QVRW",
+    "galleryIndex": 17,
     "title": "Foxes",
     "aliases": [
       "Les Renards"
@@ -393,6 +411,7 @@
   {
     "id": "pearl-earring",
     "shareId": "WAKTYS",
+    "galleryIndex": 18,
     "title": "Girl with a Pearl Earring",
     "aliases": [
       "Meisje met de parel",
@@ -415,6 +434,7 @@
   {
     "id": "grande-odalisque",
     "shareId": "7BPDR4",
+    "galleryIndex": 19,
     "title": "Grande Odalisque",
     "aliases": [
       "La Grande Odalisque",
@@ -437,6 +457,7 @@
   {
     "id": "ikb-191",
     "shareId": "KKS5BY",
+    "galleryIndex": 20,
     "title": "IKB 191",
     "aliases": [],
     "artist": "Yves Klein",
@@ -456,6 +477,7 @@
   {
     "id": "impression-sunrise",
     "shareId": "YP885C",
+    "galleryIndex": 21,
     "title": "Impression, Sunrise",
     "aliases": [
       "Impression, soleil levant"
@@ -477,6 +499,7 @@
   {
     "id": "isle-of-the-dead",
     "shareId": "ZJOS8T",
+    "galleryIndex": 22,
     "title": "Isle of the Dead",
     "aliases": [
       "L’Île des morts",
@@ -499,6 +522,7 @@
   {
     "id": "ivan-the-terrible",
     "shareId": "R8P5VN",
+    "galleryIndex": 23,
     "title": "Ivan the Terrible and His Son Ivan",
     "aliases": [
       "Ivan the Terrible and His Son Ivan on November 16, 1581",
@@ -523,6 +547,7 @@
   {
     "id": "judith-slaying-holofernes",
     "shareId": "VAS2NH",
+    "galleryIndex": 24,
     "title": "Judith Slaying Holofernes",
     "aliases": [
       "Judith décapitant Holopherne",
@@ -546,6 +571,7 @@
   {
     "id": "ermine",
     "shareId": "3YUDXD",
+    "galleryIndex": 25,
     "title": "Lady with an Ermine",
     "aliases": [
       "La Dame à l’hermine",
@@ -568,6 +594,7 @@
   {
     "id": "lamentation-christ",
     "shareId": "L6C9WB",
+    "galleryIndex": 26,
     "title": "Lamentation of Christ",
     "aliases": [
       "The Lamentation over the Dead Christ",
@@ -593,6 +620,7 @@
   {
     "id": "las-meninas",
     "shareId": "VYZ8SS",
+    "galleryIndex": 27,
     "title": "Las Meninas",
     "aliases": [
       "The Ladies-in-waiting"
@@ -614,6 +642,7 @@
   {
     "id": "liberty",
     "shareId": "WDMCBY",
+    "galleryIndex": 28,
     "title": "Liberty Leading the People",
     "aliases": [
       "La Liberté guidant le peuple"
@@ -635,6 +664,7 @@
   {
     "id": "boating-party",
     "shareId": "MUE6VJ",
+    "galleryIndex": 29,
     "title": "Luncheon of the Boating Party",
     "aliases": [
       "Le Déjeuner des canotiers"
@@ -656,6 +686,7 @@
   {
     "id": "absinthe",
     "shareId": "52HDHA",
+    "galleryIndex": 30,
     "title": "L’Absinthe",
     "aliases": [
       "The Absinthe Drinker"
@@ -677,6 +708,7 @@
   {
     "id": "medusa",
     "shareId": "BPIENF",
+    "galleryIndex": 31,
     "title": "Medusa",
     "aliases": [
       "Méduse",
@@ -699,6 +731,7 @@
   {
     "id": "melencolia-i",
     "shareId": "M9L3GX",
+    "galleryIndex": 32,
     "title": "Melencolia I",
     "aliases": [
       "Melancholia I",
@@ -723,6 +756,7 @@
   {
     "id": "mona-lisa",
     "shareId": "4FN672",
+    "galleryIndex": 33,
     "title": "Mona Lisa",
     "aliases": [
       "La Gioconda",
@@ -745,6 +779,7 @@
   {
     "id": "napoleon-alps",
     "shareId": "FBBTCE",
+    "galleryIndex": 34,
     "title": "Napoleon Crossing the Alps",
     "aliases": [
       "Bonaparte Crossing the Alps",
@@ -767,6 +802,7 @@
   {
     "id": "netherlandish-proverbs",
     "shareId": "QSGBM9",
+    "galleryIndex": 35,
     "title": "Netherlandish Proverbs",
     "aliases": [
       "Les Proverbes flamands",
@@ -790,6 +826,7 @@
   {
     "id": "nighthawks",
     "shareId": "LFZ88F",
+    "galleryIndex": 36,
     "title": "Nighthawks",
     "aliases": [
       "Les Noctambules"
@@ -811,6 +848,7 @@
   {
     "id": "oath-horatii",
     "shareId": "U6PT4N",
+    "galleryIndex": 37,
     "title": "Oath of the Horatii",
     "aliases": [
       "Le Serment des Horaces"
@@ -832,6 +870,7 @@
   {
     "id": "olympia",
     "shareId": "S8MHFV",
+    "galleryIndex": 38,
     "title": "Olympia",
     "aliases": [],
     "artist": "Édouard Manet",
@@ -851,6 +890,7 @@
   {
     "id": "ophelia",
     "shareId": "7B8WLI",
+    "galleryIndex": 39,
     "title": "Ophelia",
     "aliases": [
       "Ophélie"
@@ -872,6 +912,7 @@
   {
     "id": "paris-street-rainy-day",
     "shareId": "2HSGKE",
+    "galleryIndex": 40,
     "title": "Paris Street; Rainy Day",
     "aliases": [
       "Rue de Paris, temps de pluie",
@@ -894,6 +935,7 @@
   {
     "id": "poppies",
     "shareId": "ETBCB6",
+    "galleryIndex": 41,
     "title": "Poppies",
     "aliases": [
       "Les Coquelicots"
@@ -915,6 +957,7 @@
   {
     "id": "portrait-man-turban",
     "shareId": "V6Y9KT",
+    "galleryIndex": 42,
     "title": "Portrait of a Man",
     "aliases": [
       "Man in a Red Turban",
@@ -939,6 +982,7 @@
   {
     "id": "adele-bloch-bauer",
     "shareId": "BS989U",
+    "galleryIndex": 43,
     "title": "Portrait of Adele Bloch-Bauer I",
     "aliases": [
       "Portrait d’Adèle Bloch-Bauer I"
@@ -960,6 +1004,7 @@
   {
     "id": "madame-charles-max",
     "shareId": "2CY2TM",
+    "galleryIndex": 44,
     "title": "Portrait of Madame Charles Max",
     "aliases": [
       "Madame Charles Max",
@@ -983,6 +1028,7 @@
   {
     "id": "madame-x",
     "shareId": "TSRG6U",
+    "galleryIndex": 45,
     "title": "Portrait of Madame X",
     "aliases": [
       "Madame X"
@@ -1004,6 +1050,7 @@
   {
     "id": "praying-hands",
     "shareId": "H4N8RT",
+    "galleryIndex": 46,
     "title": "Praying Hands",
     "aliases": [
       "Betende Hände",
@@ -1027,6 +1074,7 @@
   {
     "id": "primavera",
     "shareId": "AVF3YG",
+    "galleryIndex": 47,
     "title": "Primavera",
     "aliases": [
       "Spring"
@@ -1048,6 +1096,7 @@
   {
     "id": "reply-zaporozhian-cossacks",
     "shareId": "3WPPAV",
+    "galleryIndex": 48,
     "title": "Reply of the Zaporozhian Cossacks",
     "aliases": [
       "Les Cosaques zaporogues écrivant une lettre au sultan de Turquie",
@@ -1070,6 +1119,7 @@
   {
     "id": "rouen-cathedral",
     "shareId": "SJR6PL",
+    "galleryIndex": 49,
     "title": "Rouen Cathedral",
     "aliases": [
       "La Cathédrale de Rouen"
@@ -1091,6 +1141,7 @@
   {
     "id": "saint-jerome-writing",
     "shareId": "J8R4KM",
+    "galleryIndex": 50,
     "title": "Saint Jerome Writing",
     "aliases": [
       "Saint Jerome",
@@ -1116,6 +1167,7 @@
   {
     "id": "salvator-mundi",
     "shareId": "S9V4MD",
+    "galleryIndex": 51,
     "title": "Salvator Mundi",
     "aliases": [
       "Saviour of the World",
@@ -1138,6 +1190,7 @@
   {
     "id": "saturn",
     "shareId": "UH9RU5",
+    "galleryIndex": 52,
     "title": "Saturn Devouring His Son",
     "aliases": [
       "Saturne dévorant un de ses fils",
@@ -1160,6 +1213,7 @@
   {
     "id": "bandaged-ear",
     "shareId": "K7AXVZ",
+    "galleryIndex": 53,
     "title": "Self-Portrait with Bandaged Ear",
     "aliases": [
       "Autoportrait à l’oreille bandée"
@@ -1181,6 +1235,7 @@
   {
     "id": "self-portrait-fur",
     "shareId": "D8K3TV",
+    "galleryIndex": 54,
     "title": "Self-Portrait with Fur-Trimmed Robe",
     "aliases": [
       "Self-Portrait at Twenty-Eight",
@@ -1205,6 +1260,7 @@
   {
     "id": "self-portrait-physalis",
     "shareId": "E3P9GX",
+    "galleryIndex": 55,
     "title": "Self-Portrait with Physalis",
     "aliases": [
       "Self-Portrait with Chinese Lantern Plant",
@@ -1229,6 +1285,7 @@
   {
     "id": "sistine-madonna",
     "shareId": "RXGGHD",
+    "galleryIndex": 56,
     "title": "Sistine Madonna",
     "aliases": [
       "Madonna Sistina"
@@ -1250,6 +1307,7 @@
   {
     "id": "haystacks",
     "shareId": "M6WD2S",
+    "galleryIndex": 57,
     "title": "Stacks of Wheat (End of Summer)",
     "aliases": [
       "The Haystacks",
@@ -1274,6 +1332,7 @@
   {
     "id": "starry-night-rhone",
     "shareId": "RH8M4Z",
+    "galleryIndex": 58,
     "title": "Starry Night Over the Rhône",
     "aliases": [
       "The Starry Night Over the Rhône",
@@ -1297,6 +1356,7 @@
   {
     "id": "sudden-shower-atake",
     "shareId": "FNTJ5C",
+    "galleryIndex": 59,
     "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
     "aliases": [
       "Atake sous une averse soudaine",
@@ -1320,6 +1380,7 @@
   {
     "id": "sunflowers",
     "shareId": "XHS4Q2",
+    "galleryIndex": 60,
     "title": "Sunflowers",
     "aliases": [
       "Zonnebloemen"
@@ -1341,6 +1402,7 @@
   {
     "id": "ambassadors",
     "shareId": "IO7E3V",
+    "galleryIndex": 61,
     "title": "The Ambassadors",
     "aliases": [
       "Les Ambassadeurs",
@@ -1363,6 +1425,7 @@
   {
     "id": "anatomy-lesson",
     "shareId": "QX9ER2",
+    "galleryIndex": 62,
     "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
     "aliases": [
       "La Leçon d’anatomie du docteur Tulp",
@@ -1386,6 +1449,7 @@
   {
     "id": "the-angelus",
     "shareId": "MY9F7U",
+    "galleryIndex": 63,
     "title": "The Angelus",
     "aliases": [
       "L’Angélus"
@@ -1407,6 +1471,7 @@
   {
     "id": "art-of-painting",
     "shareId": "V8FS2K",
+    "galleryIndex": 64,
     "title": "The Art of Painting",
     "aliases": [
       "De schilderkunst",
@@ -1431,6 +1496,7 @@
   {
     "id": "astronomer",
     "shareId": "8KAS7A",
+    "galleryIndex": 65,
     "title": "The Astronomer",
     "aliases": [
       "L’Astronome"
@@ -1452,6 +1518,7 @@
   {
     "id": "ballet-class",
     "shareId": "ZQVCDW",
+    "galleryIndex": 66,
     "title": "The Ballet Class",
     "aliases": [
       "La Classe de danse",
@@ -1474,6 +1541,7 @@
   {
     "id": "birth-venus",
     "shareId": "PDW9ZQ",
+    "galleryIndex": 67,
     "title": "The Birth of Venus",
     "aliases": [
       "La nascita di Venere"
@@ -1495,6 +1563,7 @@
   {
     "id": "birth-venus-cabanel",
     "shareId": "C8VL5A",
+    "galleryIndex": 68,
     "title": "The Birth of Venus (Cabanel)",
     "aliases": [
       "La Naissance de Vénus",
@@ -1517,6 +1586,7 @@
   {
     "id": "blue-boy",
     "shareId": "5GP738",
+    "galleryIndex": 69,
     "title": "The Blue Boy",
     "aliases": [
       "L’Enfant bleu",
@@ -1540,6 +1610,7 @@
   {
     "id": "calling-saint-matthew",
     "shareId": "393L6M",
+    "galleryIndex": 70,
     "title": "The Calling of Saint Matthew",
     "aliases": [
       "La Vocation de saint Matthieu",
@@ -1563,6 +1634,7 @@
   {
     "id": "card-players",
     "shareId": "6ZW2Z7",
+    "galleryIndex": 71,
     "title": "The Card Players",
     "aliases": [
       "Les Joueurs de cartes"
@@ -1584,6 +1656,7 @@
   {
     "id": "cardsharp",
     "shareId": "6HSD78",
+    "galleryIndex": 72,
     "title": "The Card Sharp with the Ace of Diamonds",
     "aliases": [
       "Le Tricheur à l’as de carreau",
@@ -1607,6 +1680,7 @@
   {
     "id": "coronation-napoleon",
     "shareId": "WCDBAT",
+    "galleryIndex": 73,
     "title": "The Coronation of Napoleon",
     "aliases": [
       "Le Sacre de Napoléon"
@@ -1628,6 +1702,7 @@
   {
     "id": "cradle",
     "shareId": "VK73OZ",
+    "galleryIndex": 74,
     "title": "The Cradle",
     "aliases": [
       "Le Berceau"
@@ -1649,6 +1724,7 @@
   {
     "id": "creation-adam",
     "shareId": "G5RRXK",
+    "galleryIndex": 75,
     "title": "The Creation of Adam",
     "aliases": [
       "Creazione di Adamo"
@@ -1670,6 +1746,7 @@
   {
     "id": "death-marat",
     "shareId": "DSSAGN",
+    "galleryIndex": 76,
     "title": "The Death of Marat",
     "aliases": [
       "La Mort de Marat"
@@ -1691,6 +1768,7 @@
   {
     "id": "death-sardanapalus",
     "shareId": "I3HC5B",
+    "galleryIndex": 77,
     "title": "The Death of Sardanapalus",
     "aliases": [
       "La Mort de Sardanapale"
@@ -1712,6 +1790,7 @@
   {
     "id": "death-socrates",
     "shareId": "2DYEET",
+    "galleryIndex": 78,
     "title": "The Death of Socrates",
     "aliases": [
       "La Mort de Socrate"
@@ -1733,6 +1812,7 @@
   {
     "id": "descent-from-the-cross",
     "shareId": "W8P3NE",
+    "galleryIndex": 79,
     "title": "The Descent from the Cross",
     "aliases": [
       "The Deposition",
@@ -1757,6 +1837,7 @@
   {
     "id": "dream-rousseau",
     "shareId": "CECL9K",
+    "galleryIndex": 80,
     "title": "The Dream",
     "aliases": [
       "Le Rêve"
@@ -1778,6 +1859,7 @@
   {
     "id": "dream-fishermans-wife",
     "shareId": "DTDFBM",
+    "galleryIndex": 81,
     "title": "The Dream of the Fisherman’s Wife",
     "aliases": [
       "Le Rêve de la femme du pêcheur",
@@ -1801,6 +1883,7 @@
   {
     "id": "fallen-angel",
     "shareId": "Z7DK3T",
+    "galleryIndex": 82,
     "title": "The Fallen Angel",
     "aliases": [
       "L’Ange déchu",
@@ -1823,6 +1906,7 @@
   {
     "id": "fighting-temeraire",
     "shareId": "JHZJQP",
+    "galleryIndex": 83,
     "title": "The Fighting Temeraire",
     "aliases": [
       "The Fighting Temeraire tugged to her last berth to be broken up, 1838"
@@ -1844,6 +1928,7 @@
   {
     "id": "floor-scrapers",
     "shareId": "YYW6SX",
+    "galleryIndex": 84,
     "title": "The Floor Scrapers",
     "aliases": [
       "Les Raboteurs de parquet",
@@ -1866,6 +1951,7 @@
   {
     "id": "fourth-estate",
     "shareId": "JWQKUQ",
+    "galleryIndex": 85,
     "title": "The Fourth Estate",
     "aliases": [
       "Il quarto stato",
@@ -1888,6 +1974,7 @@
   {
     "id": "garden-delights",
     "shareId": "VVCXDC",
+    "galleryIndex": 86,
     "title": "The Garden of Earthly Delights",
     "aliases": [
       "Le Jardin des délices",
@@ -1911,6 +1998,7 @@
   {
     "id": "gleaners",
     "shareId": "BQNM43",
+    "galleryIndex": 87,
     "title": "The Gleaners",
     "aliases": [
       "Des glaneuses",
@@ -1933,6 +2021,7 @@
   {
     "id": "goldfinch",
     "shareId": "F7C2QW",
+    "galleryIndex": 88,
     "title": "The Goldfinch",
     "aliases": [
       "Het puttertje",
@@ -1955,6 +2044,7 @@
   {
     "id": "great-wave",
     "shareId": "YRRAW4",
+    "galleryIndex": 89,
     "title": "The Great Wave off Kanagawa",
     "aliases": [
       "The Great Wave",
@@ -1978,6 +2068,7 @@
   {
     "id": "gulf-stream",
     "shareId": "ZH9GVX",
+    "galleryIndex": 90,
     "title": "The Gulf Stream",
     "aliases": [
       "Le Gulf Stream"
@@ -1999,6 +2090,7 @@
   {
     "id": "hay-wain",
     "shareId": "7BM3HS",
+    "galleryIndex": 91,
     "title": "The Hay Wain",
     "aliases": [
       "La Charrette de foin",
@@ -2021,6 +2113,7 @@
   {
     "id": "horse-fair",
     "shareId": "FX8Q9W",
+    "galleryIndex": 92,
     "title": "The Horse Fair",
     "aliases": [
       "Le Marché aux chevaux"
@@ -2042,6 +2135,7 @@
   {
     "id": "hunters-in-the-snow",
     "shareId": "ISJAM9",
+    "galleryIndex": 93,
     "title": "The Hunters in the Snow",
     "aliases": [
       "Les Chasseurs dans la neige",
@@ -2066,6 +2160,7 @@
   {
     "id": "kiss",
     "shareId": "H7H3C3",
+    "galleryIndex": 94,
     "title": "The Kiss",
     "aliases": [
       "Der Kuss"
@@ -2087,6 +2182,7 @@
   {
     "id": "kiss-hayez",
     "shareId": "RV8ULD",
+    "galleryIndex": 95,
     "title": "The Kiss (Hayez)",
     "aliases": [
       "Le Baiser (Hayez)"
@@ -2108,6 +2204,7 @@
   {
     "id": "lady-of-shalott",
     "shareId": "OHZ8GU",
+    "galleryIndex": 96,
     "title": "The Lady of Shalott",
     "aliases": [
       "La Dame de Shalott"
@@ -2129,6 +2226,7 @@
   {
     "id": "last-supper",
     "shareId": "BJAZGA",
+    "galleryIndex": 97,
     "title": "The Last Supper",
     "aliases": [
       "La Cène",
@@ -2152,6 +2250,7 @@
   {
     "id": "jeuner-herbe",
     "shareId": "YEK4AK",
+    "galleryIndex": 98,
     "title": "The Luncheon on the Grass",
     "aliases": [
       "Le Déjeuner sur l’herbe",
@@ -2175,6 +2274,7 @@
   {
     "id": "massacre-chios",
     "shareId": "HPJZ7X",
+    "galleryIndex": 99,
     "title": "The Massacre at Chios",
     "aliases": [
       "Scènes des massacres de Scio"
@@ -2196,6 +2296,7 @@
   {
     "id": "pearl-milkmaid",
     "shareId": "LMYNZC",
+    "galleryIndex": 100,
     "title": "The Milkmaid",
     "aliases": [
       "Het melkmeisje"
@@ -2217,6 +2318,7 @@
   {
     "id": "naked-maja",
     "shareId": "3DFR9L",
+    "galleryIndex": 101,
     "title": "The Naked Maja",
     "aliases": [
       "La Maja nue"
@@ -2238,6 +2340,7 @@
   {
     "id": "night-cafe",
     "shareId": "Y3FX7H",
+    "galleryIndex": 102,
     "title": "The Night Café",
     "aliases": [
       "Le Café de nuit",
@@ -2260,6 +2363,7 @@
   {
     "id": "night-watch",
     "shareId": "FDMGNU",
+    "galleryIndex": 103,
     "title": "The Night Watch",
     "aliases": [
       "De Nachtwacht"
@@ -2281,6 +2385,7 @@
   {
     "id": "nightmare",
     "shareId": "PRVZOT",
+    "galleryIndex": 104,
     "title": "The Nightmare",
     "aliases": [
       "Le Cauchemar",
@@ -2303,6 +2408,7 @@
   {
     "id": "ninth-wave",
     "shareId": "2HZU2K",
+    "galleryIndex": 105,
     "title": "The Ninth Wave",
     "aliases": [
       "La Neuvième Vague",
@@ -2326,6 +2432,7 @@
   {
     "id": "origin-world",
     "shareId": "Z2K8KT",
+    "galleryIndex": 106,
     "title": "The Origin of the World",
     "aliases": [
       "L’Origine du monde"
@@ -2347,6 +2454,7 @@
   {
     "id": "raft-medusa",
     "shareId": "4XNDDH",
+    "galleryIndex": 107,
     "title": "The Raft of the Medusa",
     "aliases": [
       "Le Radeau de la Méduse"
@@ -2368,6 +2476,7 @@
   {
     "id": "return-prodigal-son",
     "shareId": "ODLWFE",
+    "galleryIndex": 108,
     "title": "The Return of the Prodigal Son",
     "aliases": [
       "Le Retour du fils prodigue",
@@ -2390,6 +2499,7 @@
   {
     "id": "rhinoceros",
     "shareId": "R4N6VP",
+    "galleryIndex": 109,
     "title": "The Rhinoceros",
     "aliases": [
       "Dürer’s Rhinoceros",
@@ -2414,6 +2524,7 @@
   {
     "id": "school-athens",
     "shareId": "3QYM6N",
+    "galleryIndex": 110,
     "title": "The School of Athens",
     "aliases": [
       "Scuola di Atene"
@@ -2435,6 +2546,7 @@
   {
     "id": "scream",
     "shareId": "2ZR5KE",
+    "galleryIndex": 111,
     "title": "The Scream",
     "aliases": [
       "Skrik",
@@ -2457,6 +2569,7 @@
   {
     "id": "seed-areoi",
     "shareId": "672UHC",
+    "galleryIndex": 112,
     "title": "The Seed of the Areoi",
     "aliases": [
       "Te aa no areois",
@@ -2479,6 +2592,7 @@
   {
     "id": "ship-of-fools",
     "shareId": "S4F8QZ",
+    "galleryIndex": 113,
     "title": "The Ship of Fools",
     "aliases": [
       "Ship of Fools",
@@ -2503,6 +2617,7 @@
   {
     "id": "sleeping-gypsy",
     "shareId": "5VTV8B",
+    "galleryIndex": 114,
     "title": "The Sleeping Gypsy",
     "aliases": [
       "La Bohémienne endormie",
@@ -2525,6 +2640,7 @@
   {
     "id": "snow-storm",
     "shareId": "GTHHT2",
+    "galleryIndex": 115,
     "title": "The Snow Storm: Hannibal and his Army Crossing the Alps",
     "aliases": [
       "Hannibal traversant les Alpes"
@@ -2546,6 +2662,7 @@
   {
     "id": "starry-night",
     "shareId": "7L6JBF",
+    "galleryIndex": 116,
     "title": "The Starry Night",
     "aliases": [
       "Starry Night",
@@ -2568,6 +2685,7 @@
   {
     "id": "storm-sea-galilee",
     "shareId": "V48YTJ",
+    "galleryIndex": 117,
     "title": "The Storm on the Sea of Galilee",
     "aliases": [
       "Le Christ dans la tempête sur la mer de Galilée",
@@ -2590,6 +2708,7 @@
   {
     "id": "swing",
     "shareId": "X2XLJ9",
+    "galleryIndex": 118,
     "title": "The Swing",
     "aliases": [
       "Les Hasards heureux de l’escarpolette",
@@ -2612,6 +2731,7 @@
   {
     "id": "third-may",
     "shareId": "ZMQNMX",
+    "galleryIndex": 119,
     "title": "The Third of May 1808",
     "aliases": [
       "El tres de mayo de 1808",
@@ -2634,6 +2754,7 @@
   {
     "id": "tower-of-babel",
     "shareId": "BOV6J2",
+    "galleryIndex": 120,
     "title": "The Tower of Babel",
     "aliases": [
       "La Tour de Babel",
@@ -2657,6 +2778,7 @@
   {
     "id": "triumph-of-death",
     "shareId": "CT53SS",
+    "galleryIndex": 121,
     "title": "The Triumph of Death",
     "aliases": [
       "De triomf van de dood",
@@ -2680,6 +2802,7 @@
   {
     "id": "wedding-cana",
     "shareId": "DG8497",
+    "galleryIndex": 122,
     "title": "The Wedding at Cana",
     "aliases": [
       "Les Noces de Cana"
@@ -2701,6 +2824,7 @@
   {
     "id": "yellow-cow",
     "shareId": "NF8WH2",
+    "galleryIndex": 123,
     "title": "The Yellow Cow",
     "aliases": [
       "Yellow Cow",
@@ -2723,6 +2847,7 @@
   {
     "id": "venus-urbino",
     "shareId": "HS3DYA",
+    "galleryIndex": 124,
     "title": "Venus of Urbino",
     "aliases": [
       "La Vénus d’Urbin"
@@ -2744,6 +2869,7 @@
   {
     "id": "vertumnus",
     "shareId": "YFHU84",
+    "galleryIndex": 125,
     "title": "Vertumnus",
     "aliases": [
       "Vertumne",
@@ -2766,6 +2892,7 @@
   {
     "id": "vitruvian-man",
     "shareId": "ARFE2T",
+    "galleryIndex": 126,
     "title": "Vitruvian Man",
     "aliases": [
       "L’Homme de Vitruve",
@@ -2788,6 +2915,7 @@
   {
     "id": "wanderer",
     "shareId": "PDVC9V",
+    "galleryIndex": 127,
     "title": "Wanderer above the Sea of Fog",
     "aliases": [
       "Der Wanderer über dem Nebelmeer",
@@ -2810,6 +2938,7 @@
   {
     "id": "washington-delaware",
     "shareId": "2PM7JX",
+    "galleryIndex": 128,
     "title": "Washington Crossing the Delaware",
     "aliases": [],
     "artist": "Emanuel Leutze",
@@ -2829,6 +2958,7 @@
   {
     "id": "water-lilies",
     "shareId": "9KYBSA",
+    "galleryIndex": 129,
     "title": "Water Lilies",
     "aliases": [
       "Les Nymphéas",
@@ -2851,6 +2981,7 @@
   {
     "id": "where-do-we-come-from",
     "shareId": "NKCTCX",
+    "galleryIndex": 130,
     "title": "Where Do We Come From? What Are We? Where Are We Going?",
     "aliases": [
       "D’où venons-nous ? Que sommes-nous ? Où allons-nous ?"
@@ -2872,6 +3003,7 @@
   {
     "id": "whistlers-mother",
     "shareId": "WJFCX2",
+    "galleryIndex": 131,
     "title": "Whistler’s Mother",
     "aliases": [
       "Arrangement in Grey and Black No. 1",
@@ -2894,6 +3026,7 @@
   {
     "id": "woman-parasol",
     "shareId": "YBGAD7",
+    "galleryIndex": 132,
     "title": "Woman with a Parasol",
     "aliases": [
       "La Promenade"
@@ -2915,6 +3048,7 @@
   {
     "id": "young-hare",
     "shareId": "Y3Q6HA",
+    "galleryIndex": 133,
     "title": "Young Hare",
     "aliases": [
       "A Young Hare",
