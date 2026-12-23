@@ -194,7 +194,7 @@ changes.
 
 ## Credits
 
-The catalogue contains 138 catalogue entries. Source, licence and
+The catalogue contains 141 catalogue entries. Source, licence and
 credit information is preserved in the catalogue and shown in the museum label
 after reveal.
 
