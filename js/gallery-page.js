@@ -13,6 +13,7 @@ import {
   togglePin,
 } from "./gallery.js";
 import { loadCollection } from "./collection.js";
+import { linkValue } from "./link.js";
 import { copyText } from "./share.js";
 import { read, savedGames, write } from "./storage.js";
 
@@ -102,7 +103,7 @@ function renderGallery(museum) {
   // Shared links use permanent indices, independently of catalogue sorting.
   const paintings = [...museum.paintings].sort((a, b) => a.galleryIndex - b.galleryIndex);
   const link = new URLSearchParams(location.search);
-  const code = link.get("works");
+  const code = linkValue(link, "works");
   const visiting = code !== null;
   const ownGames = savedGames(paintings);
   const glimpses = visiting
@@ -110,14 +111,13 @@ function renderGallery(museum) {
     : collectGlimpses(paintings, savedGames(paintings, "daily"));
   if (visiting) {
     byId("gallery-title").textContent = "A friend’s gallery";
-    byId("own-gallery").removeAttribute("aria-current");
   }
   if (!glimpses)
     throw Error("This gallery link is not valid. Ask your friend to copy it again.");
 
   const ranked = rankWorks(paintings, glimpses);
   const pins = visiting
-    ? decodePins(paintings, link.get("top") ?? "")
+    ? decodePins(paintings, linkValue(link, "top") ?? "")
     : savedPins().filter((id) => ranked.some(({ painting }) => painting.id === id));
   const works = pinnedFirst(ranked, pins);
   const todayId = dailyPainting(daily, dateInZone(daily.timezone));
@@ -168,6 +168,7 @@ async function shareGallery(link) {
   const url = new URL(location.href);
   url.search = new URLSearchParams(link);
   url.hash = "";
+  byId("share-feedback").textContent = "";
   const copied = await copyText(url.href, byId("share-output"));
   byId("share-feedback").textContent = copied
     ? "Link copied. It shows your gallery as it is today."

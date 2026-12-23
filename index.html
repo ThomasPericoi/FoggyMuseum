@@ -93,7 +93,7 @@
         <span id="exhibition">EXHIBITION No. 001</span><span class="date" id="date"></span>
       </div>
       <nav class="modes" aria-label="Game mode">
-        <a id="daily-link" href="./">Daily</a><a id="random-link" href="?mode=random">Random </a>
+        <a id="daily-link" href="./">Daily</a><a id="random-link" href="?mode=random">Random</a>
       </nav>
     </div>
     <div id="random-controls" class="random-controls" hidden>
@@ -106,6 +106,7 @@
       <button id="change-random" class="inline-link text-button" type="button">
         Another painting
       </button>
+      <p id="link-feedback" role="status" class="feedback"></p>
       <textarea id="link-output" aria-label="Copy this painting’s link" readonly hidden></textarea>
     </div>
     <div class="exhibition-room">
@@ -113,18 +114,25 @@
         <div id="image-loading" class="image-status" role="status">
           Hanging today’s painting…
         </div>
+        <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+          <filter id="opaque-edges" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+              <feFuncA type="linear" slope="255" />
+            </feComponentTransfer>
+          </filter>
+        </svg>
         <figure id="painting-frame" class="artwork-frame" hidden>
           <div class="painting-clip">
             <img id="painting" class="artwork-image" alt="A blurred painting to identify"
               draggable="false" />
           </div>
         </figure>
-        <button id="artwork-open" class="button button--arrow secondary" type="button" hidden>
+        <button id="artwork-open" class="button button--arrow" type="button" hidden>
           View full-size artwork
         </button>
         <div id="image-error" class="image-status" hidden>
           <p>The painting couldn’t be loaded.</p>
-          <button id="retry-image" class="button secondary">Try again</button>
+          <button id="retry-image" class="button">Try again</button>
         </div>
       </section>
       <section class="interaction" aria-label="Guess the painting">
@@ -140,7 +148,7 @@
             <div class="input-row">
               <div class="search-wrap">
                 <input id="guess" class="guess-input" disabled aria-describedby="hint"
-                  placeholder="Painting, artist, style or year…" role="combobox"
+                  placeholder="Painting, artist, country or year…" role="combobox"
                   aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions"
                   autocomplete="off" spellcheck="false" />
                 <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
@@ -180,10 +188,10 @@
           </p>
           <div class="result-actions">
             <button id="share" class="button primary button--arrow">Share your visit</button><button
-              id="next-random" class="button button--arrow secondary">
+              id="next-random" class="button button--arrow">
               Discover another
             </button>
-            <a id="see-gallery" class="button button--arrow secondary" href="gallery.html"
+            <a id="see-gallery" class="button button--arrow" href="gallery.html"
               hidden>See it in your gallery</a>
           </div>
           <textarea id="share-text" aria-label="Copy your result" readonly hidden></textarea>
@@ -227,7 +235,7 @@
   <dialog id="artwork-dialog" class="artwork-dialog" aria-labelledby="artwork-view-title">
     <div class="artwork-viewer-header">
       <h2 id="artwork-view-title">Full-size artwork</h2>
-      <button id="artwork-close" class="button secondary" type="button">
+      <button id="artwork-close" class="button" type="button">
         Close
       </button>
     </div>
@@ -246,7 +254,8 @@
     </p>
     <ol>
       <li>
-        Search by painting, artist, artistic style or year and select a title.
+        Search by painting, artist, nationality, artistic style or year and
+        select a title.
       </li>
       <li>
         Each incorrect guess or skipped glimpse brings the work into sharper
@@ -301,7 +310,7 @@
     <h2 id="giveup-title">Reveal the artwork?</h2>
     <p>This will end your current visit and reveal the painting.</p>
     <div class="result-actions">
-      <button class="button secondary" data-close>Keep looking</button><button
+      <button class="button" data-close>Keep looking</button><button
         class="button primary button--arrow" id="confirm-giveup">Reveal painting</button>
     </div>
   </dialog>

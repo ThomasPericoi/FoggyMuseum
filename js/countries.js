@@ -1,0 +1,19 @@
+/** Countries by ISO 3166 alpha-2 code, with the extra words players may search for. */
+export const COUNTRIES = {
+  AM: { name: "Armenia", demonyms: ["Armenian"] },
+  AT: { name: "Austria", demonyms: ["Austrian"] },
+  BE: { name: "Belgium", demonyms: ["Belgian", "Flemish"] },
+  CH: { name: "Switzerland", demonyms: ["Swiss"] },
+  DE: { name: "Germany", demonyms: ["German"] },
+  ES: { name: "Spain", demonyms: ["Spanish"] },
+  FR: { name: "France", demonyms: ["French"] },
+  GB: { name: "United Kingdom", demonyms: ["UK", "Great Britain", "British", "English", "England"] },
+  IT: { name: "Italy", demonyms: ["Italian"] },
+  JP: { name: "Japan", demonyms: ["Japanese"] },
+  MX: { name: "Mexico", demonyms: ["Mexican"] },
+  NL: { name: "Netherlands", demonyms: ["The Netherlands", "Dutch", "Holland"] },
+  NO: { name: "Norway", demonyms: ["Norwegian"] },
+  RU: { name: "Russia", demonyms: ["Russian"] },
+  UA: { name: "Ukraine", demonyms: ["Ukrainian"] },
+  US: { name: "United States", demonyms: ["USA", "American"] },
+};

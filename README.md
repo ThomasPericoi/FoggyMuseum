@@ -8,13 +8,14 @@ then discover the artwork, its artist and its museum label.
 ## How to play
 
 **Daily** gives every player the same artwork. A new exhibition starts at
-midnight in Paris, with a specific date available through a `?daily=YYYY-MM-DD`
-link.
+midnight in Paris, with any date since the first exhibition available through a
+`?daily=YYYY-MM-DD` link.
 
 **Random** lets you share a permanent challenge. Each artwork has a public ID
 and can be opened directly with `?painting=ABC234`.
 
-- Search by title, artist, year or artistic movement.
+- Search by title, artist, nationality ("France" or "French"), year or artistic
+  movement.
 - Submit a matching suggestion, or skip a glimpse.
 - Each wrong guess or skip costs one of five attempts.
 - Guessing correctly, reaching the final attempt or revealing the artwork
@@ -93,22 +94,25 @@ js/
   game.js
   frames.js
   collection.js
+  countries.js
   gallery.js
   gallery-page.js
   storage.js
+  link.js
   share.js
   console.js
   ascii-printer.min.js
   components/
 data/
   paintings.json
+  artists.json
   daily.json
 assets/
   paintings/
   frames/
+  flags/
   picture-light.webp
   social-preview.png
-  social-preview.svg
 ```
 
 - [`js/game.js`](js/game.js) contains the pure game rules, search and
@@ -123,10 +127,14 @@ assets/
 - [`js/collection.js`](js/collection.js), [`js/storage.js`](js/storage.js) and
   [`js/share.js`](js/share.js) hold the loading, saved games and copying that
   both pages use.
+- [`js/countries.js`](js/countries.js) names the countries and the words that find
+  them in the search.
+- [`js/link.js`](js/link.js) reads the values of shared links on both pages.
 - [`js/components/`](js/components/) contains the native rendering components
-  used for attempts, guess history and museum labels.
+  used for attempts, guess history, countries and museum labels.
 - [`data/paintings.json`](data/paintings.json) contains the catalogue,
   challenge IDs and artwork metadata.
+- [`data/artists.json`](data/artists.json) maps each artist to their country codes.
 - [`data/daily.json`](data/daily.json) contains `timezone`, `startDate` and the daily `rotation`. These settings drive artwork selection, exhibition numbering and the midnight countdown; no start date is hardcoded in JavaScript.
 - [`assets/paintings/`](assets/paintings/) contains the bundled artwork
   reproductions.
@@ -140,6 +148,12 @@ Add an artwork to [`data/paintings.json`](data/paintings.json) with:
 - `difficulty`, `title`, `aliases`, `artist`, `date` and `movement`.
 - `collection`, `description`, `image` and `source`.
 - `imageSource`, `license`, `licenseUrl`, `imageCredit` and `rights`.
+
+A new artist also needs an entry in [`data/artists.json`](data/artists.json),
+spelled exactly as in the catalogue, with an ISO 3166 alpha-2 country code. Use the
+modern country for early artists, and two codes only when a dual nationality is well
+documented. A new country needs an entry in [`js/countries.js`](js/countries.js) and
+a lowercase `<code>.svg` flag in [`assets/flags/`](assets/flags/).
 
 Download the usable reproduction into [`assets/paintings/`](assets/paintings/)
 and keep the aspect ratio of the original file. Name files with a lowercase
@@ -184,21 +198,16 @@ active host. Update the canonical, Open Graph and Twitter metadata in
 [`index.html`](index.html), and the sitemap and robots files, if the domain
 changes.
 
-## Stack
-
-- HTML.
-- CSS.
-- Vanilla JavaScript.
-- Local JSON data.
-- Static assets hosted as a client-side site.
-
 ## Credits
 
-The catalogue contains 141 catalogue entries. Source, licence and
-credit information is preserved in the catalogue and shown in the museum label
-after reveal.
+The artwork reproductions are bundled with the site. Source, licence and credit
+information is preserved in the catalogue and shown in the museum label after
+reveal.
 
 Artwork information is sourced from English Wikipedia. Reproductions are mostly
 sourced from Wikimedia Commons. Commons rights declarations can vary by territory.
+
+Flags are from [Twemoji](https://github.com/jdecked/twemoji), licensed under
+[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The artworks belong to their respective rights holders and collections.
