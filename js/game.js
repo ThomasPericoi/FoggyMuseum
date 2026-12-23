@@ -1,7 +1,8 @@
-/* Normalize user-entered titles and artist names for accent-insensitive search. */
 export const BLUR = [30, 21, 13, 6, 2];
 export const BLUR_SCALE = { Easy: 1.25, Medium: 1, Hard: 0.75, Expert: 0.55 };
-export const normalize = (value) =>
+
+/* Normalize user-entered titles and artist names for accent-insensitive search. */
+const normalize = (value) =>
   String(value)
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
@@ -48,11 +49,7 @@ export function exhibitionNumber(date, startDate) {
 
 /* Pure game rules: these functions don't read from the DOM or browser storage. */
 export function dailyPainting({ rotation, startDate }, date) {
-  const day = Math.floor((Date.parse(date) - Date.parse(startDate)) / 86400000);
-  // Normalize negative offsets too, so historical challenge links still rotate.
-  return rotation[
-    ((day % rotation.length) + rotation.length) % rotation.length
-  ];
+  return rotation[(exhibitionNumber(date, startDate) - 1) % rotation.length];
 }
 export function evaluate(state) {
   const won = state.guesses.includes(state.painting);
@@ -73,17 +70,26 @@ export function submit(state, id, paintings) {
   return { ...state, guesses: [...state.guesses, id] };
 }
 
-/* Search each word across title, aliases, artist, date and artistic movement. */
+/* Match a word from the start of a country name or demonym, so "rain" does not find Ukraine. */
+const matchesCountry = ({ countries }, term) =>
+  countries.some(({ name, demonyms }) =>
+    normalize([name, ...demonyms].join(" "))
+      .split(" ")
+      .some((word) => word.startsWith(term)),
+  );
+
+/* Search each word across title, aliases, artist, country, date and artistic movement. */
 export function search(paintings, query, guesses = []) {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   return paintings
     .filter(
       (p) =>
         !guesses.includes(p.id) &&
-        terms.every((term) =>
-          normalize(
-            [p.title, p.artist, p.date, p.movement, ...p.aliases].join(" "),
-          ).includes(term),
+        terms.every(
+          (term) =>
+            normalize(
+              [p.title, p.artist, p.date, p.movement, ...p.aliases].join(" "),
+            ).includes(term) || matchesCountry(p, term),
         ),
     )
     .sort(

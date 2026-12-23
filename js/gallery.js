@@ -9,12 +9,12 @@ export const TIER_FLOORS = [100, 75, 50, 30, 0];
 export const HIGHLIGHTS = 3;
 
 /** Points for a painting of `difficulty` identified on glimpse `glimpse` (1 to 5). */
-export function score(difficulty, glimpse) {
+function score(difficulty, glimpse) {
   return GLIMPSE_POINTS[glimpse - 1] * DIFFICULTY_FACTOR[difficulty];
 }
 
 /** Tier (1 to 5) that `points` earn. */
-export function tierFor(points) {
+function tierFor(points) {
   return TIER_FLOORS.findIndex((floor) => points >= floor) + 1;
 }
 

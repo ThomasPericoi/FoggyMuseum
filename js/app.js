@@ -1,5 +1,6 @@
 import { renderHistory } from "./components/history.js";
 import { renderAttempts } from "./components/attempts.js";
+import { countryLabels } from "./components/countries.js";
 import { renderMuseumLabel } from "./components/museum-label.js";
 import {
   BLUR,
@@ -17,6 +18,7 @@ import {
 import { FRAME_COUNT, frameFor } from "./frames.js";
 import { loadCollection } from "./collection.js";
 import { read, savedGames, write as store } from "./storage.js";
+import { linkValue } from "./link.js";
 import { copyText } from "./share.js";
 
 /*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
@@ -108,15 +110,19 @@ function challengeURL() {
   url.hash = "";
   return url.href;
 }
-async function copyAndAnnounce(text, message, output) {
+async function copyAndAnnounce(text, message, output, status) {
+  status.textContent = "";
   const copied = await copyText(text, output);
-  announce(copied ? message : "Copy the selected text to share this challenge.");
+  status.textContent = copied
+    ? message
+    : "Copy the selected text to share this challenge.";
 }
 byId("copy-link").onclick = () =>
   copyAndAnnounce(
     challengeURL(),
     "Link copied. Your friends will see the same painting.",
     byId("link-output"),
+    byId("link-feedback"),
   );
 
 /*____________________________________ SEARCH AND KEYBOARD INTERACTION ____________________________________*/
@@ -143,9 +149,9 @@ function choose(index) {
   selected = matches[index].id;
   byId("guess").value = matches[index].title;
   closeSuggestions();
-  byId("submit").disabled = !imageReady;
+  byId("submit").disabled = false;
   byId("hint").textContent =
-    `${matches[index].artist} · ${matches[index].date} · ${matches[index].movement}`;
+    `${matches[index].artist} · ${matches[index].countries.map(({ name }) => name).join(", ")} · ${matches[index].date} · ${matches[index].movement}`;
 }
 function suggest() {
   if (!state || !imageReady || evaluate(state).finished) return;
@@ -163,21 +169,23 @@ function suggest() {
     const title = document.createElement("span");
     title.textContent = p.title;
     const detail = document.createElement("small");
-    detail.textContent = `${p.artist} · ${p.date} · ${p.movement}`;
+    detail.append(
+      `${p.artist} · `,
+      ...countryLabels(p.countries),
+      ` · ${p.date} · ${p.movement}`,
+    );
     item.append(title, detail);
     let touchStart;
     item.onpointerdown = (event) => {
+      // Keep the input focused while a suggestion is being chosen.
+      event.preventDefault();
       if (event.pointerType === "touch") {
-        // Keep the input focused while a tap is in progress on touch screens.
-        event.preventDefault();
         touchSelectionPending = true;
         touchStart = {
           id: event.pointerId,
           x: event.clientX,
           y: event.clientY,
         };
-      } else {
-        event.preventDefault();
       }
     };
     item.onpointerup = (event) => {
@@ -206,7 +214,7 @@ function suggest() {
   byId("guess").setAttribute("aria-expanded", String(!!matches.length));
   byId("hint").textContent = matches.length
     ? "Select a painting from the collection."
-    : "No matching paintings. Try an artist, style or another title.";
+    : "No matching paintings. Try an artist, country, style or another title.";
 }
 byId("guess").addEventListener("input", suggest);
 byId("guess").addEventListener("focus", () => {
@@ -271,32 +279,22 @@ function makeGuess(id) {
   else byId("guess").focus();
 }
 function saveAndRender() {
-  // Keep the saved progress and visible game state in sync after each action.
   write(storageKey, state);
   render();
 }
-function renderPainting() {
-  if (!state) return;
-  const { finished, attempts } = evaluate(state);
+function renderPainting({ finished, attempts }) {
   const blur = finished
     ? 0
     : BLUR[attempts] * BLUR_SCALE[painting.difficulty];
   byId("painting").style.setProperty("--blur", `${blur}px`);
-  // Extend the blurred image under the clipped frame so its edges never fade out.
-  const shortSide =
-    Math.min(byId("painting").clientWidth, byId("painting").clientHeight) ||
-    300;
-  byId("painting").style.setProperty("--zoom", 1 + (blur * 5) / shortSide);
-  byId("painting").classList.toggle("revealed", finished);
   byId("painting").alt = finished
     ? `${painting.title}, ${painting.artist}, ${painting.date}`
     : "A blurred painting to identify";
 }
-new ResizeObserver(renderPainting).observe(byId("painting"));
 
 function render() {
   const { won, finished, attempts } = evaluate(state);
-  renderPainting();
+  renderPainting({ finished, attempts });
   byId("artwork-open").hidden = !finished || !imageReady;
   renderAttempts(state, painting, { won, finished, attempts });
   byId("play-area").hidden = finished;
@@ -337,6 +335,7 @@ byId("share").onclick = async () => {
     text,
     "Your spoiler-free result has been copied.",
     byId("share-text"),
+    byId("feedback"),
   );
 };
 /** Dress the figure in frame `number` and preload its texture with the painting. */
@@ -379,14 +378,9 @@ async function start() {
   const collection = await loadCollection();
   paintings = collection.paintings;
   daily = collection.daily;
-  const { rotation } = daily;
   if (
-    !Array.isArray(paintings) ||
     !paintings.every((item) => /^[A-Z2-9]{6}$/.test(item.shareId)) ||
-    new Set(paintings.map((item) => item.shareId)).size !== paintings.length ||
-    !Array.isArray(rotation) ||
-    !rotation.length ||
-    !rotation.every((id) => paintings.some((p) => p.id === id))
+    new Set(paintings.map((item) => item.shareId)).size !== paintings.length
   )
     throw Error("The collection is unavailable.");
   const params = new URLSearchParams(location.search);
@@ -394,8 +388,13 @@ async function start() {
     params.has("painting") || params.get("mode") === "random"
       ? "random"
       : "daily";
-  date = params.get("daily") || dateInZone(daily.timezone);
-  if (mode === "daily" && (!validDate(date) || date > dateInZone(daily.timezone)))
+  date = linkValue(params, "daily") || dateInZone(daily.timezone);
+  if (
+    mode === "daily" &&
+    (!validDate(date) ||
+      date < daily.startDate ||
+      date > dateInZone(daily.timezone))
+  )
     throw Error(
       "This exhibition date is unavailable. Visit today’s exhibition using Daily above.",
     );
@@ -415,7 +414,7 @@ async function start() {
   if (mode === "daily") {
     id = dailyPainting(daily, date);
   } else if (params.has("painting")) {
-    const code = params.get("painting").trim().toUpperCase();
+    const code = linkValue(params, "painting").toUpperCase();
     const match = paintings.find((item) => item.shareId === code);
     if (!match)
       throw Error(
@@ -491,7 +490,7 @@ async function start() {
 }
 start().catch((error) => {
   byId("image-loading").textContent = error.message;
-  byId("attempt-line")?.setAttribute("hidden", "");
+  byId("attempt-line").hidden = true;
   byId("play-area").hidden = true;
   announce(
     "Please use Daily to return to the current exhibition, or refresh to retry.",
