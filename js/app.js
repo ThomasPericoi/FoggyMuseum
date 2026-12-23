@@ -367,6 +367,7 @@ function loadImage() {
     byId("image-error").hidden = false;
     render();
   };
+  byId("painting").style.borderImageSource = `url("${painting.image}")`;
   byId("painting").src = painting.image;
 }
 byId("retry-image").onclick = loadImage;
