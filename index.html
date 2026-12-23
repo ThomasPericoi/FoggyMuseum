@@ -10,7 +10,7 @@
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&amp;display=swap" />
   <link rel="icon" href="favicon.svg?v=6" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
   <script type="module" src="js/app.js"></script>
   <script defer src="js/ascii-printer.min.js"></script>
   <script defer src="js/console.js"></script>
@@ -114,13 +114,6 @@
         <div id="image-loading" class="image-status" role="status">
           Hanging today’s painting…
         </div>
-        <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
-          <filter id="opaque-edges" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
-            <feComponentTransfer>
-              <feFuncA type="linear" slope="255" />
-            </feComponentTransfer>
-          </filter>
-        </svg>
         <figure id="painting-frame" class="artwork-frame" hidden>
           <div class="painting-clip">
             <img id="painting" class="artwork-image" alt="A blurred painting to identify"

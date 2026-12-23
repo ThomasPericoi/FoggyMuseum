@@ -290,22 +290,21 @@ main {
   min-height: 44px;
 }
 
-/* Registered so that it can be animated: a filter list holding a url() cannot. */
-@property --blur {
-  syntax: "<length>";
-  inherits: false;
-  initial-value: 34px;
-}
-
-/* #opaque-edges, in index.html, undoes the fading that a blur causes along the edges. */
+/* js/app.js sets the painting as its own border image: its edge pixels, stretched outwards and
+   hidden by the clip, keep the blur from fading at the edges. --bleed exceeds the widest blur. */
 .artwork-image {
   display: block;
   width: auto;
   height: auto;
   max-height: 480px;
   max-width: 100%;
-  filter: blur(var(--blur)) url("#opaque-edges");
-  transition: --blur 1.1s ease;
+  --bleed: 120px;
+  box-sizing: content-box;
+  margin: calc(-1 * var(--bleed));
+  border: var(--bleed) solid transparent;
+  border-image: none 1 stretch;
+  filter: blur(var(--blur, 34px));
+  transition: filter 1.1s ease;
 }
 
 .image-status {
