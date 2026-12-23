@@ -194,12 +194,11 @@ changes.
 
 ## Credits
 
-The catalogue contains 134 catalogue entries. Source, licence and
+The catalogue contains 138 catalogue entries. Source, licence and
 credit information is preserved in the catalogue and shown in the museum label
 after reveal.
 
-Artwork information is sourced from English Wikipedia. Reproductions are
-sourced from Wikimedia Commons. Commons rights declarations can vary by
-territory, so consult the linked file and licence before reuse.
+Artwork information is sourced from English Wikipedia. Reproductions are mostly
+sourced from Wikimedia Commons. Commons rights declarations can vary by territory.
 
 The artworks belong to their respective rights holders and collections.
