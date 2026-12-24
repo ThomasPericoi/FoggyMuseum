@@ -18,8 +18,13 @@ import {
 import { FRAME_COUNT, frameFor } from "./frames.js";
 import { loadCollection } from "./collection.js";
 import { read, savedGames, write as store } from "./storage.js";
-import { linkValue } from "./link.js";
-import { copyText } from "./share.js";
+import { copyText, linkValue } from "./share.js";
+
+/*____________________________________ ASCII CONSOLE ART ____________________________________*/
+
+if (globalThis.AsciiPrinter) {
+  globalThis.AsciiPrinter.printRandom("art");
+}
 
 /*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
 
@@ -51,8 +56,6 @@ const announce = (message) => {
 /*____________________________________ DIALOGS AND NAVIGATION ____________________________________*/
 
 byId("help-open").onclick = () => byId("help-dialog").showModal();
-
-// Remove legacy statistics while preserving game progress.
 
 try {
   localStorage.removeItem("foggymuseum:results");
@@ -375,7 +378,6 @@ byId("retry-image").onclick = loadImage;
 /*____________________________________ CATALOGUE LOADING AND CHALLENGE RESTORATION ____________________________________*/
 
 async function start() {
-  // Validate the collection before restoring a challenge.
   const collection = await loadCollection();
   paintings = collection.paintings;
   daily = collection.daily;

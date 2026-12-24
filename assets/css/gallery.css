@@ -196,7 +196,7 @@
    around it, --frame-gain of the light on its frame. */
 [data-tier="1"] {
   --frame: 32px;
-  --frame-image: url("assets/frames/gilt-0.webp");
+  --frame-image: url("../medias/frames/gilt-0.webp");
   --frame-gain: 1.2;
   --lamp: 1;
   --halo: 0.44;
@@ -204,7 +204,7 @@
 
 [data-tier="2"] {
   --frame: 24px;
-  --frame-image: url("assets/frames/silver-0.webp");
+  --frame-image: url("../medias/frames/silver-0.webp");
   --frame-gain: 1.12;
   --lamp: 0.8;
   --halo: 0.32;
@@ -212,7 +212,7 @@
 
 [data-tier="3"] {
   --frame: 22px;
-  --frame-image: url("assets/frames/walnut-0.webp");
+  --frame-image: url("../medias/frames/walnut-0.webp");
   --frame-gain: 1.15;
   --lamp: 0.72;
   --halo: 0.22;
@@ -220,7 +220,7 @@
 
 [data-tier="4"] {
   --frame: 16px;
-  --frame-image: url("assets/frames/oak-0.webp");
+  --frame-image: url("../medias/frames/oak-0.webp");
   --frame-gain: 1.08;
   --lamp: 0.62;
   --halo: 0.13;
@@ -228,7 +228,7 @@
 
 [data-tier="5"] {
   --frame: 7px;
-  --frame-image: url("assets/frames/floater-0.webp");
+  --frame-image: url("../medias/frames/floater-0.webp");
   --frame-gain: 1;
   --lamp: 0.36;
   --halo: 0.06;
@@ -286,7 +286,7 @@
   position: absolute;
   z-index: 1;
   inset: 0;
-  background: url("assets/picture-light.webp") center / contain no-repeat;
+  background: url("../medias/picture-light.webp") center / contain no-repeat;
 }
 
 .work-light::after {

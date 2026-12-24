@@ -1,12 +1,22 @@
+/*____________________________________ SHARED LINK PARAMETERS ____________________________________*/
+
+/** Drops punctuation and spaces left around a pasted link parameter. */
+export function linkValue(params, name) {
+  return params.get(name)?.replace(/^[^a-z0-9]+|[^a-z0-9]+$/gi, "") ?? null;
+}
+
+/*____________________________________ CLIPBOARD ACCESS ____________________________________*/
+
 const CLIPBOARD_TIMEOUT = 1000;
 
-/** Write to the clipboard, rejecting when the browser refuses or never answers. */
 function writeClipboard(text) {
   return Promise.race([
     navigator.clipboard.writeText(text),
     new Promise((_, reject) => setTimeout(reject, CLIPBOARD_TIMEOUT)),
   ]);
 }
+
+/*____________________________________ TEXT SHARING ____________________________________*/
 
 /**
  * Copy text to the clipboard. Without clipboard access (plain HTTP, in-app

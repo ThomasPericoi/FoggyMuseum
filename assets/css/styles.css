@@ -240,7 +240,7 @@ main {
   gap: 20px;
 }
 
-/* js/app.js sets --frame-scale and --frame-image (a 9-slice texture) from js/frames.js; the background stands in
+/* assets/js/app.js sets --frame-scale and --frame-image (a 9-slice texture) from assets/js/frames.js; the background stands in
    until the texture loads. A side is capped at 6vh, so the framed painting fits an 844x390 landscape phone. */
 .artwork-frame {
   --frame-width: min(clamp(10px, 1.6vw + 6px, 28px) * var(--frame-scale), 6vh);
@@ -290,7 +290,7 @@ main {
   min-height: 44px;
 }
 
-/* js/app.js sets the painting as its own border image: its edge pixels, stretched outwards and
+/* assets/js/app.js sets the painting as its own border image: its edge pixels, stretched outwards and
    hidden by the clip, keep the blur from fading at the edges. --bleed exceeds the widest blur. */
 .artwork-image {
   display: block;

@@ -13,9 +13,10 @@ import {
   togglePin,
 } from "./gallery.js";
 import { loadCollection } from "./collection.js";
-import { linkValue } from "./link.js";
-import { copyText } from "./share.js";
+import { copyText, linkValue } from "./share.js";
 import { read, savedGames, write } from "./storage.js";
+
+/*____________________________________ GALLERY STATE AND HELPERS ____________________________________*/
 
 const GLIMPSES = ["First", "Second", "Third", "Fourth", "Final"];
 const PINS_KEY = "foggymuseum:pins";
@@ -24,7 +25,8 @@ const describe = ({ points, glimpse }) =>
   `${points} points · ${GLIMPSES[glimpse - 1]} glimpse`;
 const plural = (count, noun) => `${count} ${noun}${count === 1 ? "" : "s"}`;
 
-/* Lights come on as each work is walked up to, then stay on. */
+/*____________________________________ GALLERY LIGHTING ____________________________________*/
+
 const lightSwitch = new IntersectionObserver(
   (entries) => {
     for (const { isIntersecting, target } of entries)
@@ -92,7 +94,6 @@ function renderTierKey(works) {
 
 /*____________________________________ GALLERY ____________________________________*/
 
-/** Paintings the player chose for the top works; damaged data counts as none. */
 function savedPins() {
   const pins = read(PINS_KEY);
   return Array.isArray(pins) ? pins : [];

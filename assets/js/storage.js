@@ -1,5 +1,7 @@
 import { validState } from "./game.js";
 
+/*____________________________________ LOCAL STORAGE ____________________________________*/
+
 /** Read a saved JSON value; malformed or unavailable data counts as missing. */
 export function read(key) {
   try {
@@ -18,6 +20,8 @@ export function write(key, value) {
     return false;
   }
 }
+
+/*____________________________________ SAVED GAMES ____________________________________*/
 
 /** Every valid game saved on this browser, finished or not, optionally of a single mode. */
 export function savedGames(paintings, mode = "") {

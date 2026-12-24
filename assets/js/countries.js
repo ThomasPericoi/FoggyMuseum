@@ -1,4 +1,5 @@
-/** Countries by ISO 3166 alpha-2 code, with the extra words players may search for. */
+/*____________________________________ COUNTRY DATA ____________________________________*/
+
 export const COUNTRIES = {
   AM: { name: "Armenia", demonyms: ["Armenian"] },
   AT: { name: "Austria", demonyms: ["Austrian"] },

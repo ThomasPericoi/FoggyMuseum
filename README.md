@@ -28,23 +28,6 @@ Progress is saved in the browser, independently for each artwork. Random mode
 does not immediately repeat paintings already identified on the same browser.
 No account or personal information is required.
 
-> [!NOTE]
-> **Reset local progress**
->
-> Open the browser console on Foggy Museum and run:
->
-> ```js
-> Object.keys(localStorage)
->   .filter((key) => key.startsWith("foggymuseum:"))
->   .forEach((key) => localStorage.removeItem(key));
->
-> location.reload();
-> ```
->
-> This clears Foggy Museum's saved progress on the current site and browser,
-> including identified artworks, then reloads the page. Other localStorage
-> entries are left untouched.
-
 ## Gallery and scores
 
 | Glimpse | Easy | Medium | Hard | Expert |
@@ -86,10 +69,10 @@ loads local JSON files.
 ```text
 index.html
 gallery.html
-styles.css
-gallery.css
+assets/css/styles.css
+assets/css/gallery.css
 favicon.svg
-js/
+assets/js/
   app.js
   game.js
   frames.js
@@ -98,16 +81,18 @@ js/
   gallery.js
   gallery-page.js
   storage.js
-  link.js
   share.js
-  console.js
   ascii-printer.min.js
   components/
-data/
+    attempts.js
+    countries.js
+    history.js
+    museum-label.js
+assets/data/
   paintings.json
   artists.json
   daily.json
-assets/
+assets/medias/
   paintings/
   frames/
   flags/
@@ -115,33 +100,33 @@ assets/
   social-preview.png
 ```
 
-- [`js/game.js`](js/game.js) contains the pure game rules, search and
+- [`assets/js/game.js`](assets/js/game.js) contains the pure game rules, search and
   Paris-time daily selection.
-- [`js/app.js`](js/app.js) handles the interface, persistence, sharing and
-  challenge navigation.
-- [`js/gallery.js`](js/gallery.js) contains the pure gallery rules: scores,
+- [`assets/js/app.js`](assets/js/app.js) handles the interface, persistence, sharing,
+  challenge navigation and console artwork.
+- [`assets/js/gallery.js`](assets/js/gallery.js) contains the pure gallery rules: scores,
   tiers, ranking and the shared link format.
-- [`js/gallery-page.js`](js/gallery-page.js) hangs the gallery and handles
+- [`assets/js/gallery-page.js`](assets/js/gallery-page.js) hangs the gallery and handles
   sharing.
-- [`gallery.css`](gallery.css) draws the room, the frames and the lights.
-- [`js/collection.js`](js/collection.js), [`js/storage.js`](js/storage.js) and
-  [`js/share.js`](js/share.js) hold the loading, saved games and copying that
-  both pages use.
-- [`js/countries.js`](js/countries.js) names the countries and the words that find
+- [`assets/css/gallery.css`](assets/css/gallery.css) draws the room, the frames and the lights.
+- [`assets/js/collection.js`](assets/js/collection.js) and
+  [`assets/js/storage.js`](assets/js/storage.js) handle catalogue loading and saved games.
+- [`assets/js/share.js`](assets/js/share.js) reads shared-link values and copies links or
+  results to the clipboard.
+- [`assets/js/countries.js`](assets/js/countries.js) names the countries and the words that find
   them in the search.
-- [`js/link.js`](js/link.js) reads the values of shared links on both pages.
-- [`js/components/`](js/components/) contains the native rendering components
+- [`assets/js/components/`](assets/js/components/) contains the native rendering components
   used for attempts, guess history, countries and museum labels.
-- [`data/paintings.json`](data/paintings.json) contains the catalogue,
+- [`assets/data/paintings.json`](assets/data/paintings.json) contains the catalogue,
   challenge IDs and artwork metadata.
-- [`data/artists.json`](data/artists.json) maps each artist to their country codes.
-- [`data/daily.json`](data/daily.json) contains `timezone`, `startDate` and the daily `rotation`. These settings drive artwork selection, exhibition numbering and the midnight countdown; no start date is hardcoded in JavaScript.
-- [`assets/paintings/`](assets/paintings/) contains the bundled artwork
+- [`assets/data/artists.json`](assets/data/artists.json) maps each artist to their country codes.
+- [`assets/data/daily.json`](assets/data/daily.json) contains `timezone`, `startDate` and the daily `rotation`. These settings drive artwork selection, exhibition numbering and the midnight countdown; no start date is hardcoded in JavaScript.
+- [`assets/medias/paintings/`](assets/medias/paintings/) contains the bundled artwork
   reproductions.
 
 ## Maintain the collection
 
-Add an artwork to [`data/paintings.json`](data/paintings.json) with:
+Add an artwork to [`assets/data/paintings.json`](assets/data/paintings.json) with:
 
 - A stable, unique `id`.
 - A unique six-character uppercase `shareId`.
@@ -149,13 +134,13 @@ Add an artwork to [`data/paintings.json`](data/paintings.json) with:
 - `collection`, `description`, `image` and `source`.
 - `imageSource`, `license`, `licenseUrl`, `imageCredit` and `rights`.
 
-A new artist also needs an entry in [`data/artists.json`](data/artists.json),
+A new artist also needs an entry in [`assets/data/artists.json`](assets/data/artists.json),
 spelled exactly as in the catalogue, with an ISO 3166 alpha-2 country code. Use the
 modern country for early artists, and two codes only when a dual nationality is well
-documented. A new country needs an entry in [`js/countries.js`](js/countries.js) and
-a lowercase `<code>.svg` flag in [`assets/flags/`](assets/flags/).
+documented. A new country needs an entry in [`assets/js/countries.js`](assets/js/countries.js) and
+a lowercase `<code>.svg` flag in [`assets/medias/flags/`](assets/medias/flags/).
 
-Download the usable reproduction into [`assets/paintings/`](assets/paintings/)
+Download the usable reproduction into [`assets/medias/paintings/`](assets/medias/paintings/)
 and keep the aspect ratio of the original file. Name files with a lowercase
 ASCII artist-name and artwork-title, separated by a hyphen:
 
@@ -169,11 +154,11 @@ indices were assigned from zero in alphabetical order.
 
 Keep catalogue entries and public IDs stable. Public IDs are permanent challenge
 references and are not derived from catalogue positions. Add each new `id` to
-the `rotation` array in [`data/daily.json`](data/daily.json) to include it in
+the `rotation` array in [`assets/data/daily.json`](assets/data/daily.json) to include it in
 daily mode.
 
 Frames are assigned automatically and never depend on the painting, so there is
-no frame field to add. Their textures live in [`assets/frames/`](assets/frames/).
+no frame field to add. Their textures live in [`assets/medias/frames/`](assets/medias/frames/).
 
 Search matching is case and accent insensitive. Aliases should contain established
 alternative titles or translations, not misspellings or repeated artist names.
@@ -186,7 +171,7 @@ foggier, harder ones clearer), but not the number of attempts.
 ## Deployment
 
 Serve the project directory over HTTPS on a static host. Upload `index.html`,
-`gallery.html`, `styles.css`, `gallery.css`, `favicon.svg`, `robots.txt`, `sitemap.xml`, `js/`, `data/` and
+`gallery.html`, `assets/css/styles.css`, `assets/css/gallery.css`, `favicon.svg`, `robots.txt`, `sitemap.xml`, `assets/js/`, `assets/data/` and
 `assets/`.
 
 No rewrite rules or server-side configuration are required. The catalogue,
@@ -197,6 +182,23 @@ The canonical URL is
 active host. Update the canonical, Open Graph and Twitter metadata in
 [`index.html`](index.html), and the sitemap and robots files, if the domain
 changes.
+
+> [!NOTE]
+> **Reset local progress**
+>
+> Open the browser console on Foggy Museum and run:
+>
+> ```js
+> Object.keys(localStorage)
+>   .filter((key) => key.startsWith("foggymuseum:"))
+>   .forEach((key) => localStorage.removeItem(key));
+>
+> location.reload();
+> ```
+>
+> This clears Foggy Museum's saved progress on the current site and browser,
+> including identified artworks, then reloads the page. Other localStorage
+> entries are left untouched.
 
 ## Credits
 
@@ -211,3 +213,13 @@ Flags are from [Twemoji](https://github.com/jdecked/twemoji), licensed under
 [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The artworks belong to their respective rights holders and collections.
+
+## License
+
+The source code of Foggy Museum is licensed under the [MIT License](LICENSE).
+
+This license does not apply to artwork reproductions or third-party assets, which remain subject to their respective copyrights and licences.
+
+Foggy Museum is an educational game designed to promote the discovery of art, artists and art history. No copyright or ownership over the featured artworks is claimed.
+
+See the [NOTICE](NOTICE) file for further information regarding copyright and third-party content.

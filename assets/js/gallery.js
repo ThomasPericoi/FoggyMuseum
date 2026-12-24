@@ -1,28 +1,25 @@
 import { evaluate } from "./game.js";
 
-/* Pure gallery rules: these functions don't read from the DOM or browser storage. */
+/*____________________________________ SCORING AND TIERS ____________________________________*/
+
 const GLIMPSE_POINTS = [100, 80, 60, 40, 20];
 const DIFFICULTY_FACTOR = { Easy: 1, Medium: 1.25, Hard: 1.5, Expert: 2 };
 
-/* Lowest score of each tier, best first. Tier 1 has the richest frame and light. */
+/* Tier floors are ordered best first; tier 1 has the richest frame and light. */
 export const TIER_FLOORS = [100, 75, 50, 30, 0];
 export const HIGHLIGHTS = 3;
 
-/** Points for a painting of `difficulty` identified on glimpse `glimpse` (1 to 5). */
 function score(difficulty, glimpse) {
   return GLIMPSE_POINTS[glimpse - 1] * DIFFICULTY_FACTOR[difficulty];
 }
 
-/** Tier (1 to 5) that `points` earn. */
 function tierFor(points) {
   return TIER_FLOORS.findIndex((floor) => points >= floor) + 1;
 }
 
-/**
- * Fewest glimpses used to identify each painting, across all games.
- *
- * @returns {number[]} One entry per painting in catalogue order, 0 when not found.
- */
+/*____________________________________ GAME HISTORY AND RANKING ____________________________________*/
+
+/** Fewest glimpses used to identify each painting, across all games. */
 export function collectGlimpses(paintings, games) {
   const best = new Map();
   for (const game of games) {
@@ -36,7 +33,6 @@ export function collectGlimpses(paintings, games) {
   return paintings.map(({ id }) => best.get(id) ?? 0);
 }
 
-/** Identified works with their score and tier, best first. */
 export function rankWorks(paintings, glimpses) {
   return paintings
     .map((painting, i) => ({ painting, glimpse: glimpses[i] }))
@@ -53,7 +49,8 @@ export function rankWorks(paintings, glimpses) {
     );
 }
 
-/** Pin a painting to the top works, or unpin it. The oldest pin makes room for a new one. */
+/*____________________________________ PINNED WORKS ____________________________________*/
+
 export function togglePin(pins, paintingId) {
   return pins.includes(paintingId)
     ? pins.filter((id) => id !== paintingId)
@@ -76,7 +73,6 @@ export function decodePins(paintings, code) {
     .flatMap((position) => paintings[position]?.id ?? []);
 }
 
-/** Ranked works with the pinned ones moved to the front. */
 export function pinnedFirst(works, pins) {
   const isPinned = ({ painting }) => pins.includes(painting.id);
   return [
@@ -85,10 +81,11 @@ export function pinnedFirst(works, pins) {
   ];
 }
 
+/*____________________________________ SHAREABLE GALLERY LINKS ____________________________________*/
+
 /**
- * Shareable code for a gallery: one digit per painting in catalogue order, with
- * trailing zeros dropped. Paintings appended to the catalogue later read as 0,
- * so older links stay valid as long as the order never changes.
+ * One digit per painting in catalogue order, with trailing zeros dropped.
+ * Appended paintings read as 0, so old links remain valid while order is stable.
  */
 export function encodeGallery(glimpses) {
   return glimpses.join("").replace(/0+$/, "");

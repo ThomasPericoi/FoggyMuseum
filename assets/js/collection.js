@@ -1,7 +1,8 @@
 import { COUNTRIES } from "./countries.js";
 import { validDate } from "./game.js";
 
-/** Resolve an artist's countries, failing when the catalogue entry is incomplete. */
+/*____________________________________ ARTIST COUNTRIES ____________________________________*/
+
 function countriesOf(artist, artists) {
   const codes = artists[artist];
   if (!codes?.length) throw Error(`No country is recorded for ${artist}.`);
@@ -12,11 +13,12 @@ function countriesOf(artist, artists) {
   });
 }
 
-/** Load the catalogue, with each artist's countries, and the daily rotation. */
+/*____________________________________ COLLECTION LOADING ____________________________________*/
+
 export async function loadCollection() {
   const [paintings, daily, artists] = await Promise.all(
     ["paintings", "daily", "artists"].map(async (name) => {
-      const response = await fetch(`data/${name}.json`, { cache: "no-cache" });
+      const response = await fetch(`assets/data/${name}.json`, { cache: "no-cache" });
       if (!response.ok)
         throw Error(
           "The collection could not be loaded. Please refresh to try again.",

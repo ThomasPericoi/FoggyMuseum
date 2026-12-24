@@ -1,4 +1,5 @@
-/* Frame styles and their relative widths, ordered so that neighbours contrast. */
+/*____________________________________ FRAME STYLES ____________________________________*/
+
 const STYLES = {
   gilt: 1.5,
   ebony: 1.45,
@@ -16,6 +17,8 @@ const STYLES = {
 const NAMES = Object.keys(STYLES);
 export const FRAME_COUNT = NAMES.length * 3;
 
+/*____________________________________ FRAME SELECTION ____________________________________*/
+
 /**
  * Frame `number`, wrapped around FRAME_COUNT: each style in turn, then its next
  * variant, so consecutive numbers never share a style. A daily exhibition uses
@@ -32,6 +35,6 @@ export function frameFor(number) {
   return {
     style,
     scale: STYLES[style],
-    image: `assets/frames/${style}-${variant}.webp`,
+    image: `assets/medias/frames/${style}-${variant}.webp`,
   };
 }

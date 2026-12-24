@@ -10,10 +10,9 @@
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&amp;display=swap" />
   <link rel="icon" href="favicon.svg?v=6" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=2" />
-  <script type="module" src="js/app.js"></script>
-  <script defer src="js/ascii-printer.min.js"></script>
-  <script defer src="js/console.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+  <script defer src="assets/js/ascii-printer.min.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
 
   <!-- For robots & browsers -->
   <meta name="robots" content="index,follow" />
@@ -38,20 +37,18 @@
   <meta property="og:description"
     content="One painting. Five chances. Discover a masterpiece, one glimpse at a time." />
   <meta property="og:image"
-    content="https://foggy-museum.thomaspericoi.com/assets/social-preview.png?v=2" />
+    content="https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png?v=2" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt"
-    content="White FoggyMuseum wordmark over a blurred Mona Lisa." />
+  <meta property="og:image:alt" content="White FoggyMuseum wordmark over a blurred Mona Lisa." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Foggy Museum - Art comes into focus" />
   <meta name="twitter:description"
     content="One painting. Five chances. Discover a masterpiece, one glimpse at a time." />
   <meta name="twitter:image"
-    content="https://foggy-museum.thomaspericoi.com/assets/social-preview.png?v=2" />
-  <meta name="twitter:image:alt"
-    content="White FoggyMuseum wordmark over a blurred Mona Lisa." />
+    content="https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png?v=2" />
+  <meta name="twitter:image:alt" content="White FoggyMuseum wordmark over a blurred Mona Lisa." />
 
   <!-- Chrome Theme -->
   <meta name="theme-color" content="#f5f1e8" />
@@ -67,7 +64,7 @@
       "applicationCategory": "GameApplication",
       "operatingSystem": "Any",
       "inLanguage": "en",
-      "image": "https://foggy-museum.thomaspericoi.com/assets/social-preview.png?v=2",
+      "image": "https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png?v=2",
       "author": {
         "@type": "Person",
         "name": "Thomas Pericoi",
@@ -80,6 +77,7 @@
 
 <body>
   <a class="skip-link" href="#guess">Skip to guess</a>
+
   <header class="site-header">
     <a class="wordmark" href="./">Foggy<span>Museum</span><span class="brand-dot">.</span></a>
     <nav aria-label="Information">
@@ -87,6 +85,7 @@
       <button class="inline-link text-button" id="help-open">How to play</button>
     </nav>
   </header>
+
   <main aria-label="FoggyMuseum art guessing game">
     <div class="exhibition-bar">
       <div class="exhibition-name">
@@ -184,8 +183,8 @@
               id="next-random" class="button button--arrow">
               Discover another
             </button>
-            <a id="see-gallery" class="button button--arrow" href="gallery.html"
-              hidden>See it in your gallery</a>
+            <a id="see-gallery" class="button button--arrow" href="gallery.html" hidden>See it in
+              your gallery</a>
           </div>
           <textarea id="share-text" aria-label="Copy your result" readonly hidden></textarea>
         </div>
@@ -201,6 +200,7 @@
       <a class="inline-link" id="today-link" href="./" hidden>Visit today’s exhibition</a>
     </div>
   </main>
+
   <footer class="site-footer">
     <a class="signature" href="https://thomaspericoi.com/" target="_blank" rel="noopener noreferrer"
       aria-label="Thomas was here - Visit thomaspericoi.com">
@@ -225,6 +225,7 @@
       <span class="signature-tagline">Thomas was here</span>
     </a>
   </footer>
+
   <dialog id="artwork-dialog" class="artwork-dialog" aria-labelledby="artwork-view-title">
     <div class="artwork-viewer-header">
       <h2 id="artwork-view-title">Full-size artwork</h2>
@@ -235,6 +236,7 @@
     <img id="artwork-fullscreen" alt="" />
     <p id="artwork-caption" class="artwork-caption"></p>
   </dialog>
+
   <dialog id="help-dialog" aria-labelledby="help-title">
     <button class="inline-link close text-button" data-close aria-label="Close help">
       Close
@@ -299,6 +301,7 @@
     </details>
     <button class="button button--arrow primary" data-close>Start looking</button>
   </dialog>
+
   <dialog id="giveup-dialog" aria-labelledby="giveup-title">
     <h2 id="giveup-title">Reveal the artwork?</h2>
     <p>This will end your current visit and reveal the painting.</p>
@@ -307,6 +310,7 @@
         class="button primary button--arrow" id="confirm-giveup">Reveal painting</button>
     </div>
   </dialog>
+
   <noscript>
     <p class="noscript">Please enable JavaScript to enter the gallery.</p>
   </noscript>

@@ -1,7 +1,10 @@
+/*____________________________________ IMAGE REVEAL ____________________________________*/
+
 export const BLUR = [30, 21, 13, 6, 2];
 export const BLUR_SCALE = { Easy: 1.25, Medium: 1, Hard: 0.75, Expert: 0.55 };
 
-/* Normalize user-entered titles and artist names for accent-insensitive search. */
+/*____________________________________ SEARCH NORMALIZATION ____________________________________*/
+
 const normalize = (value) =>
   String(value)
     .normalize("NFKD")
@@ -9,7 +12,7 @@ const normalize = (value) =>
     .toLowerCase()
     .trim();
 
-/* Calendar helpers use the settings supplied by daily.json. */
+/*____________________________________ EXHIBITION CALENDAR ____________________________________*/
 
 export function validDate(date) {
   return (
@@ -47,7 +50,8 @@ export function exhibitionNumber(date, startDate) {
   );
 }
 
-/* Pure game rules: these functions don't read from the DOM or browser storage. */
+/*____________________________________ GAME RULES ____________________________________*/
+
 export function dailyPainting({ rotation, startDate }, date) {
   return rotation[(exhibitionNumber(date, startDate) - 1) % rotation.length];
 }
@@ -70,7 +74,8 @@ export function submit(state, id, paintings) {
   return { ...state, guesses: [...state.guesses, id] };
 }
 
-/* Match a word from the start of a country name or demonym, so "rain" does not find Ukraine. */
+/*____________________________________ PAINTING SEARCH ____________________________________*/
+
 const matchesCountry = ({ countries }, term) =>
   countries.some(({ name, demonyms }) =>
     normalize([name, ...demonyms].join(" "))
@@ -78,7 +83,6 @@ const matchesCountry = ({ countries }, term) =>
       .some((word) => word.startsWith(term)),
   );
 
-/* Search each word across title, aliases, artist, country, date and artistic movement. */
 export function search(paintings, query, guesses = []) {
   const terms = normalize(query).split(/\s+/).filter(Boolean);
   return paintings
@@ -99,7 +103,8 @@ export function search(paintings, query, guesses = []) {
     );
 }
 
-/* Validate saved progress before restoring it from localStorage. */
+/*____________________________________ SAVED GAME VALIDATION ____________________________________*/
+
 export function validState(state, paintings, expected) {
   if (
     !state ||
