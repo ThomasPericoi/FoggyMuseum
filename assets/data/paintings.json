@@ -2521,9 +2521,31 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "problem-we-all-live-with",
+    "shareId": "NRM4N6",
+    "galleryIndex": 110,
+    "title": "The Problem We All Live With",
+    "aliases": [
+      "Notre problème à tous"
+    ],
+    "artist": "Norman Rockwell",
+    "date": "1964",
+    "movement": "American Realism",
+    "difficulty": "Medium",
+    "collection": "Lucas Museum of Narrative Art, Los Angeles",
+    "description": "Ruby Bridges walks toward school between four federal marshals. The cropped guards, hostile graffiti and splattered tomato make the violence of segregation impossible to miss.",
+    "image": "assets/medias/paintings/norman-rockwell_the-problem-we-all-live-with.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Problem_We_All_Live_With",
+    "imageSource": "https://en.wikipedia.org/wiki/File:The-problem-we-all-live-with-norman-rockwell.jpg",
+    "license": "Copyrighted",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:The-problem-we-all-live-with-norman-rockwell.jpg",
+    "imageCredit": "Norman Rockwell / Lucas Museum of Narrative Art / Wikipedia",
+    "rights": "The artwork remains under copyright."
+  },
+  {
     "id": "raft-medusa",
     "shareId": "4XNDDH",
-    "galleryIndex": 110,
+    "galleryIndex": 111,
     "title": "The Raft of the Medusa",
     "aliases": [
       "Le Radeau de la Méduse"
@@ -2545,7 +2567,7 @@
   {
     "id": "return-prodigal-son",
     "shareId": "ODLWFE",
-    "galleryIndex": 111,
+    "galleryIndex": 112,
     "title": "The Return of the Prodigal Son",
     "aliases": [
       "Le Retour du fils prodigue",
@@ -2568,7 +2590,7 @@
   {
     "id": "rhinoceros",
     "shareId": "R4N6VP",
-    "galleryIndex": 112,
+    "galleryIndex": 113,
     "title": "The Rhinoceros",
     "aliases": [
       "Dürer’s Rhinoceros",
@@ -2593,7 +2615,7 @@
   {
     "id": "school-athens",
     "shareId": "3QYM6N",
-    "galleryIndex": 113,
+    "galleryIndex": 114,
     "title": "The School of Athens",
     "aliases": [
       "Scuola di Atene"
@@ -2615,7 +2637,7 @@
   {
     "id": "scream",
     "shareId": "2ZR5KE",
-    "galleryIndex": 114,
+    "galleryIndex": 115,
     "title": "The Scream",
     "aliases": [
       "Skrik",
@@ -2638,7 +2660,7 @@
   {
     "id": "seed-areoi",
     "shareId": "672UHC",
-    "galleryIndex": 115,
+    "galleryIndex": 116,
     "title": "The Seed of the Areoi",
     "aliases": [
       "Te aa no areois",
@@ -2661,7 +2683,7 @@
   {
     "id": "ship-of-fools",
     "shareId": "S4F8QZ",
-    "galleryIndex": 116,
+    "galleryIndex": 117,
     "title": "The Ship of Fools",
     "aliases": [
       "Ship of Fools",
@@ -2686,7 +2708,7 @@
   {
     "id": "sleeping-gypsy",
     "shareId": "5VTV8B",
-    "galleryIndex": 117,
+    "galleryIndex": 118,
     "title": "The Sleeping Gypsy",
     "aliases": [
       "La Bohémienne endormie",
@@ -2709,7 +2731,7 @@
   {
     "id": "snow-storm",
     "shareId": "GTHHT2",
-    "galleryIndex": 118,
+    "galleryIndex": 119,
     "title": "The Snow Storm: Hannibal and his Army Crossing the Alps",
     "aliases": [
       "Hannibal traversant les Alpes"
@@ -2732,7 +2754,7 @@
     "id": "son-of-man",
     "shareId": "M7Q4ZP",
     "title": "The Son of Man",
-    "galleryIndex": 119,
+    "galleryIndex": 120,
     "aliases": [
       "Le fils de l’homme"
     ],
@@ -2753,7 +2775,7 @@
   {
     "id": "starry-night",
     "shareId": "7L6JBF",
-    "galleryIndex": 120,
+    "galleryIndex": 121,
     "title": "The Starry Night",
     "aliases": [
       "Starry Night",
@@ -2776,7 +2798,7 @@
   {
     "id": "storm-sea-galilee",
     "shareId": "V48YTJ",
-    "galleryIndex": 121,
+    "galleryIndex": 122,
     "title": "The Storm on the Sea of Galilee",
     "aliases": [
       "Le Christ dans la tempête sur la mer de Galilée",
@@ -2799,7 +2821,7 @@
   {
     "id": "swing",
     "shareId": "X2XLJ9",
-    "galleryIndex": 122,
+    "galleryIndex": 123,
     "title": "The Swing",
     "aliases": [
       "Les Hasards heureux de l’escarpolette",
@@ -2822,7 +2844,7 @@
   {
     "id": "third-may",
     "shareId": "ZMQNMX",
-    "galleryIndex": 123,
+    "galleryIndex": 124,
     "title": "The Third of May 1808",
     "aliases": [
       "El tres de mayo de 1808",
@@ -2845,7 +2867,7 @@
   {
     "id": "tower-of-babel",
     "shareId": "BOV6J2",
-    "galleryIndex": 124,
+    "galleryIndex": 125,
     "title": "The Tower of Babel",
     "aliases": [
       "La Tour de Babel",
@@ -2869,7 +2891,7 @@
   {
     "id": "treachery-of-images",
     "shareId": "J8X3VN",
-    "galleryIndex": 125,
+    "galleryIndex": 126,
     "title": "The Treachery of Images",
     "aliases": [
       "La Trahison des images",
@@ -2894,7 +2916,7 @@
   {
     "id": "triumph-of-death",
     "shareId": "CT53SS",
-    "galleryIndex": 126,
+    "galleryIndex": 127,
     "title": "The Triumph of Death",
     "aliases": [
       "De triomf van de dood",
@@ -2918,7 +2940,7 @@
   {
     "id": "two-fridas",
     "shareId": "F8R3KV",
-    "galleryIndex": 127,
+    "galleryIndex": 128,
     "title": "The Two Fridas",
     "aliases": [
       "Las dos Fridas",
@@ -2941,7 +2963,7 @@
   {
     "id": "wedding-cana",
     "shareId": "DG8497",
-    "galleryIndex": 128,
+    "galleryIndex": 129,
     "title": "The Wedding at Cana",
     "aliases": [
       "Les Noces de Cana"
@@ -2963,7 +2985,7 @@
   {
     "id": "weeping-woman",
     "shareId": "R8V3CJ",
-    "galleryIndex": 129,
+    "galleryIndex": 130,
     "title": "The Weeping Woman",
     "aliases": [
       "La Femme qui pleure"
@@ -2985,7 +3007,7 @@
   {
     "id": "yellow-cow",
     "shareId": "NF8WH2",
-    "galleryIndex": 130,
+    "galleryIndex": 131,
     "title": "The Yellow Cow",
     "aliases": [
       "Yellow Cow",
@@ -3006,9 +3028,31 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "triple-self-portrait",
+    "shareId": "RCKWLL",
+    "galleryIndex": 132,
+    "title": "Triple Self-Portrait",
+    "aliases": [
+      "Triple Autoportrait"
+    ],
+    "artist": "Norman Rockwell",
+    "date": "1960",
+    "movement": "American Realism",
+    "difficulty": "Medium",
+    "collection": "Norman Rockwell Museum, Stockbridge",
+    "description": "Rockwell humorously paints an idealized version of himself, surrounded by self-portraits of four great masters: Dürer, Rembrandt, Picasso and Van Gogh.",
+    "image": "assets/medias/paintings/norman-rockwell_triple-self-portrait.jpg",
+    "source": "https://en.wikipedia.org/wiki/Triple_Self-Portrait",
+    "imageSource": "https://en.wikipedia.org/wiki/File:Triple_Self-Portrait.jpg",
+    "license": "Copyrighted",
+    "licenseUrl": "https://en.wikipedia.org/wiki/File:Triple_Self-Portrait.jpg",
+    "imageCredit": "Norman Rockwell / Norman Rockwell Museum / Wikipedia",
+    "rights": "The artwork remains under copyright."
+  },
+  {
     "id": "venus-urbino",
     "shareId": "HS3DYA",
-    "galleryIndex": 131,
+    "galleryIndex": 133,
     "title": "Venus of Urbino",
     "aliases": [
       "La Vénus d’Urbin"
@@ -3030,7 +3074,7 @@
   {
     "id": "vertumnus",
     "shareId": "YFHU84",
-    "galleryIndex": 132,
+    "galleryIndex": 134,
     "title": "Vertumnus",
     "aliases": [
       "Vertumne",
@@ -3053,7 +3097,7 @@
   {
     "id": "vitruvian-man",
     "shareId": "ARFE2T",
-    "galleryIndex": 133,
+    "galleryIndex": 135,
     "title": "Vitruvian Man",
     "aliases": [
       "L’Homme de Vitruve",
@@ -3076,7 +3120,7 @@
   {
     "id": "wanderer",
     "shareId": "PDVC9V",
-    "galleryIndex": 134,
+    "galleryIndex": 136,
     "title": "Wanderer above the Sea of Fog",
     "aliases": [
       "Der Wanderer über dem Nebelmeer",
@@ -3099,7 +3143,7 @@
   {
     "id": "washington-delaware",
     "shareId": "2PM7JX",
-    "galleryIndex": 135,
+    "galleryIndex": 137,
     "title": "Washington Crossing the Delaware",
     "aliases": [],
     "artist": "Emanuel Leutze",
@@ -3119,7 +3163,7 @@
   {
     "id": "water-lilies",
     "shareId": "9KYBSA",
-    "galleryIndex": 136,
+    "galleryIndex": 138,
     "title": "Water Lilies",
     "aliases": [
       "Les Nymphéas",
@@ -3142,7 +3186,7 @@
   {
     "id": "where-do-we-come-from",
     "shareId": "NKCTCX",
-    "galleryIndex": 137,
+    "galleryIndex": 139,
     "title": "Where Do We Come From? What Are We? Where Are We Going?",
     "aliases": [
       "D’où venons-nous ? Que sommes-nous ? Où allons-nous ?"
@@ -3164,7 +3208,7 @@
   {
     "id": "whistlers-mother",
     "shareId": "WJFCX2",
-    "galleryIndex": 138,
+    "galleryIndex": 140,
     "title": "Whistler’s Mother",
     "aliases": [
       "Arrangement in Grey and Black No. 1",
@@ -3187,7 +3231,7 @@
   {
     "id": "woman-parasol",
     "shareId": "YBGAD7",
-    "galleryIndex": 139,
+    "galleryIndex": 141,
     "title": "Woman with a Parasol",
     "aliases": [
       "La Promenade"
@@ -3209,7 +3253,7 @@
   {
     "id": "young-hare",
     "shareId": "Y3Q6HA",
-    "galleryIndex": 140,
+    "galleryIndex": 142,
     "title": "Young Hare",
     "aliases": [
       "A Young Hare",
