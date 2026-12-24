@@ -128,13 +128,13 @@ assets/medias/
 
 Add an artwork to [`assets/data/paintings.json`](assets/data/paintings.json) with:
 
-- A stable, unique `id`.
-- A unique six-character uppercase `shareId`.
+- A unique internal `id`, formed from the title as a lowercase ASCII kebab-case slug; add the artist to disambiguate if needed.
+- A unique six-character uppercase `shareId` for the public challenge code.
 - `difficulty`, `title`, `aliases`, `artist`, `date` and `movement`.
 - `collection`, `description`, `image` and `source`.
 - `imageSource`, `license`, `licenseUrl`, `imageCredit` and `rights`.
 
-The catalogue currently contains 149 artworks.
+The catalogue currently contains 151 artworks.
 
 A new artist also needs an entry in [`assets/data/artists.json`](assets/data/artists.json),
 spelled exactly as in the catalogue, with an ISO 3166 alpha-2 country code. Use the
@@ -150,9 +150,9 @@ ASCII artist-name and artwork-title, separated by a hyphen:
 vincent-van-gogh_the-starry-night.jpg
 ```
 
-Keep the catalogue sorted alphabetically by title. Every artwork has a permanent
-`galleryIndex`, used for shared gallery scores and pinned paintings. The current
-indices were assigned from zero in alphabetical order.
+Keep the catalogue sorted by `id`. Every artwork has a permanent `galleryIndex`,
+used for shared gallery scores and pinned paintings. The current indices were
+assigned from zero in `id` order.
 
 Keep catalogue entries and public IDs stable. Public IDs are permanent challenge
 references and are not derived from catalogue positions. Add each new `id` to
