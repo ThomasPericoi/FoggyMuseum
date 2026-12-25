@@ -1,29 +1,20 @@
 /*____________________________________ COUNTRIES ____________________________________*/
 
-function flagImage({ code }) {
-  const flag = document.createElement("img");
-  flag.className = "flag";
-  flag.src = `assets/medias/flags/${code.toLowerCase()}.svg`;
-  flag.alt = "";
-  return flag;
+function countryEmoji(code) {
+  return String.fromCodePoint(
+    ...Array.from(code.toUpperCase(), (letter) => 0x1f1e6 + letter.charCodeAt(0) - 65),
+  );
 }
 
 export function countryLabels(countries) {
   return countries.flatMap((country, index) => {
     const label = document.createElement("span");
     label.className = "country";
-    label.append(flagImage(country), country.name);
+    label.append(`${countryEmoji(country.code)} `, country.name);
     return index ? [", ", label] : [label];
   });
 }
 
-export function countryFlags(countries) {
-  return countries.map((country) => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = "country-flag";
-    button.setAttribute("aria-label", country.name);
-    button.append(flagImage(country));
-    return button;
-  });
+export function countryEmojis(countries) {
+  return countries.map(({ code }) => countryEmoji(code)).join(" ");
 }

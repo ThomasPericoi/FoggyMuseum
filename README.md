@@ -95,7 +95,6 @@ assets/data/
 assets/medias/
   paintings/
   frames/
-  flags/
   picture-light.webp
   social-preview.png
 ```
@@ -140,7 +139,7 @@ A new artist also needs an entry in [`assets/data/artists.json`](assets/data/art
 spelled exactly as in the catalogue, with an ISO 3166 alpha-2 country code. Use the
 modern country for early artists, and two codes only when a dual nationality is well
 documented. A new country needs an entry in [`assets/js/countries.js`](assets/js/countries.js) and
-a lowercase `<code>.svg` flag in [`assets/medias/flags/`](assets/medias/flags/).
+its flag emoji is generated from the country code.
 
 Download the usable reproduction into [`assets/medias/paintings/`](assets/medias/paintings/)
 and keep the aspect ratio of the original file. Name files with a lowercase
@@ -210,9 +209,6 @@ reveal.
 
 Artwork information is sourced from English Wikipedia. Reproductions are mostly
 sourced from Wikimedia Commons. Commons rights declarations can vary by territory.
-
-Flags are from [Twemoji](https://github.com/jdecked/twemoji), licensed under
-[CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The artworks belong to their respective rights holders and collections.
 

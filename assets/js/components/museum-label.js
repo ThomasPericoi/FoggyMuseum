@@ -1,16 +1,13 @@
 /*____________________________________ MUSEUM LABEL ____________________________________*/
 
-import { countryFlags } from "./countries.js";
+import { countryEmojis } from "./countries.js";
 
 const byId = (id) => document.getElementById(id);
 
 export function renderMuseumLabel(painting) {
   byId("art-title").textContent = painting.title;
-  byId("art-artist").replaceChildren(
-    `${painting.artist} `,
-    ...countryFlags(painting.countries),
-    ` · ${painting.date}`,
-  );
+  byId("art-artist").textContent =
+    `${painting.artist} ${countryEmojis(painting.countries)} · ${painting.date}`;
   byId("art-collection").textContent = painting.collection;
   byId("art-description").textContent = [
     painting.movement,
