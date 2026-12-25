@@ -130,12 +130,17 @@ textarea:focus-visible {
   letter-spacing: -1.3px;
 }
 
-.wordmark span:not(.brand-dot) {
-  font-weight: bold;
+.wordmark span.foggy {
+  filter: blur(0.6px);
+  transition: filter var(--motion-fast) ease;
 }
 
-.brand-dot {
-  color: var(--brass);
+.wordmark:hover span.foggy {
+  filter: blur(0px);
+}
+
+.wordmark span.museum {
+  font-weight: bold;
 }
 
 .site-header nav {
@@ -295,7 +300,7 @@ main {
   flex-wrap: wrap;
 }
 
-.artwork-actions > * {
+.artwork-actions>* {
   flex: 0 1 auto;
 }
 
@@ -977,7 +982,7 @@ dialog ol {
     align-items: stretch;
   }
 
-  .artwork-actions > * {
+  .artwork-actions>* {
     flex: 1 1 0;
     min-width: 0;
     padding: 10px 8px;
