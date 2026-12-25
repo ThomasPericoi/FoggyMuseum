@@ -298,7 +298,7 @@ function renderPainting({ finished, attempts }) {
 function render() {
   const { won, finished, attempts } = evaluate(state);
   renderPainting({ finished, attempts });
-  byId("artwork-open").hidden = !finished || !imageReady;
+  byId("artwork-actions").hidden = !finished || !imageReady;
   renderAttempts(state, painting, { won, finished, attempts });
   byId("play-area").hidden = finished;
   byId("reveal").hidden = !finished;
@@ -347,7 +347,10 @@ function showFrame(number) {
   const figure = byId("painting-frame");
   figure.dataset.frame = style;
   figure.style.setProperty("--frame-scale", scale);
-  figure.style.setProperty("--frame-image", `url("${image}")`);
+  figure.style.setProperty(
+    "--frame-image",
+    `url("${new URL(image, document.baseURI)}")`,
+  );
   new Image().src = image;
 }
 function loadImage() {

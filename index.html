@@ -119,9 +119,14 @@
               draggable="false" />
           </div>
         </figure>
-        <button id="artwork-open" class="button button--arrow" type="button" hidden>
-          View full-size artwork
-        </button>
+        <div id="artwork-actions" class="artwork-actions" hidden>
+          <a id="see-gallery" class="button primary button--arrow" href="gallery.html" hidden>
+            See it in your gallery
+          </a>
+          <button id="artwork-open" class="button button--arrow" type="button">
+            View full-size artwork
+          </button>
+        </div>
         <div id="image-error" class="image-status" hidden>
           <p>The painting couldn’t be loaded.</p>
           <button id="retry-image" class="button">Try again</button>
@@ -183,8 +188,6 @@
               id="next-random" class="button button--arrow">
               Discover another
             </button>
-            <a id="see-gallery" class="button button--arrow" href="gallery.html" hidden>See it in
-              your gallery</a>
           </div>
           <textarea id="share-text" aria-label="Copy your result" readonly hidden></textarea>
         </div>

@@ -286,6 +286,19 @@ main {
   user-select: none;
 }
 
+.artwork-actions {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.artwork-actions > * {
+  flex: 0 1 auto;
+}
+
 #artwork-open {
   min-height: 44px;
 }
@@ -957,6 +970,18 @@ dialog ol {
 
   .result-actions>* {
     flex: 1 1 140px;
+  }
+
+  .artwork-actions {
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  .artwork-actions > * {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 10px 8px;
+    font-size: 12px;
   }
 
   dialog {
