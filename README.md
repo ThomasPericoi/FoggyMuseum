@@ -134,7 +134,7 @@ Add an artwork to [`assets/data/paintings.json`](assets/data/paintings.json) wit
 - `collection`, `description`, `image` and `source`.
 - `imageSource`, `license`, `licenseUrl`, `imageCredit` and `rights`.
 
-The catalogue currently contains 154 artworks.
+The catalogue currently contains 186 artworks.
 
 A new artist also needs an entry in [`assets/data/artists.json`](assets/data/artists.json),
 spelled exactly as in the catalogue, with an ISO 3166 alpha-2 country code. Use the

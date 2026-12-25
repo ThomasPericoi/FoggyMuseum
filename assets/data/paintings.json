@@ -6,7 +6,8 @@
     "title": "A Bar at the Folies-Bergère",
     "aliases": [
       "Un bar aux Folies Bergère",
-      "The Bar at the Folies-Bergère"
+      "The Bar at the Folies-Bergère",
+      "Un bar aux Folies-Bergère"
     ],
     "artist": "Édouard Manet",
     "date": "1882",
@@ -23,9 +24,32 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "a-burial-at-ornans",
+    "shareId": "DEDGC2",
+    "galleryIndex": 1,
+    "title": "A Burial at Ornans",
+    "aliases": [
+      "Un enterrement à Ornans",
+      "A Funeral at Ornans"
+    ],
+    "artist": "Gustave Courbet",
+    "date": "1849–1850",
+    "movement": "Realism",
+    "difficulty": "Hard",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "Courbet gives an ordinary provincial funeral the monumental scale once reserved for history painting, making the gathered townspeople the subject of a vast, unsentimental scene.",
+    "image": "assets/medias/paintings/gustave-courbet_a-burial-at-ornans.jpg",
+    "source": "https://en.wikipedia.org/wiki/A_Burial_at_Ornans",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg#Licensing",
+    "imageCredit": "Gustave Courbet / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "a-friend-in-need",
     "shareId": "529K5U",
-    "galleryIndex": 1,
+    "galleryIndex": 2,
     "title": "A Friend in Need",
     "aliases": [
       "Dogs Playing Poker"
@@ -47,18 +71,21 @@
   {
     "id": "a-sunday-afternoon-on-the-island-of-la-grande-jatte",
     "shareId": "YWLYGN",
-    "galleryIndex": 2,
+    "galleryIndex": 3,
     "title": "A Sunday Afternoon on the Island of La Grande Jatte",
     "aliases": [
       "A Sunday on La Grande Jatte",
-      "Un dimanche après-midi à l’Île de la Grande Jatte"
+      "Un dimanche après-midi à l’Île de la Grande Jatte",
+      "Sunday Afternoon on La Grande Jatte",
+      "La Grande Jatte",
+      "Un dimanche après-midi à l'île de la Grande Jatte"
     ],
     "artist": "Georges Seurat",
     "date": "1884–1886",
-    "movement": "Post-Impressionism",
-    "difficulty": "Medium",
+    "movement": "Neo-Impressionism",
+    "difficulty": "Easy",
     "collection": "Art Institute of Chicago",
-    "description": "Small touches of contrasting colour assemble into a carefully ordered scene of leisure beside the Seine.",
+    "description": "Rather than blending every colour on his palette, Seurat placed small touches of contrasting paint side by side. From a distance, the eye brings them together into a remarkably still afternoon.",
     "image": "assets/medias/paintings/georges-seurat_a-sunday-afternoon-on-the-island-of-la-grande-jatte.jpg",
     "source": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
     "imageSource": "https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg",
@@ -70,12 +97,13 @@
   {
     "id": "almond-blossom",
     "shareId": "P9L9EK",
-    "galleryIndex": 3,
+    "galleryIndex": 4,
     "title": "Almond Blossom",
     "aliases": [
       "Amandier en fleurs",
       "Almond Blossoms",
-      "Amandelbloesem"
+      "Amandelbloesem",
+      "Amandelbloesems"
     ],
     "artist": "Vincent van Gogh",
     "date": "1890",
@@ -94,13 +122,13 @@
   {
     "id": "american-gothic",
     "shareId": "WYW8H4",
-    "galleryIndex": 4,
+    "galleryIndex": 5,
     "title": "American Gothic",
     "aliases": [],
     "artist": "Grant Wood",
     "date": "1930",
-    "movement": "Realism",
-    "difficulty": "Medium",
+    "movement": "Regionalism",
+    "difficulty": "Easy",
     "collection": "Art Institute of Chicago",
     "description": "The pointed window is echoed by the pitchfork, the seams of the farmer’s clothes and the long faces. Grant Wood’s carefully repeated shapes make this rural pair feel almost architectural, even before you start wondering what their expressions mean.",
     "image": "assets/medias/paintings/grant-wood_american-gothic.jpg",
@@ -114,17 +142,20 @@
   {
     "id": "arnolfini-portrait",
     "shareId": "CWGZ4H",
-    "galleryIndex": 5,
+    "galleryIndex": 6,
     "title": "Arnolfini Portrait",
     "aliases": [
       "The Arnolfini Wedding",
       "The Arnolfini Marriage",
-      "The Arnolfini Double Portrait"
+      "The Arnolfini Double Portrait",
+      "The Arnolfini Portrait",
+      "Het Arnolfini-portret",
+      "Les Époux Arnolfini"
     ],
     "artist": "Jan van Eyck",
     "date": "1434",
-    "movement": "Renaissance",
-    "difficulty": "Hard",
+    "movement": "Northern Renaissance",
+    "difficulty": "Medium",
     "collection": "National Gallery, London",
     "description": "Look past the couple to the small convex mirror: it turns the room around and reveals figures near the doorway. Van Eyck makes a private interior feel both minutely observable and impossible to explain completely.",
     "image": "assets/medias/paintings/jan-van-eyck_arnolfini-portrait.jpg",
@@ -136,14 +167,36 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "at-the-moulin-rouge",
+    "shareId": "398PJL",
+    "galleryIndex": 7,
+    "title": "At the Moulin Rouge",
+    "aliases": [
+      "Au Moulin Rouge"
+    ],
+    "artist": "Henri de Toulouse-Lautrec",
+    "date": "1892–1895",
+    "movement": "Post-Impressionism",
+    "difficulty": "Hard",
+    "collection": "Art Institute of Chicago, Chicago",
+    "description": "Toulouse-Lautrec places the viewer among the cabaret's patrons, with performers and familiar figures from Montmartre nightlife gathered around the room. A small self-portrait appears in the background.",
+    "image": "assets/medias/paintings/henri-de-toulouse-lautrec_at-the-moulin-rouge.jpg",
+    "source": "https://en.wikipedia.org/wiki/At_the_Moulin_Rouge",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg#Licensing",
+    "imageCredit": "Henri de Toulouse-Lautrec / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "automat",
     "shareId": "RSYCHV",
-    "galleryIndex": 6,
+    "galleryIndex": 8,
     "title": "Automat",
     "aliases": [],
     "artist": "Edward Hopper",
     "date": "1927",
-    "movement": "Realism",
+    "movement": "American Realism",
     "difficulty": "Hard",
     "collection": "Des Moines Art Center",
     "description": "The window offers a row of reflected lamps instead of a view of the street. That small refusal of depth leaves the woman alone with her cup, surrounded by a public place that feels strangely private.",
@@ -156,12 +209,36 @@
     "rights": "Public domain in the United States; protection may remain in other jurisdictions, including countries applying a life-plus-70 term without a shorter-term exception."
   },
   {
+    "id": "bacchus-and-ariadne",
+    "shareId": "7HE4NJ",
+    "galleryIndex": 9,
+    "title": "Bacchus and Ariadne",
+    "aliases": [
+      "Bacchus et Ariane",
+      "Bacco e Arianna"
+    ],
+    "artist": "Titian",
+    "date": "1520–1523",
+    "movement": "Venetian Renaissance",
+    "difficulty": "Hard",
+    "collection": "National Gallery, London",
+    "description": "Ariadne has been abandoned by Theseus, whose ship disappears in the distance. Bacchus leaps towards her, while the stars above her hint at the constellation associated with her in mythology.",
+    "image": "assets/medias/paintings/titian_bacchus-and-ariadne.jpg",
+    "source": "https://en.wikipedia.org/wiki/Bacchus_and_Ariadne",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Titian_Bacchus_and_Ariadne.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Titian_Bacchus_and_Ariadne.jpg#Licensing",
+    "imageCredit": "Titian / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "bal-du-moulin-de-la-galette",
     "shareId": "3468A6",
-    "galleryIndex": 7,
+    "galleryIndex": 10,
     "title": "Bal du moulin de la Galette",
     "aliases": [
-      "Dance at Le Moulin de la Galette"
+      "Dance at Le Moulin de la Galette",
+      "Le Bal du moulin de la Galette"
     ],
     "artist": "Pierre-Auguste Renoir",
     "date": "1876",
@@ -180,15 +257,17 @@
   {
     "id": "barge-haulers-on-the-volga",
     "shareId": "CCLN8M",
-    "galleryIndex": 8,
+    "galleryIndex": 11,
     "title": "Barge Haulers on the Volga",
     "aliases": [
-      "Les Bateliers de la Volga"
+      "Les Bateliers de la Volga",
+      "Бурлаки на Волге",
+      "Burlaki na Volge"
     ],
     "artist": "Ilya Repin",
     "date": "1870–1873",
     "movement": "Realism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Russian Museum, Saint Petersburg",
     "description": "Look at the young man near the middle, struggling against his strap. Repin gives the haulers individual faces and temperaments, making their shared labour feel like eleven separate human stories.",
     "image": "assets/medias/paintings/ilya-repin_barge-haulers-on-the-volga.jpg",
@@ -202,11 +281,13 @@
   {
     "id": "bedroom-in-arles",
     "shareId": "TBUXFG",
-    "galleryIndex": 9,
+    "galleryIndex": 12,
     "title": "Bedroom in Arles",
     "aliases": [
       "The Bedroom",
-      "De slaapkamer"
+      "De slaapkamer",
+      "La Chambre à Arles",
+      "Bedroom at Arles"
     ],
     "artist": "Vincent van Gogh",
     "date": "1888",
@@ -223,18 +304,44 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "beethoven-with-the-manuscript-of-the-missa-solemnis",
+    "shareId": "YY4VNC",
+    "galleryIndex": 13,
+    "title": "Beethoven with the Manuscript of the Missa Solemnis",
+    "aliases": [
+      "Portrait of Beethoven",
+      "Beethoven mit dem Manuskript der Missa solemnis",
+      "Beethoven Portrait"
+    ],
+    "artist": "Joseph Karl Stieler",
+    "date": "1820",
+    "movement": "Romanticism",
+    "difficulty": "Hard",
+    "collection": "Beethoven-Haus, Bonn",
+    "description": "Stieler shows Beethoven composing rather than performing. The manuscript of the Missa solemnis and the composer's concentrated expression helped make this portrait an enduring image of musical genius.",
+    "image": "assets/medias/paintings/joseph-karl-stieler_beethoven-with-the-manuscript-of-the-missa-solemnis.jpg",
+    "source": "https://en.wikipedia.org/wiki/Beethoven_with_the_Manuscript_of_the_Missa_Solemnis",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg#Licensing",
+    "imageCredit": "Joseph Karl Stieler / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "black-square",
     "shareId": "N7H6GT",
-    "galleryIndex": 10,
+    "galleryIndex": 14,
     "title": "Black Square",
     "aliases": [
       "Carré noir",
       "Black Suprematist Square",
-      "Чёрный квадрат"
+      "Чёрный квадрат",
+      "Черный квадрат",
+      "Chyorny kvadrat"
     ],
     "artist": "Kazimir Malevich",
     "date": "1915",
-    "movement": "Abstract art",
+    "movement": "Suprematism",
     "difficulty": "Easy",
     "collection": "Tretyakov Gallery, Moscow",
     "description": "The radical gesture is the refusal of a subject you can name. A dark square against a pale ground asks painting to stand on shape and presence alone, turning a seemingly simple surface into a challenge to what an artwork can be.",
@@ -249,18 +356,21 @@
   {
     "id": "cafe-terrace-at-night",
     "shareId": "EKT467",
-    "galleryIndex": 11,
+    "galleryIndex": 15,
     "title": "Café Terrace at Night",
     "aliases": [
       "Terrasse du café le soir",
-      "The Café Terrace on the Place du Forum"
+      "The Café Terrace on the Place du Forum",
+      "Terrasse de café la nuit",
+      "Café Terrace on the Place du Forum",
+      "Caféterras bij nacht"
     ],
     "artist": "Vincent van Gogh",
     "date": "1888",
     "movement": "Post-Impressionism",
     "difficulty": "Medium",
     "collection": "Kröller-Müller Museum, Otterlo",
-    "description": "Warm lamplight spills from a café terrace onto a street in Arles, set against a deep blue sky dotted with stars.",
+    "description": "Van Gogh described painting this night scene without black. Deep blues and warm yellows give the streets of Arles a brightness that seems to belong to the night itself.",
     "image": "assets/medias/paintings/vincent-van-gogh_cafe-terrace-at-night.jpg",
     "source": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_(Place_du_Forum)_1888.jpg",
@@ -272,13 +382,15 @@
   {
     "id": "campbells-soup-can-tomato",
     "shareId": "CADPB2",
-    "galleryIndex": 12,
+    "galleryIndex": 16,
     "title": "Campbell's Soup Can (Tomato)",
-    "aliases": [],
+    "aliases": [
+      "Campbell's Soup Can"
+    ],
     "artist": "Andy Warhol",
     "date": "1962",
-    "movement": "Pop art",
-    "difficulty": "Medium",
+    "movement": "Pop Art",
+    "difficulty": "Easy",
     "collection": "Museum of Modern Art, New York",
     "description": "A red-and-white tomato soup label turns an ordinary grocery product into a monumental image. Repetition and the familiar packaging make mass production part of the subject.",
     "image": "assets/medias/paintings/andy-warhol_campbells-soup-can-tomato.jpg",
@@ -292,7 +404,7 @@
   {
     "id": "carnation-lily-lily-rose",
     "shareId": "KPUURY",
-    "galleryIndex": 13,
+    "galleryIndex": 17,
     "title": "Carnation, Lily, Lily, Rose",
     "aliases": [
       "Carnation, Lily, Lily and Rose"
@@ -302,7 +414,7 @@
     "movement": "Impressionism",
     "difficulty": "Hard",
     "collection": "Tate Britain, London",
-    "description": "Two children light paper lanterns among flowers in a garden at dusk, capturing the fleeting balance of natural and artificial light.",
+    "description": "Sargent worked outdoors during the brief evening interval when daylight and the glow of paper lanterns matched. Capturing that fleeting effect took two autumns.",
     "image": "assets/medias/paintings/john-singer-sargent_carnation-lily-lily-rose.jpg",
     "source": "https://en.wikipedia.org/wiki/Carnation,_Lily,_Lily,_Rose",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Sargent_Carnation_Lily_Lily_Rose.jpg",
@@ -312,16 +424,66 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "charles-i-at-the-hunt",
+    "shareId": "HCCNGD",
+    "galleryIndex": 18,
+    "title": "Charles I at the Hunt",
+    "aliases": [
+      "Le Roi à la chasse",
+      "Charles Ier à la chasse",
+      "Charles I in the Hunting Field",
+      "Charles I at the Chase"
+    ],
+    "artist": "Anthony van Dyck",
+    "date": "c. 1635",
+    "movement": "Baroque",
+    "difficulty": "Hard",
+    "collection": "Louvre, Paris",
+    "description": "The low viewpoint makes Charles I appear imposing even without a throne. Van Dyck turns an apparently casual hunting excursion into a carefully constructed image of royal authority.",
+    "image": "assets/medias/paintings/anthony-van-dyck_charles-i-at-the-hunt.jpg",
+    "source": "https://en.wikipedia.org/wiki/Charles_I_at_the_Hunt",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Portrait_de_Charles_1er,_roi_d%27Angleterre,_%C3%A0_la_chasse_-_Antoon_van_Dyck_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1236_%3B_MR_666.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Portrait_de_Charles_1er,_roi_d%27Angleterre,_%C3%A0_la_chasse_-_Antoon_van_Dyck_-_Mus%C3%A9e_du_Louvre_Peintures_INV_1236_%3B_MR_666.jpg#Licensing",
+    "imageCredit": "Anthony van Dyck / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "christ-leaving-the-praetorium",
+    "shareId": "87J4H7",
+    "galleryIndex": 19,
+    "title": "Christ Leaving the Praetorium",
+    "aliases": [
+      "Le Christ quittant le prétoire",
+      "Christ Leaving the Court"
+    ],
+    "artist": "Gustave Doré",
+    "date": "1867–1872",
+    "movement": "Romanticism",
+    "difficulty": "Expert",
+    "collection": "Strasbourg Museum of Modern and Contemporary Art",
+    "description": "The immense canvas makes the crowd almost architectural. Doré separates Christ from the surrounding commotion through light and the quiet direction of his movement.",
+    "image": "assets/medias/paintings/gustave-dore_christ-leaving-the-praetorium.jpg",
+    "source": "https://en.wikipedia.org/wiki/Christ_Leaving_the_Praetorium",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Le_Christ_quittant_le_pr%C3%A9toire-Gustave_Dor%C3%A9_(3).jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Le_Christ_quittant_le_pr%C3%A9toire-Gustave_Dor%C3%A9_(3).jpg#Licensing",
+    "imageCredit": "Gustave Doré / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "composition-vii",
     "shareId": "9KSKCR",
-    "galleryIndex": 14,
+    "galleryIndex": 20,
     "title": "Composition VII",
     "aliases": [
-      "Composition 7"
+      "Composition 7",
+      "Композиция VII",
+      "Komposition VII"
     ],
     "artist": "Wassily Kandinsky",
     "date": "1913",
-    "movement": "Abstract art",
+    "movement": "Abstract Art",
     "difficulty": "Hard",
     "collection": "Tretyakov Gallery, Moscow",
     "description": "Try following one curve across the canvas: it will lead you into another colour, another angle, another interruption. Kandinsky makes looking feel closer to listening, with collisions and pauses replacing a stable foreground and background.",
@@ -336,19 +498,21 @@
   {
     "id": "composition-with-red-blue-and-yellow",
     "shareId": "7XXMAM",
-    "galleryIndex": 15,
+    "galleryIndex": 21,
     "title": "Composition with Red, Blue and Yellow",
     "aliases": [
       "Composition II in Red, Blue, and Yellow",
       "Compositie met rood, blauw en geel",
-      "Composition avec rouge, bleu et jaune"
+      "Composition avec rouge, bleu et jaune",
+      "Composition II with Red, Blue and Yellow",
+      "Komposition mit Rot, Blau und Gelb"
     ],
     "artist": "Piet Mondrian",
     "date": "1930",
-    "movement": "Abstract art",
+    "movement": "De Stijl",
     "difficulty": "Easy",
     "collection": "Kunsthaus Zürich, Zurich",
-    "description": "Black horizontal and vertical lines divide the canvas into white areas and blocks of primary colour.",
+    "description": "Mondrian builds balance without relying on symmetry. The unequal rectangles and carefully placed primary colours make a composition of very few elements feel surprisingly dynamic.",
     "image": "assets/medias/paintings/piet-mondrian_composition-with-red-blue-and-yellow.jpg",
     "source": "https://en.wikipedia.org/wiki/Composition_with_Red_Blue_and_Yellow",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg",
@@ -360,13 +524,13 @@
   {
     "id": "crying-girl",
     "shareId": "CRY7NG",
-    "galleryIndex": 16,
+    "galleryIndex": 22,
     "title": "Crying Girl",
     "aliases": [],
     "artist": "Roy Lichtenstein",
     "date": "1964",
-    "movement": "Pop art",
-    "difficulty": "Medium",
+    "movement": "Pop Art",
+    "difficulty": "Hard",
     "collection": "Milwaukee Art Museum, Milwaukee",
     "description": "Inspired by romance comics, Lichtenstein transforms a moment of emotional distress into Pop Art, using his signature Ben-Day dots to imitate commercial printing.",
     "image": "assets/medias/paintings/roy-lichtenstein_crying-girl.jpg",
@@ -380,10 +544,13 @@
   {
     "id": "dance-ii",
     "shareId": "WXB4HQ",
-    "galleryIndex": 17,
+    "galleryIndex": 23,
     "title": "Dance II",
     "aliases": [
-      "La Danse II"
+      "La Danse II",
+      "Dance",
+      "La Danse",
+      "The Dance"
     ],
     "artist": "Henri Matisse",
     "date": "1910",
@@ -400,18 +567,67 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "dante-and-virgil-in-hell",
+    "shareId": "Q7H5FL",
+    "galleryIndex": 24,
+    "title": "Dante and Virgil in Hell",
+    "aliases": [
+      "Dante and Virgil",
+      "Dante et Virgile en Enfer",
+      "Dante et Virgile"
+    ],
+    "artist": "William-Adolphe Bouguereau",
+    "date": "1850",
+    "movement": "Academic Art",
+    "difficulty": "Hard",
+    "collection": "Musée d’Orsay, Paris",
+    "description": "The two struggling figures are damned souls from Dante's Inferno. Bouguereau uses the precision of academic figure painting to make their impossible torment feel physically convincing.",
+    "image": "assets/medias/paintings/william-adolphe-bouguereau_dante-and-virgil-in-hell.jpg",
+    "source": "https://en.wikipedia.org/wiki/Dante_and_Virgil",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:William_Bouguereau_-_Dante_and_Virgile_-_Google_Art_Project_2.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:William_Bouguereau_-_Dante_and_Virgile_-_Google_Art_Project_2.jpg#Licensing",
+    "imageCredit": "William-Adolphe Bouguereau / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "declaration-of-independence",
+    "shareId": "PDBK66",
+    "galleryIndex": 25,
+    "title": "Declaration of Independence",
+    "aliases": [
+      "La Déclaration d’Indépendance",
+      "Declaration of Independence (Trumbull)"
+    ],
+    "artist": "John Trumbull",
+    "date": "1818",
+    "movement": "Neoclassicism",
+    "difficulty": "Medium",
+    "collection": "United States Capitol, Washington, D.C.",
+    "description": "Despite its familiar title, the painting shows the presentation of a draft to Congress, not the signing of the Declaration. Trumbull brought together portraits of many of the revolution's leaders.",
+    "image": "assets/medias/paintings/john-trumbull_declaration-of-independence.jpg",
+    "source": "https://en.wikipedia.org/wiki/Declaration_of_Independence_(Trumbull)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg#Licensing",
+    "imageCredit": "John Trumbull / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "dream-caused-by-the-flight-of-a-bee-around-a-pomegranate-a-second-before-awakening",
     "shareId": "NQGDFD",
-    "galleryIndex": 18,
+    "galleryIndex": 26,
     "title": "Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening",
     "aliases": [
       "Dream Caused by the Flight of a Bee",
-      "Rêve causé par le vol d’une abeille autour d’une grenade, une seconde avant l’éveil"
+      "Rêve causé par le vol d’une abeille autour d’une grenade, une seconde avant l’éveil",
+      "Sueño causado por el vuelo de una abeja alrededor de una granada un segundo antes de despertar",
+      "Dream Caused by the Flight of a Bumblebee Around a Pomegranate a Second Before Awakening"
     ],
     "artist": "Salvador Dalí",
     "date": "1944",
     "movement": "Surrealism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Thyssen-Bornemisza Museum, Madrid",
     "description": "A sleeping figure floats above a rock while a tiny bee inspires a cascade of pomegranate, fish and tigers. Dalí turns a brief moment before waking into a vast, sharply rendered dream.",
     "image": "assets/medias/paintings/salvador-dali_dream-caused-by-the-flight-of-a-bee-around-a-pomegranate-a-second-before-awakening.jpg",
@@ -425,20 +641,21 @@
   {
     "id": "fine-wind-clear-morning",
     "shareId": "RHEHUF",
-    "galleryIndex": 19,
+    "galleryIndex": 27,
     "title": "Fine Wind, Clear Morning",
     "aliases": [
       "Red Fuji",
       "Fuji rouge",
-      "Thirty-six Views of Mount Fuji",
       "Vent frais par matin clair",
       "South Wind, Clear Sky",
-      "Gaifū kaisei"
+      "Gaifū kaisei",
+      "凱風快晴",
+      "Gaifu kaisei"
     ],
     "artist": "Katsushika Hokusai",
     "date": "c. 1830–1832",
     "movement": "Ukiyo-e",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Metropolitan Museum of Art, New York",
     "description": "The mountain hardly needs an outline: a broad red slope, a patch of snow and strips of cloud make it instantly recognisable. Hokusai lets weather and time of day do the storytelling in one of his boldest views of Fuji.",
     "image": "assets/medias/paintings/katsushika-hokusai_red-fuji.jpg",
@@ -452,15 +669,15 @@
   {
     "id": "flavor-marilyns",
     "shareId": "FLAVR2",
-    "galleryIndex": 20,
+    "galleryIndex": 28,
     "title": "Flavor Marilyns",
     "aliases": [
       "Single Marilyns"
     ],
     "artist": "Andy Warhol",
     "date": "1962",
-    "movement": "Pop art",
-    "difficulty": "Medium",
+    "movement": "Pop Art",
+    "difficulty": "Hard",
     "collection": "Various collections",
     "description": "The same publicity portrait of Marilyn Monroe returns against vivid color fields. Each variation gives the screen-printed image a different mood, making celebrity feel as reproducible as a product.",
     "image": "assets/medias/paintings/andy-warhol_flavor-marilyns.jpg",
@@ -474,17 +691,19 @@
   {
     "id": "foxes",
     "shareId": "87QVRW",
-    "galleryIndex": 21,
+    "galleryIndex": 29,
     "title": "Foxes",
     "aliases": [
-      "Les Renards"
+      "Les Renards",
+      "Die Füchse",
+      "Füchse"
     ],
     "artist": "Franz Marc",
     "date": "1913",
     "movement": "Expressionism",
     "difficulty": "Hard",
     "collection": "Private collection",
-    "description": "Interlocking red and orange forms transform a group of foxes into a rhythmic composition of sharp planes and vivid colour.",
+    "description": "The foxes almost disappear into intersecting planes of red and orange. Marc uses the language of Cubism to make animals and their surroundings feel like parts of the same living structure.",
     "image": "assets/medias/paintings/franz-marc_foxes.jpg",
     "source": "https://en.wikipedia.org/wiki/Foxes_(painting)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Franz_Marc_F%C3%BCchse_1913.jpg",
@@ -494,17 +713,42 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "george-washington-lansdowne-portrait",
+    "shareId": "S7FEEV",
+    "galleryIndex": 30,
+    "title": "George Washington (Lansdowne Portrait)",
+    "aliases": [
+      "Lansdowne Portrait",
+      "George Washington"
+    ],
+    "artist": "Gilbert Stuart",
+    "date": "1796",
+    "movement": "Neoclassicism",
+    "difficulty": "Medium",
+    "collection": "National Portrait Gallery, Washington, D.C.",
+    "description": "Stuart depicts Washington at full length in his final year as president, surrounded by symbols of the young republic. The formal portrait became one of the most recognizable images of the first U.S. president.",
+    "image": "assets/medias/paintings/gilbert-stuart_george-washington-lansdowne-portrait.jpg",
+    "source": "https://en.wikipedia.org/wiki/Lansdowne_portrait",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_-_George_Washington_%28Lansdowne_Portrait%29_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_-_George_Washington_%28Lansdowne_Portrait%29_-_Google_Art_Project.jpg#Licensing",
+    "imageCredit": "Gilbert Stuart / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "girl-with-a-pearl-earring",
     "shareId": "WAKTYS",
-    "galleryIndex": 22,
+    "galleryIndex": 31,
     "title": "Girl with a Pearl Earring",
     "aliases": [
       "Meisje met de parel",
-      "Girl with a Turban"
+      "Girl with a Turban",
+      "La Jeune Fille à la perle",
+      "The Girl with a Pearl Earring"
     ],
     "artist": "Johannes Vermeer",
     "date": "c. 1665",
-    "movement": "Baroque",
+    "movement": "Dutch Golden Age",
     "difficulty": "Easy",
     "collection": "Mauritshuis, The Hague",
     "description": "She seems to have turned just as you entered the room. A few pale touches suggest the enormous pearl, while the dark background removes almost every clue to her surroundings. The unanswered questions are part of the portrait’s hold.",
@@ -519,7 +763,7 @@
   {
     "id": "grande-odalisque",
     "shareId": "7BPDR4",
-    "galleryIndex": 23,
+    "galleryIndex": 32,
     "title": "Grande Odalisque",
     "aliases": [
       "La Grande Odalisque",
@@ -530,7 +774,7 @@
     "movement": "Neoclassicism",
     "difficulty": "Medium",
     "collection": "Musée du Louvre, Paris",
-    "description": "A reclining woman turns towards the viewer, her elongated silhouette set against luxurious fabrics and a dark background.",
+    "description": "The woman's back is unusually long, a distortion that attracted criticism when the painting was exhibited. Ingres gives the flowing contour priority over anatomical accuracy.",
     "image": "assets/medias/paintings/jean-auguste-dominique-ingres_grande-odalisque.jpg",
     "source": "https://en.wikipedia.org/wiki/Grande_Odalisque",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Grandeodalisque.jpg",
@@ -542,7 +786,7 @@
   {
     "id": "guernica",
     "shareId": "P7C4NB",
-    "galleryIndex": 24,
+    "galleryIndex": 33,
     "title": "Guernica",
     "aliases": [
       "Gernika"
@@ -564,15 +808,16 @@
   {
     "id": "i-and-the-village",
     "shareId": "CNAG4L",
-    "galleryIndex": 25,
+    "galleryIndex": 34,
     "title": "I and the Village",
     "aliases": [
-      "Moi et le village"
+      "Moi et le village",
+      "Я и деревня"
     ],
     "artist": "Marc Chagall",
     "date": "1911",
     "movement": "Cubism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Museum of Modern Art, New York",
     "description": "A green-faced man and a white goat face each other across a dreamlike landscape. Village houses, a small milking scene and floating figures collapse perspective into a world shaped by Chagall's memories of home.",
     "image": "assets/medias/paintings/marc-chagall_i-and-the-village.jpg",
@@ -586,13 +831,16 @@
   {
     "id": "ikb-191",
     "shareId": "KKS5BY",
-    "galleryIndex": 26,
+    "galleryIndex": 35,
     "title": "IKB 191",
-    "aliases": [],
+    "aliases": [
+      "International Klein Blue 191",
+      "IKB-191"
+    ],
     "artist": "Yves Klein",
     "date": "1962",
-    "movement": "Nouveau réalisme",
-    "difficulty": "Hard",
+    "movement": "Nouveau Réalisme",
+    "difficulty": "Expert",
     "collection": "",
     "description": "There is no scene to solve here: the blue itself is the event. Klein’s monochromes ask you to stay with a colour until it begins to feel less like paint on a surface and more like a space you could enter.",
     "image": "assets/medias/paintings/yves-klein_ikb-191.jpg",
@@ -606,17 +854,18 @@
   {
     "id": "impression-sunrise",
     "shareId": "YP885C",
-    "galleryIndex": 27,
+    "galleryIndex": 36,
     "title": "Impression, Sunrise",
     "aliases": [
-      "Impression, soleil levant"
+      "Impression, soleil levant",
+      "Impression Sunrise"
     ],
     "artist": "Claude Monet",
     "date": "1872",
     "movement": "Impressionism",
     "difficulty": "Medium",
     "collection": "Musée Marmottan Monet, Paris",
-    "description": "The orange sun is small, but its reflection holds the whole harbour together. Loose marks leave boats, cranes and water only partly resolved, capturing the moment when a place becomes visible through the morning haze.",
+    "description": "The orange sun barely rises above the harbour haze. The painting's title inspired the term Impressionism after a critic used it mockingly in a review of the 1874 exhibition.",
     "image": "assets/medias/paintings/claude-monet_impression-sunrise.jpg",
     "source": "https://en.wikipedia.org/wiki/Impression%2C_Sunrise",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
@@ -628,15 +877,15 @@
   {
     "id": "in-the-car",
     "shareId": "CAR7NG",
-    "galleryIndex": 28,
+    "galleryIndex": 37,
     "title": "In the Car",
     "aliases": [
       "Driving"
     ],
     "artist": "Roy Lichtenstein",
     "date": "1963",
-    "movement": "Pop art",
-    "difficulty": "Medium",
+    "movement": "Pop Art",
+    "difficulty": "Hard",
     "collection": "Scottish National Gallery of Modern Art, Edinburgh",
     "description": "Based on a panel from the comic book Girls' Romances, Lichtenstein removes the original speech bubble, leaving the relationship between the two characters open to interpretation.",
     "image": "assets/medias/paintings/roy-lichtenstein_in-the-car.jpg",
@@ -650,11 +899,12 @@
   {
     "id": "isle-of-the-dead",
     "shareId": "ZJOS8T",
-    "galleryIndex": 29,
+    "galleryIndex": 38,
     "title": "Isle of the Dead",
     "aliases": [
       "L’Île des morts",
-      "Die Toteninsel"
+      "Die Toteninsel",
+      "The Isle of the Dead"
     ],
     "artist": "Arnold Böcklin",
     "date": "1883",
@@ -673,20 +923,21 @@
   {
     "id": "ivan-the-terrible-and-his-son-ivan",
     "shareId": "R8P5VN",
-    "galleryIndex": 30,
+    "galleryIndex": 39,
     "title": "Ivan the Terrible and His Son Ivan",
     "aliases": [
       "Ivan the Terrible and His Son Ivan on November 16, 1581",
       "Ivan the Terrible Killing His Son",
       "Иван Грозный и сын его Иван 16 ноября 1581 года",
-      "Ivan le Terrible et son fils Ivan"
+      "Ivan le Terrible et son fils Ivan",
+      "Иван Грозный и сын его Иван"
     ],
     "artist": "Ilya Repin",
     "date": "1883–1885",
     "movement": "Realism",
     "difficulty": "Medium",
     "collection": "Tretyakov Gallery, Moscow",
-    "description": "Repin imagines the horrified tsar embracing his dying son in a richly furnished room, drawing on a disputed historical account.",
+    "description": "Repin concentrates the tragedy in the father's wide eyes and desperate embrace. The scene draws on a disputed account of the death of Ivan the Terrible's son.",
     "image": "assets/medias/paintings/ilya-repin_ivan-the-terrible-and-his-son-ivan.jpg",
     "source": "https://en.wikipedia.org/wiki/Ivan_the_Terrible_and_His_Son_Ivan",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Iv%C3%A1n_el_Terrible_y_su_hijo,_por_Ili%C3%A1_Repin.jpg",
@@ -698,19 +949,20 @@
   {
     "id": "judith-slaying-holofernes",
     "shareId": "VAS2NH",
-    "galleryIndex": 31,
+    "galleryIndex": 40,
     "title": "Judith Slaying Holofernes",
     "aliases": [
       "Judith décapitant Holopherne",
       "Judith Beheading Holofernes",
-      "Giuditta decapita Oloferne"
+      "Giuditta decapita Oloferne",
+      "Giuditta che decapita Oloferne"
     ],
     "artist": "Artemisia Gentileschi",
     "date": "c. 1620",
     "movement": "Baroque",
     "difficulty": "Hard",
     "collection": "Uffizi Galleries, Florence",
-    "description": "Judith and her maid enact the biblical story in a composition marked by dramatic lighting and physical intensity.",
+    "description": "Judith and her maid work together, their arms crossing in a tightly compressed composition. Gentileschi gives both women an active role in the biblical episode rather than treating the maid as a passive witness.",
     "image": "assets/medias/paintings/artemisia-gentileschi_judith-slaying-holofernes.jpg",
     "source": "https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Florence)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Artemisia_Gentileschi_-_Giuditta_decapita_Oloferne_-_Google_Art_Project.jpg",
@@ -722,17 +974,20 @@
   {
     "id": "labsinthe",
     "shareId": "52HDHA",
-    "galleryIndex": 32,
+    "galleryIndex": 41,
     "title": "L’Absinthe",
     "aliases": [
-      "The Absinthe Drinker"
+      "The Absinthe Drinker",
+      "In a Café",
+      "Dans un café",
+      "Absinthe"
     ],
     "artist": "Edgar Degas",
     "date": "1875–1876",
     "movement": "Impressionism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
-    "description": "Two figures sit side by side in a café, their separation intensified by the empty tables and an off-centre composition.",
+    "description": "The two sitters were actress Ellen Andrée and artist Marcellin Desboutin. Degas uses empty tables and an off-centre viewpoint to make their proximity feel strangely lonely.",
     "image": "assets/medias/paintings/edgar-degas_labsinthe.jpg",
     "source": "https://en.wikipedia.org/wiki/L%27Absinthe",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg",
@@ -744,18 +999,19 @@
   {
     "id": "lady-with-an-ermine",
     "shareId": "3YUDXD",
-    "galleryIndex": 33,
+    "galleryIndex": 42,
     "title": "Lady with an Ermine",
     "aliases": [
       "La Dame à l’hermine",
-      "Dama con l’ermellino"
+      "Dama con l’ermellino",
+      "Dama z gronostajem"
     ],
     "artist": "Leonardo da Vinci",
     "date": "c. 1489–1491",
     "movement": "Renaissance",
     "difficulty": "Medium",
     "collection": "Czartoryski Museum, Kraków",
-    "description": "Cecilia Gallerani turns while holding an ermine. The portrait joins the sitter’s poised expression to the animal’s alert movement.",
+    "description": "The ermine may allude to Cecilia Gallerani's surname through the Greek word for the animal. Its alert turn echoes her own, as though both have noticed someone outside the frame.",
     "image": "assets/medias/paintings/leonardo-da-vinci_lady-with-an-ermine.jpg",
     "source": "https://en.wikipedia.org/wiki/Lady_with_an_Ermine",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg",
@@ -767,7 +1023,7 @@
   {
     "id": "lamentation-of-christ",
     "shareId": "L6C9WB",
-    "galleryIndex": 34,
+    "galleryIndex": 43,
     "title": "Lamentation of Christ",
     "aliases": [
       "The Lamentation over the Dead Christ",
@@ -781,27 +1037,29 @@
     "movement": "Renaissance",
     "difficulty": "Hard",
     "collection": "Pinacoteca di Brera, Milan",
-    "description": "Mantegna places the viewer at the foot of the stone slab. The foreshortened body fills nearly the entire canvas.",
+    "description": "Mantegna places us at the foot of Christ's body, yet the feet do not obscure the face. The carefully adjusted foreshortening makes the scene intimate rather than merely demonstrating perspective.",
     "image": "assets/medias/paintings/andrea-mantegna_lamentation-of-christ.jpg",
     "source": "https://en.wikipedia.org/wiki/Lamentation_of_Christ_(Mantegna)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lamentaci%C3%B3n_sobre_Cristo_muerto%2C_por_Andrea_Mantegna.jpg#Licensing",
-    "imageCredit": "Andrea Mantegna / Pinacoteca di Brera / Wikimedia Commons",
+    "imageCredit": "Andrea Mantegna / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "las-meninas",
     "shareId": "VYZ8SS",
-    "galleryIndex": 35,
+    "galleryIndex": 44,
     "title": "Las Meninas",
     "aliases": [
-      "The Ladies-in-waiting"
+      "The Ladies-in-waiting",
+      "Les Ménines",
+      "The Maids of Honour"
     ],
     "artist": "Diego Velázquez",
     "date": "1656",
     "movement": "Baroque",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "collection": "Museo del Prado, Madrid",
     "description": "The painter looks out, the princess pauses, and a mirror catches a royal couple at the back. Velázquez makes it difficult to decide where the picture’s true centre lies—or whether we are standing in the place of its subjects.",
     "image": "assets/medias/paintings/diego-velazquez_las-meninas.jpg",
@@ -815,7 +1073,7 @@
   {
     "id": "les-demoiselles-davignon",
     "shareId": "K5D9XW",
-    "galleryIndex": 36,
+    "galleryIndex": 45,
     "title": "Les Demoiselles d'Avignon",
     "aliases": [
       "The Ladies of Avignon",
@@ -825,7 +1083,7 @@
     "artist": "Pablo Picasso",
     "date": "1907",
     "movement": "Proto-Cubism",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "Museum of Modern Art, New York",
     "description": "Depicting five women in a Barcelona brothel, this revolutionary painting broke with traditional perspective and paved the way for Cubism.",
     "image": "assets/medias/paintings/pablo-picasso_les-demoiselles-davignon.jpg",
@@ -839,7 +1097,7 @@
   {
     "id": "liberty-leading-the-people",
     "shareId": "WDMCBY",
-    "galleryIndex": 37,
+    "galleryIndex": 46,
     "title": "Liberty Leading the People",
     "aliases": [
       "La Liberté guidant le peuple"
@@ -847,7 +1105,7 @@
     "artist": "Eugène Delacroix",
     "date": "1830",
     "movement": "Romanticism",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "collection": "Musée du Louvre, Paris",
     "description": "Liberty strides over the barricade as both a real presence and an allegory. The flag gathers the painting’s scattered colours into one clear signal, while the people beside her make revolution look untidy, dangerous and collective.",
     "image": "assets/medias/paintings/eugene-delacroix_liberty-leading-the-people.jpg",
@@ -861,7 +1119,7 @@
   {
     "id": "luncheon-of-the-boating-party",
     "shareId": "MUE6VJ",
-    "galleryIndex": 38,
+    "galleryIndex": 47,
     "title": "Luncheon of the Boating Party",
     "aliases": [
       "Le Déjeuner des canotiers"
@@ -883,18 +1141,19 @@
   {
     "id": "medusa",
     "shareId": "BPIENF",
-    "galleryIndex": 39,
+    "galleryIndex": 48,
     "title": "Medusa",
     "aliases": [
       "Méduse",
-      "Testa di Medusa"
+      "Testa di Medusa",
+      "Medusa's Head"
     ],
     "artist": "Caravaggio",
     "date": "c. 1597",
     "movement": "Baroque",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Uffizi Galleries, Florence",
-    "description": "The mythological Gorgon appears on a convex shield, her expression arrested in a moment of terror.",
+    "description": "Caravaggio painted Medusa on a convex shield, recalling the reflective shield used by Perseus to avoid her deadly gaze. The curved surface makes the severed head seem to project towards us.",
     "image": "assets/medias/paintings/caravaggio_medusa.jpg",
     "source": "https://en.wikipedia.org/wiki/Medusa_(Caravaggio)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Medusa_-_Google_Art_Project.jpg",
@@ -906,7 +1165,7 @@
   {
     "id": "melencolia-i",
     "shareId": "M9L3GX",
-    "galleryIndex": 40,
+    "galleryIndex": 49,
     "title": "Melencolia I",
     "aliases": [
       "Melancholia I",
@@ -916,7 +1175,7 @@
     ],
     "artist": "Albrecht Dürer",
     "date": "1514",
-    "movement": "Renaissance",
+    "movement": "Northern Renaissance",
     "difficulty": "Hard",
     "collection": "Various collections (engraving)",
     "description": "Tools, a ladder, a magic square and an enigmatic solid surround a winged figure who does nothing. Dürer fills the image with the means of making and measuring, then places creative paralysis at its centre.",
@@ -931,7 +1190,7 @@
   {
     "id": "mona-lisa",
     "shareId": "4FN672",
-    "galleryIndex": 41,
+    "galleryIndex": 50,
     "title": "Mona Lisa",
     "aliases": [
       "La Gioconda",
@@ -954,13 +1213,13 @@
   {
     "id": "mural",
     "shareId": "POOAL2",
-    "galleryIndex": 42,
+    "galleryIndex": 51,
     "title": "Mural",
     "aliases": [],
     "artist": "Jackson Pollock",
     "date": "1943",
     "movement": "Abstract Expressionism",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "collection": "University of Iowa Stanley Museum of Art, Iowa City",
     "description": "A sweeping field of black, white and color fills the immense canvas with looping strokes. Commissioned for Peggy Guggenheim's townhouse, it captures Pollock moving toward his action-painting style.",
     "image": "assets/medias/paintings/jackson-pollock_mural.jpg",
@@ -974,18 +1233,20 @@
   {
     "id": "napoleon-crossing-the-alps",
     "shareId": "FBBTCE",
-    "galleryIndex": 43,
+    "galleryIndex": 52,
     "title": "Napoleon Crossing the Alps",
     "aliases": [
       "Bonaparte Crossing the Alps",
-      "Napoléon franchissant le Grand-Saint-Bernard"
+      "Napoléon franchissant le Grand-Saint-Bernard",
+      "Bonaparte franchissant le Grand-Saint-Bernard",
+      "Napoleon at the Saint-Bernard Pass"
     ],
     "artist": "Jacques-Louis David",
     "date": "1801",
     "movement": "Neoclassicism",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "collection": "Château de Malmaison, Rueil-Malmaison",
-    "description": "Napoleon points upwards from a rearing horse in an idealised account of his Alpine crossing. David produced several versions of this image of military authority.",
+    "description": "Napoleon actually crossed the Alps on a mule rather than a rearing horse. David's idealised version also inscribes the names of Hannibal and Charlemagne on the rocks below.",
     "image": "assets/medias/paintings/jacques-louis-david_napoleon-crossing-the-alps.jpg",
     "source": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
     "imageSource": "https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg",
@@ -997,17 +1258,21 @@
   {
     "id": "netherlandish-proverbs",
     "shareId": "QSGBM9",
-    "galleryIndex": 44,
+    "galleryIndex": 53,
     "title": "Netherlandish Proverbs",
     "aliases": [
       "Les Proverbes flamands",
       "The Dutch Proverbs",
-      "Dutch Proverbs"
+      "Dutch Proverbs",
+      "Nederlandse Spreekwoorden",
+      "De Nederlandse spreekwoorden",
+      "The Blue Cloak",
+      "The World Turned Upside Down"
     ],
     "artist": "Pieter Bruegel the Elder",
     "date": "1559",
     "movement": "Northern Renaissance",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "Gemäldegalerie, Berlin",
     "description": "This village is a puzzle made of sayings: people literally bang their heads against walls and cast roses before swine. Bruegel packs more than a hundred proverbial scenes into a world where foolishness looks entirely normal.",
     "image": "assets/medias/paintings/pieter-bruegel-the-elder_netherlandish-proverbs.jpg",
@@ -1021,15 +1286,15 @@
   {
     "id": "nighthawks",
     "shareId": "LFZ88F",
-    "galleryIndex": 45,
+    "galleryIndex": 54,
     "title": "Nighthawks",
     "aliases": [
       "Les Noctambules"
     ],
     "artist": "Edward Hopper",
     "date": "1942",
-    "movement": "Realism",
-    "difficulty": "Medium",
+    "movement": "American Realism",
+    "difficulty": "Easy",
     "collection": "Art Institute of Chicago",
     "description": "There is no visible entrance to the diner. We can see almost everything inside yet remain outside its bright glass enclosure, a small distance that makes the figures’ silence feel unusually intense.",
     "image": "assets/medias/paintings/edward-hopper_nighthawks.jpg",
@@ -1043,17 +1308,19 @@
   {
     "id": "no-5-1948",
     "shareId": "N5MNLL",
-    "galleryIndex": 46,
+    "galleryIndex": 55,
     "title": "No. 5, 1948",
     "aliases": [
-      "Number 5"
+      "Number 5",
+      "Number 5, 1948",
+      "No 5 1948"
     ],
     "artist": "Jackson Pollock",
     "date": "1948",
     "movement": "Abstract Expressionism",
     "difficulty": "Hard",
     "collection": "Private collection, New York",
-    "description": "Gray, brown, white and yellow paint form a dense web of poured and dripped lines. With no fixed center, the eye keeps moving through the tangled surface.",
+    "description": "Pollock worked with the canvas laid flat, allowing paint to flow across it from different directions. The tangled lines offer no obvious centre or resting place for the eye.",
     "image": "assets/medias/paintings/jackson-pollock_no-5-1948.jpg",
     "source": "https://en.wikipedia.org/wiki/No._5,_1948",
     "imageSource": "https://en.wikipedia.org/wiki/File:No._5,_1948.jpg",
@@ -1063,9 +1330,33 @@
     "rights": "The artwork remains under copyright."
   },
   {
+    "id": "nu-couche",
+    "shareId": "H9UMM4",
+    "galleryIndex": 56,
+    "title": "Nu couché",
+    "aliases": [
+      "Reclining Nude",
+      "Red Nude",
+      "Nudo sdraiato"
+    ],
+    "artist": "Amedeo Modigliani",
+    "date": "1917",
+    "movement": "Expressionism",
+    "difficulty": "Hard",
+    "collection": "Private collection, Shanghai",
+    "description": "A reclining figure meets the viewer's gaze against a warm red ground. Modigliani's elongated contours and direct pose make this one of his best-known nudes.",
+    "image": "assets/medias/paintings/amedeo-modigliani_nu-couche.jpg",
+    "source": "https://en.wikipedia.org/wiki/Nu_couch%C3%A9",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Modigliani_-_Nu_couch%C3%A9.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Modigliani_-_Nu_couch%C3%A9.jpg#Licensing",
+    "imageCredit": "Amedeo Modigliani / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "oath-of-the-horatii",
     "shareId": "U6PT4N",
-    "galleryIndex": 47,
+    "galleryIndex": 57,
     "title": "Oath of the Horatii",
     "aliases": [
       "Le Serment des Horaces"
@@ -1085,9 +1376,31 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "oedipus-and-the-sphinx",
+    "shareId": "STFQVC",
+    "galleryIndex": 58,
+    "title": "Oedipus and the Sphinx",
+    "aliases": [
+      "Œdipe et le Sphinx"
+    ],
+    "artist": "Gustave Moreau",
+    "date": "1864",
+    "movement": "Symbolism",
+    "difficulty": "Hard",
+    "collection": "Metropolitan Museum of Art, New York",
+    "description": "Oedipus confronts the Sphinx on a rocky ledge, locked in the riddle that will determine his fate. Moreau surrounds the encounter with intricate details and a dreamlike, jewel-like surface.",
+    "image": "assets/medias/paintings/gustave-moreau_oedipus-and-the-sphinx.jpg",
+    "source": "https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Oedipus_and_the_Sphinx_MET_DP-14201-023.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Oedipus_and_the_Sphinx_MET_DP-14201-023.jpg#Licensing",
+    "imageCredit": "Gustave Moreau / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "olympia",
     "shareId": "S8MHFV",
-    "galleryIndex": 48,
+    "galleryIndex": 59,
     "title": "Olympia",
     "aliases": [],
     "artist": "Édouard Manet",
@@ -1107,7 +1420,7 @@
   {
     "id": "ophelia",
     "shareId": "7B8WLI",
-    "galleryIndex": 49,
+    "galleryIndex": 60,
     "title": "Ophelia",
     "aliases": [
       "Ophélie"
@@ -1117,7 +1430,7 @@
     "movement": "Pre-Raphaelitism",
     "difficulty": "Medium",
     "collection": "Tate Britain, London",
-    "description": "Shakespeare’s Ophelia floats among meticulously observed plants in a scene of tragic stillness.",
+    "description": "Shakespeare’s Ophelia floats among meticulously observed plants in a scene of tragic stillness. Elizabeth Siddal posed in a bathtub heated by oil lamps. When the lamps went out, she remained in the cold water and subsequently fell ill.",
     "image": "assets/medias/paintings/john-everett-millais_ophelia.jpg",
     "source": "https://en.wikipedia.org/wiki/Ophelia_(painting)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
@@ -1129,7 +1442,7 @@
   {
     "id": "paris-street-rainy-day",
     "shareId": "2HSGKE",
-    "galleryIndex": 50,
+    "galleryIndex": 61,
     "title": "Paris Street; Rainy Day",
     "aliases": [
       "Rue de Paris, temps de pluie",
@@ -1150,19 +1463,44 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "pollice-verso",
+    "shareId": "GULYS9",
+    "galleryIndex": 62,
+    "title": "Pollice Verso",
+    "aliases": [
+      "Thumbs Down"
+    ],
+    "artist": "Jean-Léon Gérôme",
+    "date": "1872",
+    "movement": "Academic Art",
+    "difficulty": "Hard",
+    "collection": "Phoenix Art Museum, Phoenix",
+    "description": "In the arena, the victorious gladiator looks to the crowd for its verdict while the defeated fighter pleads for mercy. Gérôme's dramatic staging helped shape later popular images of Roman gladiatorial combat.",
+    "image": "assets/medias/paintings/jean-leon-gerome_pollice-verso.jpg",
+    "source": "https://en.wikipedia.org/wiki/Pollice_Verso_(Gérôme)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Jean-Leon_Gerome_Pollice_Verso.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Jean-Leon_Gerome_Pollice_Verso.jpg#Licensing",
+    "imageCredit": "Jean-Léon Gérôme / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "poppies",
     "shareId": "ETBCB6",
-    "galleryIndex": 51,
+    "galleryIndex": 63,
     "title": "Poppies",
     "aliases": [
-      "Les Coquelicots"
+      "Les Coquelicots",
+      "Coquelicots",
+      "Poppy Field",
+      "Poppies at Argenteuil"
     ],
     "artist": "Claude Monet",
     "date": "1873",
     "movement": "Impressionism",
     "difficulty": "Medium",
     "collection": "Musée d’Orsay, Paris",
-    "description": "Figures walk through a field scattered with red poppies near Argenteuil. Monet uses bright touches of colour to suggest flowers, sunlight and the movement of a summer outing.",
+    "description": "The figures appear twice, once near the top of the hill and again in the foreground. Their repeated presence suggests the movement of a leisurely walk through the poppies.",
     "image": "assets/medias/paintings/claude-monet_poppies.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Poppy_Field_near_Argenteuil",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Poppy_Field_-_Google_Art_Project.jpg",
@@ -1174,18 +1512,19 @@
   {
     "id": "portrait-of-a-man",
     "shareId": "V6Y9KT",
-    "galleryIndex": 52,
+    "galleryIndex": 64,
     "title": "Portrait of a Man",
     "aliases": [
       "Man in a Red Turban",
       "Portrait of a Man in a Red Turban",
       "Portrait of a Man (Self Portrait?)",
-      "L’Homme au turban rouge"
+      "L’Homme au turban rouge",
+      "Portret van een man"
     ],
     "artist": "Jan van Eyck",
     "date": "1433",
-    "movement": "Renaissance",
-    "difficulty": "Medium",
+    "movement": "Northern Renaissance",
+    "difficulty": "Hard",
     "collection": "National Gallery, London",
     "description": "A sharply folded red chaperon frames a face turned towards the viewer. The sitter may be Van Eyck himself.",
     "image": "assets/medias/paintings/jan-van-eyck_portrait-of-a-man.jpg",
@@ -1193,16 +1532,19 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29_with_frame.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man_in_a_Turban_%28Jan_van_Eyck%29_with_frame.jpg#Licensing",
-    "imageCredit": "Jan van Eyck / The Yorck Project / Wikimedia Commons",
+    "imageCredit": "Jan van Eyck / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "portrait-of-adele-bloch-bauer-i",
     "shareId": "BS989U",
-    "galleryIndex": 53,
+    "galleryIndex": 65,
     "title": "Portrait of Adele Bloch-Bauer I",
     "aliases": [
-      "Portrait d’Adèle Bloch-Bauer I"
+      "Portrait d’Adèle Bloch-Bauer I",
+      "Bildnis Adele Bloch-Bauer I",
+      "Woman in Gold",
+      "The Lady in Gold"
     ],
     "artist": "Gustav Klimt",
     "date": "1907",
@@ -1221,29 +1563,99 @@
   {
     "id": "portrait-of-an-artist-pool-with-two-figures",
     "shareId": "C4MZNW",
-    "galleryIndex": 54,
+    "galleryIndex": 66,
     "title": "Portrait of an Artist (Pool with Two Figures)",
     "aliases": [
       "Pool with Two Figures"
     ],
     "artist": "David Hockney",
     "date": "1972",
-    "movement": "Pop art",
-    "difficulty": "Medium",
+    "movement": "Pop Art",
+    "difficulty": "Hard",
     "collection": "Private collection",
-    "description": "Two figures occupy a bright poolside landscape: one stands at the water's edge while the other swims beneath the surface. Hockney's clear planes of colour bring his recurring pool motif into a quietly enigmatic double portrait.",
+    "description": "Hockney brought together the subjects of swimming pools and double portraits. The submerged swimmer and the motionless figure above the water occupy the same scene without meeting each other's gaze.",
     "image": "assets/medias/paintings/david-hockney_portrait-of-an-artist-pool-with-two-figures.jpg",
     "source": "https://en.wikipedia.org/wiki/Portrait_of_an_Artist_(Pool_with_Two_Figures)",
     "imageSource": "https://en.wikipedia.org/wiki/File:Hockney_Pool_Figures.jpg",
     "license": "Copyrighted",
     "licenseUrl": "https://en.wikipedia.org/wiki/File:Hockney_Pool_Figures.jpg",
-    "imageCredit": "David Hockney / Christie's / Wikipedia",
+    "imageCredit": "David Hockney / Wikipedia",
     "rights": "The artwork remains under copyright."
+  },
+  {
+    "id": "portrait-of-dante",
+    "shareId": "K2TZK8",
+    "galleryIndex": 67,
+    "title": "Portrait of Dante",
+    "aliases": [
+      "Portrait de Dante",
+      "Dante Alighieri",
+      "Ritratto di Dante"
+    ],
+    "artist": "Sandro Botticelli",
+    "date": "c. 1495",
+    "movement": "Renaissance",
+    "difficulty": "Hard",
+    "collection": "Bodmer Foundation, Cologny",
+    "description": "Botticelli painted Dante long after the poet's death. The red cap, laurel wreath and distinctive profile belong to a visual tradition that helped establish his familiar appearance.",
+    "image": "assets/medias/paintings/sandro-botticelli_portrait-of-dante.jpg",
+    "source": "https://www.wikidata.org/wiki/Q28497200",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Portrait_of_Dante_by_Botticelli.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Dante_by_Botticelli.jpg#Licensing",
+    "imageCredit": "Sandro Botticelli / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "portrait-of-henry-viii",
+    "shareId": "YAQULJ",
+    "galleryIndex": 68,
+    "title": "Portrait of Henry VIII",
+    "aliases": [
+      "The Whitehall Portrait of Henry VIII"
+    ],
+    "artist": "Hans Holbein the Younger",
+    "date": "c. 1537",
+    "movement": "Northern Renaissance",
+    "difficulty": "Hard",
+    "collection": "Walker Art Gallery, Liverpool",
+    "description": "Holbein's lost Whitehall mural made this commanding image of Henry VIII famous. The Walker Art Gallery version is a workshop copy after the original, which was destroyed by fire in 1698.",
+    "image": "assets/medias/paintings/hans-holbein-the-younger_portrait-of-henry-viii.jpg",
+    "source": "https://en.wikipedia.org/wiki/Portrait_of_Henry_VIII",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg#Licensing",
+    "imageCredit": "Workshop of Hans Holbein the Younger / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "portrait-of-louis-xiv-in-coronation-robes",
+    "shareId": "CKQ4UQ",
+    "galleryIndex": 69,
+    "title": "Portrait of Louis XIV in Coronation Robes",
+    "aliases": [
+      "Portrait of Louis XIV",
+      "Portrait de Louis XIV en costume de sacre",
+      "Louis XIV en costume de sacre"
+    ],
+    "artist": "Hyacinthe Rigaud",
+    "date": "1701",
+    "movement": "Baroque",
+    "difficulty": "Medium",
+    "collection": "Louvre, Paris",
+    "description": "The red heels and carefully displayed legs are as much a part of the royal image as the crown and ermine. Rigaud combines the grandeur of monarchy with the elegance of court fashion.",
+    "image": "assets/medias/paintings/hyacinthe-rigaud_portrait-of-louis-xiv-in-coronation-robes.jpg",
+    "source": "https://en.wikipedia.org/wiki/Portrait_of_Louis_XIV",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg#Licensing",
+    "imageCredit": "Hyacinthe Rigaud / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "portrait-of-madame-charles-max",
     "shareId": "2CY2TM",
-    "galleryIndex": 55,
+    "galleryIndex": 70,
     "title": "Portrait of Madame Charles Max",
     "aliases": [
       "Madame Charles Max",
@@ -1253,9 +1665,9 @@
     "artist": "Giovanni Boldini",
     "date": "1896",
     "movement": "Realism",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "collection": "Musée d’Orsay, Paris",
-    "description": "A full-length portrait of Jeanne Max combines a poised expression with sweeping brushstrokes that animate her evening gown.",
+    "description": "Boldini's sweeping strokes make the evening gown seem to move around an otherwise poised sitter. The contrast between a carefully rendered face and freer fabric is central to the portrait's energy.",
     "image": "assets/medias/paintings/giovanni-boldini_portrait-of-madame-charles-max.jpg",
     "source": "https://en.wikipedia.org/wiki/Madame_Charles_Max",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Madame_Max,_Boldini.png",
@@ -1267,17 +1679,18 @@
   {
     "id": "portrait-of-madame-x",
     "shareId": "TSRG6U",
-    "galleryIndex": 56,
+    "galleryIndex": 71,
     "title": "Portrait of Madame X",
     "aliases": [
-      "Madame X"
+      "Madame X",
+      "Madame Pierre Gautreau"
     ],
     "artist": "John Singer Sargent",
     "date": "1884",
     "movement": "Realism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Metropolitan Museum of Art, New York",
-    "description": "The dress is nearly a silhouette; the pale shoulder and sharply turned profile do the rest. Sargent balances an elegant pose against the small effort of the hand resting on the table, making the portrait feel poised rather than relaxed.",
+    "description": "The original version showed one shoulder strap slipping down, provoking a scandal at the Paris Salon of 1884. Sargent later repainted it in its present position.",
     "image": "assets/medias/paintings/john-singer-sargent_portrait-of-madame-x.jpg",
     "source": "https://en.wikipedia.org/wiki/Portrait_of_Madame_X",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Madame_X_(Madame_Pierre_Gautreau),_John_Singer_Sargent,_1884_(unfree_frame_crop).jpg",
@@ -1289,7 +1702,7 @@
   {
     "id": "praying-hands",
     "shareId": "H4N8RT",
-    "galleryIndex": 57,
+    "galleryIndex": 72,
     "title": "Praying Hands",
     "aliases": [
       "Betende Hände",
@@ -1298,25 +1711,27 @@
     ],
     "artist": "Albrecht Dürer",
     "date": "1508",
-    "movement": "Renaissance",
-    "difficulty": "Easy",
+    "movement": "Northern Renaissance",
+    "difficulty": "Hard",
     "collection": "Albertina, Vienna",
-    "description": "White highlights trace the knuckles and fingertips in this study on blue paper for the Heller Altarpiece.",
+    "description": "These hands were a preparatory study for an apostle in the Heller Altarpiece. The drawing became far more widely reproduced than the composition for which it was originally made.",
     "image": "assets/medias/paintings/albrecht-durer_praying-hands.jpg",
     "source": "https://en.wikipedia.org/wiki/Praying_Hands_(D%C3%BCrer)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Praying_Hands%2C_1508_-_Google_Art_Project.jpg#Licensing",
-    "imageCredit": "Albrecht Dürer / Google Art Project / Wikimedia Commons",
+    "imageCredit": "Albrecht Dürer / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "primavera",
     "shareId": "AVF3YG",
-    "galleryIndex": 58,
+    "galleryIndex": 73,
     "title": "Primavera",
     "aliases": [
-      "Spring"
+      "Spring",
+      "La Primavera",
+      "Le Printemps"
     ],
     "artist": "Sandro Botticelli",
     "date": "c. 1480",
@@ -1335,11 +1750,14 @@
   {
     "id": "reply-of-the-zaporozhian-cossacks",
     "shareId": "3WPPAV",
-    "galleryIndex": 59,
+    "galleryIndex": 74,
     "title": "Reply of the Zaporozhian Cossacks",
     "aliases": [
       "Les Cosaques zaporogues écrivant une lettre au sultan de Turquie",
-      "Reply of the Zaporozhian Cossacks to Sultan Mehmed IV"
+      "Reply of the Zaporozhian Cossacks to Sultan Mehmed IV",
+      "Запорожцы пишут письмо турецкому султану",
+      "Запорожцы",
+      "Zaporozhian Cossacks Writing a Letter to the Turkish Sultan"
     ],
     "artist": "Ilya Repin",
     "date": "1880–1891",
@@ -1358,7 +1776,7 @@
   {
     "id": "rouen-cathedral",
     "shareId": "SJR6PL",
-    "galleryIndex": 60,
+    "galleryIndex": 75,
     "title": "Rouen Cathedral",
     "aliases": [
       "La Cathédrale de Rouen"
@@ -1380,33 +1798,31 @@
   {
     "id": "saint-jerome-writing",
     "shareId": "J8R4KM",
-    "galleryIndex": 61,
+    "galleryIndex": 76,
     "title": "Saint Jerome Writing",
     "aliases": [
-      "Saint Jerome",
       "St. Jerome Writing",
-      "San Girolamo",
       "San Girolamo scrivente",
       "Saint Jérôme écrivant"
     ],
     "artist": "Caravaggio",
     "date": "1605–1606",
     "movement": "Baroque",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "collection": "Galleria Borghese, Rome",
-    "description": "Saint Jerome bends over an open book beside a skull, his red robe and extended arm emerging from a dark background.",
+    "description": "The skull sits beside the open book, balancing the scholar's work with a reminder of mortality. Caravaggio uses a narrow band of light to connect Jerome's head, hand and writing surface.",
     "image": "assets/medias/paintings/caravaggio_saint-jerome-writing.jpg",
     "source": "https://en.wikipedia.org/wiki/Saint_Jerome_Writing_(Caravaggio,_Rome)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Saint_Jerome_-_Galleria_Borghese.jpg",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "imageCredit": "Caravaggio / Galleria Borghese / Wikimedia Commons",
+    "imageCredit": "Caravaggio / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "salvator-mundi",
     "shareId": "S9V4MD",
-    "galleryIndex": 62,
+    "galleryIndex": 77,
     "title": "Salvator Mundi",
     "aliases": [
       "Saviour of the World",
@@ -1417,28 +1833,29 @@
     "movement": "Renaissance",
     "difficulty": "Medium",
     "collection": "Private collection",
-    "description": "Christ raises one hand in blessing and holds a transparent orb. The attribution to Leonardo da Vinci remains debated.",
+    "description": "Sold for $450.3 million in 2017, this painting set an auction record for an artwork. Its attribution to Leonardo da Vinci remains debated.",
     "image": "assets/medias/paintings/leonardo-da-vinci_salvator-mundi.jpg",
     "source": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci,_Salvator_Mundi,_c.1500,_oil_on_walnut,_45.4_%C3%97_65.6_cm.jpg",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "imageCredit": "Leonardo da Vinci (attributed) / Getty Images / Wikimedia Commons",
+    "imageCredit": "Leonardo da Vinci / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "saturn-devouring-his-son",
     "shareId": "UH9RU5",
-    "galleryIndex": 63,
+    "galleryIndex": 78,
     "title": "Saturn Devouring His Son",
     "aliases": [
       "Saturne dévorant un de ses fils",
-      "Saturno devorando a su hijo"
+      "Saturno devorando a su hijo",
+      "Saturno"
     ],
     "artist": "Francisco Goya",
     "date": "c. 1820–1823",
     "movement": "Romanticism",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "collection": "Museo del Prado, Madrid",
     "description": "The darkness gives us almost nowhere to look except the eyes and gripping hands. Goya turns an ancient myth into something claustrophobic and immediate: power appears not majestic, but terrified of losing its hold.",
     "image": "assets/medias/paintings/francisco-goya_saturn-devouring-his-son.jpg",
@@ -1450,19 +1867,45 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "self-portrait-in-a-mocking-pose",
+    "shareId": "UU7VUS",
+    "galleryIndex": 79,
+    "title": "Self-Portrait in a Mocking Pose",
+    "aliases": [
+      "Autoportrait en moqueur",
+      "Self-Portrait of the Artist as a Mocker",
+      "The Mocker",
+      "Portrait de l'artiste sous les traits d'un moqueur"
+    ],
+    "artist": "Joseph Ducreux",
+    "date": "1793",
+    "movement": "Rococo",
+    "difficulty": "Hard",
+    "collection": "Louvre Museum, Paris",
+    "description": "Long before becoming an internet meme, Ducreux's exaggerated self-portrait challenged the restrained expressions expected in formal portraiture. His pointing finger makes the viewer part of the joke.",
+    "image": "assets/medias/paintings/joseph-ducreux_self-portrait-in-a-mocking-pose.jpg",
+    "source": "https://www.wikidata.org/wiki/Q19015383",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Joseph_Ducreux_-_Self-portrait_of_the_artist_as_a_mocker.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Ducreux_-_Self-portrait_of_the_artist_as_a_mocker.jpg#Licensing",
+    "imageCredit": "Joseph Ducreux / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "self-portrait-with-bandaged-ear",
     "shareId": "K7AXVZ",
-    "galleryIndex": 64,
+    "galleryIndex": 80,
     "title": "Self-Portrait with Bandaged Ear",
     "aliases": [
-      "Autoportrait à l’oreille bandée"
+      "Autoportrait à l’oreille bandée",
+      "Zelfportret met verbonden oor"
     ],
     "artist": "Vincent van Gogh",
     "date": "1889",
     "movement": "Post-Impressionism",
     "difficulty": "Medium",
     "collection": "Courtauld Gallery, London",
-    "description": "Van Gogh depicts himself in a coat and fur cap after the injury to his ear. The easel and Japanese print situate the portrait within his working life.",
+    "description": "The bandage appears on the right because Van Gogh painted his reflection in a mirror. Behind him, a Japanese print recalls an artistic tradition he greatly admired.",
     "image": "assets/medias/paintings/vincent-van-gogh_self-portrait-with-bandaged-ear.jpg",
     "source": "https://en.wikipedia.org/wiki/Self-Portrait_with_Bandaged_Ear",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-portrait_with_bandaged_ear_(1889,_Courtauld_Institute).jpg",
@@ -1474,32 +1917,33 @@
   {
     "id": "self-portrait-with-fur-trimmed-robe",
     "shareId": "D8K3TV",
-    "galleryIndex": 65,
+    "galleryIndex": 81,
     "title": "Self-Portrait with Fur-Trimmed Robe",
     "aliases": [
       "Self-Portrait at Twenty-Eight",
       "Self-Portrait of 1500",
       "Selbstbildnis im Pelzrock",
-      "Autoportrait à la fourrure"
+      "Autoportrait à la fourrure",
+      "Selbstbildnis im Pelzrock von 1500"
     ],
     "artist": "Albrecht Dürer",
     "date": "1500",
-    "movement": "Renaissance",
+    "movement": "Northern Renaissance",
     "difficulty": "Medium",
     "collection": "Alte Pinakothek, Munich",
-    "description": "Dürer looks straight at the viewer, one hand resting on his fur collar. His initials and the year emerge from the dark background.",
+    "description": "The frontal pose and symmetrical arrangement recall traditional images of Christ. Dürer gives his own likeness an unusual solemnity for a Renaissance self-portrait.",
     "image": "assets/medias/paintings/albrecht-durer_self-portrait-with-fur-trimmed-robe.jpg",
     "source": "https://en.wikipedia.org/wiki/Self-Portrait_(D%C3%BCrer,_Munich)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_1500_self-portrait_%28High_resolution_and_detail%29.jpg#Licensing",
-    "imageCredit": "Albrecht Dürer / Fooh2017 / Wikimedia Commons",
+    "imageCredit": "Albrecht Dürer / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "self-portrait-with-physalis",
     "shareId": "E3P9GX",
-    "galleryIndex": 66,
+    "galleryIndex": 82,
     "title": "Self-Portrait with Physalis",
     "aliases": [
       "Self-Portrait with Chinese Lantern Plant",
@@ -1510,7 +1954,7 @@
     "artist": "Egon Schiele",
     "date": "1912",
     "movement": "Expressionism",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "collection": "Leopold Museum, Vienna",
     "description": "Orange lanterns of physalis frame Schiele’s tilted head. The angular stems echo the sharp contours of his hair and shoulders.",
     "image": "assets/medias/paintings/egon-schiele_self-portrait-with-physalis.jpg",
@@ -1518,13 +1962,13 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_079.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Egon_Schiele_079.jpg#Licensing",
-    "imageCredit": "Egon Schiele / The Yorck Project / Wikimedia Commons",
+    "imageCredit": "Egon Schiele / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "self-portrait-with-thorn-necklace-and-hummingbird",
     "shareId": "Q7M4ZP",
-    "galleryIndex": 67,
+    "galleryIndex": 83,
     "title": "Self-Portrait with Thorn Necklace and Hummingbird",
     "aliases": [
       "Autorretrato con Collar de Espinas y Colibrí",
@@ -1545,19 +1989,45 @@
     "rights": "The artwork entered the public domain in the EU on 1 January 2025."
   },
   {
+    "id": "senecio",
+    "shareId": "QSZA9F",
+    "galleryIndex": 84,
+    "title": "Senecio",
+    "aliases": [
+      "Head of a Man Going Senile",
+      "Senecio (Baldgreis)",
+      "Baldgreis"
+    ],
+    "artist": "Paul Klee",
+    "date": "1922",
+    "movement": "Expressionism",
+    "difficulty": "Hard",
+    "collection": "Kunstmuseum Basel",
+    "description": "Klee reduces a face to a patchwork of geometric shapes, with bright fields of color building the features. The title refers to senecio, the Latin name for an old man and a plant genus.",
+    "image": "assets/medias/paintings/paul-klee_senecio.jpg",
+    "source": "https://en.wikipedia.org/wiki/Senecio_(Klee)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg#Licensing",
+    "imageCredit": "Paul Klee / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "sistine-madonna",
     "shareId": "RXGGHD",
-    "galleryIndex": 68,
+    "galleryIndex": 85,
     "title": "Sistine Madonna",
     "aliases": [
-      "Madonna Sistina"
+      "Madonna Sistina",
+      "Sixtinische Madonna",
+      "La Madone Sixtine"
     ],
     "artist": "Raphael",
     "date": "c. 1513–1514",
     "movement": "Renaissance",
-    "difficulty": "Expert",
+    "difficulty": "Medium",
     "collection": "Gemäldegalerie Alte Meister, Dresden",
-    "description": "Raphael depicts the Madonna and Child above two saints and a pair of cherubs. Commissioned for a church in Piacenza, the painting later entered the Dresden collection.",
+    "description": "The two cherubs at the bottom have become famous in their own right, appearing on countless reproductions. In the original composition, their relaxed poses contrast with the solemn figures above.",
     "image": "assets/medias/paintings/raphael_sistine-madonna.jpg",
     "source": "https://en.wikipedia.org/wiki/Sistine_Madonna",
     "imageSource": "https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_(Gem%C3%A4ldegalerie_Alter_Meister,_Dresden,_1513-14._%C3%93leo_sobre_lienzo,_265_x_196_cm).jpg",
@@ -1569,7 +2039,7 @@
   {
     "id": "stacks-of-wheat-end-of-summer",
     "shareId": "M6WD2S",
-    "galleryIndex": 69,
+    "galleryIndex": 86,
     "title": "Stacks of Wheat (End of Summer)",
     "aliases": [
       "The Haystacks",
@@ -1580,7 +2050,7 @@
     "artist": "Claude Monet",
     "date": "1890–1891",
     "movement": "Impressionism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Art Institute of Chicago",
     "description": "Near Giverny, Monet painted the same stacks of harvested grain at different hours and seasons. Here their rounded outlines stand out against the distant fields.",
     "image": "assets/medias/paintings/claude-monet_stacks-of-wheat-end-of-summer.jpg",
@@ -1588,18 +2058,19 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg#Licensing",
-    "imageCredit": "Claude Monet / Art Institute of Chicago / Wikimedia Commons",
+    "imageCredit": "Claude Monet / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "starry-night-over-the-rhone",
     "shareId": "RH8M4Z",
-    "galleryIndex": 70,
+    "galleryIndex": 87,
     "title": "Starry Night Over the Rhône",
     "aliases": [
       "The Starry Night Over the Rhône",
       "La Nuit étoilée sur le Rhône",
-      "Starry Night over the Rhone"
+      "Starry Night over the Rhone",
+      "Sterrennacht boven de Rhône"
     ],
     "artist": "Vincent van Gogh",
     "date": "1888",
@@ -1618,17 +2089,19 @@
   {
     "id": "sudden-shower-over-shin-ohashi-bridge-and-atake",
     "shareId": "FNTJ5C",
-    "galleryIndex": 71,
+    "galleryIndex": 88,
     "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
     "aliases": [
       "Atake sous une averse soudaine",
       "Averse soudaine sur le pont Shin-Ōhashi et Atake",
-      "Ōhashi Atake no yūdachi"
+      "Ōhashi Atake no yūdachi",
+      "大はしあたけの夕立",
+      "Ohashi Atake no yudachi"
     ],
     "artist": "Utagawa Hiroshige",
     "date": "1857",
     "movement": "Ukiyo-e",
-    "difficulty": "Medium",
+    "difficulty": "Expert",
     "collection": "Brooklyn Museum, New York",
     "description": "The rain is drawn in long, slanting strokes, almost like a screen in front of the scene. The pedestrians bend into the downpour while the bridge cuts across it at another angle, turning a brief shower into a beautifully controlled rush of diagonals.",
     "image": "assets/medias/paintings/utagawa-hiroshige_sudden-shower-over-shin-ohashi-bridge-and-atake.jpg",
@@ -1642,10 +2115,11 @@
   {
     "id": "sunflowers",
     "shareId": "XHS4Q2",
-    "galleryIndex": 72,
+    "galleryIndex": 89,
     "title": "Sunflowers",
     "aliases": [
-      "Zonnebloemen"
+      "Zonnebloemen",
+      "Les Tournesols"
     ],
     "artist": "Vincent van Gogh",
     "date": "1888",
@@ -1664,15 +2138,16 @@
   {
     "id": "the-ambassadors",
     "shareId": "IO7E3V",
-    "galleryIndex": 73,
+    "galleryIndex": 90,
     "title": "The Ambassadors",
     "aliases": [
       "Les Ambassadeurs",
-      "Jean de Dinteville and Georges de Selve"
+      "Jean de Dinteville and Georges de Selve",
+      "Die Gesandten"
     ],
     "artist": "Hans Holbein the Younger",
     "date": "1533",
-    "movement": "Renaissance",
+    "movement": "Northern Renaissance",
     "difficulty": "Medium",
     "collection": "National Gallery, London",
     "description": "The strange streak across the foreground becomes a skull when seen from an angle. Among instruments, books and luxurious clothes, this distorted reminder of death interrupts a portrait otherwise full of learning and worldly achievement.",
@@ -1687,7 +2162,7 @@
   {
     "id": "the-anatomy-lesson-of-dr-nicolaes-tulp",
     "shareId": "QX9ER2",
-    "galleryIndex": 74,
+    "galleryIndex": 91,
     "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
     "aliases": [
       "La Leçon d’anatomie du docteur Tulp",
@@ -1696,7 +2171,7 @@
     ],
     "artist": "Rembrandt van Rijn",
     "date": "1632",
-    "movement": "Baroque",
+    "movement": "Dutch Golden Age",
     "difficulty": "Hard",
     "collection": "Mauritshuis, The Hague",
     "description": "Dr. Tulp demonstrates the structures of a forearm to a group of observers. Rembrandt transforms a professional group portrait into a concentrated scene of instruction.",
@@ -1711,7 +2186,7 @@
   {
     "id": "the-angelus",
     "shareId": "MY9F7U",
-    "galleryIndex": 75,
+    "galleryIndex": 92,
     "title": "The Angelus",
     "aliases": [
       "L’Angélus"
@@ -1721,7 +2196,7 @@
     "movement": "Realism",
     "difficulty": "Medium",
     "collection": "Musée d’Orsay, Paris",
-    "description": "Two farm workers pause in a field to pray at the evening bell, giving a rural ritual quiet monumentality.",
+    "description": "The two workers pause for the Angelus prayer. Decades later, Salvador Dalí became fascinated by the painting, interpreting its quiet rural scene in a much darker way.",
     "image": "assets/medias/paintings/jean-francois-millet_the-angelus.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Angelus_(painting)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg",
@@ -1733,7 +2208,7 @@
   {
     "id": "the-art-of-painting",
     "shareId": "V8FS2K",
-    "galleryIndex": 76,
+    "galleryIndex": 93,
     "title": "The Art of Painting",
     "aliases": [
       "De schilderkunst",
@@ -1743,7 +2218,7 @@
     ],
     "artist": "Johannes Vermeer",
     "date": "c. 1666–1668",
-    "movement": "Baroque",
+    "movement": "Dutch Golden Age",
     "difficulty": "Hard",
     "collection": "Kunsthistorisches Museum, Vienna",
     "description": "A curtain draws us into a studio where a painter, seen from behind, depicts a model dressed as Clio, the muse of history.",
@@ -1758,17 +2233,18 @@
   {
     "id": "the-astronomer",
     "shareId": "8KAS7A",
-    "galleryIndex": 77,
+    "galleryIndex": 94,
     "title": "The Astronomer",
     "aliases": [
-      "L’Astronome"
+      "L’Astronome",
+      "De astronoom"
     ],
     "artist": "Johannes Vermeer",
     "date": "1668",
-    "movement": "Baroque",
-    "difficulty": "Medium",
+    "movement": "Dutch Golden Age",
+    "difficulty": "Hard",
     "collection": "Louvre, Paris",
-    "description": "A scholar reaches toward a celestial globe in a room lit by a window, connecting observation, learning and the study of the heavens.",
+    "description": "The celestial globe is not merely decorative: it places the scholar within the world of seventeenth-century astronomy. Vermeer makes intellectual work the subject of an otherwise quiet domestic interior.",
     "image": "assets/medias/paintings/johannes-vermeer_the-astronomer.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Astronomer_(Vermeer)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
@@ -1780,7 +2256,7 @@
   {
     "id": "the-ballet-class",
     "shareId": "ZQVCDW",
-    "galleryIndex": 78,
+    "galleryIndex": 95,
     "title": "The Ballet Class",
     "aliases": [
       "La Classe de danse",
@@ -1789,9 +2265,9 @@
     "artist": "Edgar Degas",
     "date": "1874–1876",
     "movement": "Impressionism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
-    "description": "Dancers gather around their teacher in a rehearsal room. Degas attends to pauses, gestures and effort behind the polished performance.",
+    "description": "Rather than showing a polished performance, Degas focuses on the waiting, stretching and adjustment that precede it. The rehearsal room becomes a study of work behind the spectacle.",
     "image": "assets/medias/paintings/edgar-degas_the-ballet-class.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Ballet_Class_%28Degas%2C_Mus%C3%A9e_d%27Orsay%29",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_La_Classe_de_danse.jpg",
@@ -1801,12 +2277,36 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-basket-of-apples",
+    "shareId": "4PJZ6T",
+    "galleryIndex": 96,
+    "title": "The Basket of Apples",
+    "aliases": [
+      "Le panier de pommes"
+    ],
+    "artist": "Paul Cézanne",
+    "date": "c. 1893",
+    "movement": "Post-Impressionism",
+    "difficulty": "Hard",
+    "collection": "Art Institute of Chicago",
+    "description": "A tilted bottle, a leaning basket and shifting tabletop edges make the still life feel slightly unstable. Cézanne uses these quiet distortions to show objects from more than one viewpoint.",
+    "image": "assets/medias/paintings/paul-cezanne_the-basket-of-apples.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Basket_of_Apples",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_The_Basket_of_Apples_-_1926.252_-_Art_Institute_of_Chicago.jpg#Licensing",
+    "imageCredit": "Paul Cézanne / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-birth-of-venus",
     "shareId": "PDW9ZQ",
-    "galleryIndex": 79,
+    "galleryIndex": 97,
     "title": "The Birth of Venus",
     "aliases": [
-      "La nascita di Venere"
+      "La nascita di Venere",
+      "Nascita di Venere",
+      "La Naissance de Vénus"
     ],
     "artist": "Sandro Botticelli",
     "date": "c. 1484–1486",
@@ -1825,16 +2325,15 @@
   {
     "id": "the-birth-of-venus-cabanel",
     "shareId": "C8VL5A",
-    "galleryIndex": 80,
+    "galleryIndex": 98,
     "title": "The Birth of Venus (Cabanel)",
     "aliases": [
-      "La Naissance de Vénus",
-      "The Birth of Venus"
+      "La Naissance de Vénus"
     ],
     "artist": "Alexandre Cabanel",
     "date": "1863",
-    "movement": "Academic art",
-    "difficulty": "Medium",
+    "movement": "Academic Art",
+    "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
     "description": "Venus reclines on the crest of a wave beneath a flight of cherubs. Napoleon III bought the painting at the Paris Salon of 1863.",
     "image": "assets/medias/paintings/alexandre-cabanel_the-birth-of-venus.jpg",
@@ -1848,7 +2347,7 @@
   {
     "id": "the-birthday",
     "shareId": "BCCC75",
-    "galleryIndex": 81,
+    "galleryIndex": 99,
     "title": "The Birthday",
     "aliases": [
       "L'Anniversaire",
@@ -1857,7 +2356,7 @@
     "artist": "Marc Chagall",
     "date": "1915",
     "movement": "Cubism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Museum of Modern Art, New York",
     "description": "Chagall and Bella float above the room, her bouquet reaching toward him as he leans down to kiss her. The tilted space turns an intimate birthday greeting into a weightless celebration.",
     "image": "assets/medias/paintings/marc-chagall_the-birthday.jpg",
@@ -1865,13 +2364,13 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Marc_Chagall_The_Birthday_1915.png",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Marc_Chagall_The_Birthday_1915.png#Licensing",
-    "imageCredit": "Marc Chagall / Museum of Modern Art / Wikimedia Commons",
+    "imageCredit": "Marc Chagall / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "the-blue-boy",
     "shareId": "5GP738",
-    "galleryIndex": 82,
+    "galleryIndex": 100,
     "title": "The Blue Boy",
     "aliases": [
       "L’Enfant bleu",
@@ -1881,7 +2380,7 @@
     "artist": "Thomas Gainsborough",
     "date": "c. 1770",
     "movement": "Rococo",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "The Huntington, San Marino",
     "description": "The costume looks seventeenth-century, but Gainsborough painted it a century later as a salute to Van Dyck. Traditionally identified as Jonathan Buttall, the sitter has become almost inseparable from the extraordinary blue silk that gives the portrait its name.",
     "image": "assets/medias/paintings/thomas-gainsborough_the-blue-boy.jpg",
@@ -1893,9 +2392,29 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-boyhood-of-raleigh",
+    "shareId": "4D86UB",
+    "galleryIndex": 101,
+    "title": "The Boyhood of Raleigh",
+    "aliases": [],
+    "artist": "John Everett Millais",
+    "date": "1870",
+    "movement": "Academic Art",
+    "difficulty": "Expert",
+    "collection": "Tate Britain, London",
+    "description": "A sailor points out to sea while young Walter Raleigh and his brother listen on the shore. Millais turns a popular story about Raleigh's childhood into a scene about curiosity and the power of storytelling.",
+    "image": "assets/medias/paintings/john-everett-millais_the-boyhood-of-raleigh.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Boyhood_of_Raleigh",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_(1829-1896)_-_The_Boyhood_of_Raleigh_-_N01691_-_National_Gallery.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_(1829-1896)_-_The_Boyhood_of_Raleigh_-_N01691_-_National_Gallery.jpg#Licensing",
+    "imageCredit": "John Everett Millais / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-calling-of-saint-matthew",
     "shareId": "393L6M",
-    "galleryIndex": 83,
+    "galleryIndex": 102,
     "title": "The Calling of Saint Matthew",
     "aliases": [
       "La Vocation de saint Matthieu",
@@ -1905,9 +2424,9 @@
     "artist": "Caravaggio",
     "date": "1599–1600",
     "movement": "Baroque",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "San Luigi dei Francesi, Rome",
-    "description": "A shaft of light crosses a dark room as Christ calls Matthew away from his companions.",
+    "description": "Christ's gesture echoes the outstretched hand in Michelangelo's Creation of Adam. The identity of Matthew remains debated: is the bearded man pointing to himself or to the younger figure beside him?",
     "image": "assets/medias/paintings/caravaggio_the-calling-of-saint-matthew.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_The_Calling_of_Saint_Matthew.jpg",
@@ -1919,7 +2438,7 @@
   {
     "id": "the-card-players",
     "shareId": "6ZW2Z7",
-    "galleryIndex": 84,
+    "galleryIndex": 103,
     "title": "The Card Players",
     "aliases": [
       "Les Joueurs de cartes"
@@ -1927,7 +2446,7 @@
     "artist": "Paul Cézanne",
     "date": "c. 1894–1895",
     "movement": "Post-Impressionism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
     "description": "The drama is in what does not move. Bent heads, heavy coats and the bottle between the players give the game the weight of a still life, as though Cézanne were building the figures out of the same solid forms as the table.",
     "image": "assets/medias/paintings/paul-cezanne_the-card-players.jpg",
@@ -1941,7 +2460,7 @@
   {
     "id": "the-card-sharp-with-the-ace-of-diamonds",
     "shareId": "6HSD78",
-    "galleryIndex": 85,
+    "galleryIndex": 104,
     "title": "The Card Sharp with the Ace of Diamonds",
     "aliases": [
       "Le Tricheur à l’as de carreau",
@@ -1951,7 +2470,7 @@
     "artist": "Georges de La Tour",
     "date": "c. 1636–1638",
     "movement": "Baroque",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "collection": "Musée du Louvre, Paris",
     "description": "Watch the sideways glances before looking at the cards. The players’ hands and eyes tell a second story beneath the elegant clothes: one person at this table is reading a very different game from everyone else.",
     "image": "assets/medias/paintings/georges-de-la-tour_the-card-sharp-with-the-ace-of-diamonds.jpg",
@@ -1965,10 +2484,11 @@
   {
     "id": "the-coronation-of-napoleon",
     "shareId": "WCDBAT",
-    "galleryIndex": 86,
+    "galleryIndex": 105,
     "title": "The Coronation of Napoleon",
     "aliases": [
-      "Le Sacre de Napoléon"
+      "Le Sacre de Napoléon",
+      "Le Couronnement de Napoléon"
     ],
     "artist": "Jacques-Louis David",
     "date": "1805–1807",
@@ -1985,9 +2505,32 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-course-of-empire-destruction",
+    "shareId": "8JQFBE",
+    "galleryIndex": 106,
+    "title": "The Course of Empire: Destruction",
+    "aliases": [
+      "Destruction",
+      "Destruction de l'Empire"
+    ],
+    "artist": "Thomas Cole",
+    "date": "1836",
+    "movement": "Romanticism",
+    "difficulty": "Hard",
+    "collection": "New-York Historical Society, New York",
+    "description": "A once-grand city is engulfed by fire and battle as its empire collapses. Cole's turbulent scene is the fourth painting in his five-part series tracing the rise and fall of an imagined civilization.",
+    "image": "assets/medias/paintings/thomas-cole_the-course-of-empire-destruction.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Course_of_Empire_(paintings)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Destruction_1836.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Destruction_1836.jpg#Licensing",
+    "imageCredit": "Thomas Cole / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-cradle",
     "shareId": "VK73OZ",
-    "galleryIndex": 87,
+    "galleryIndex": 107,
     "title": "The Cradle",
     "aliases": [
       "Le Berceau"
@@ -1997,7 +2540,7 @@
     "movement": "Impressionism",
     "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
-    "description": "A mother watches her sleeping child through a translucent veil in an intimate domestic scene.",
+    "description": "The mother's bent arm echoes the diagonal of the cradle's veil. Morisot uses these quiet repetitions to connect the two figures without disturbing the intimacy of the scene.",
     "image": "assets/medias/paintings/berthe-morisot_the-cradle.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Cradle_(Morisot)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_Le_Berceau_-_Google_Art_Project.jpg",
@@ -2009,17 +2552,19 @@
   {
     "id": "the-creation-of-adam",
     "shareId": "G5RRXK",
-    "galleryIndex": 88,
+    "galleryIndex": 108,
     "title": "The Creation of Adam",
     "aliases": [
-      "Creazione di Adamo"
+      "Creazione di Adamo",
+      "La Creazione di Adamo",
+      "La Création d’Adam"
     ],
     "artist": "Michelangelo",
     "date": "c. 1508–1512",
     "movement": "Renaissance",
     "difficulty": "Easy",
     "collection": "Sistine Chapel, Vatican City",
-    "description": "Part of the Sistine Chapel ceiling, this fresco depicts God reaching towards Adam. The almost-touching hands concentrate the scene into a single gesture.",
+    "description": "The fingers almost touch, but the small gap is what gives the gesture its tension. Michelangelo concentrates the biblical act of creation into the space between two hands.",
     "image": "assets/medias/paintings/michelangelo_the-creation-of-adam.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Creation_of_Adam",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
@@ -2031,7 +2576,7 @@
   {
     "id": "the-death-of-marat",
     "shareId": "DSSAGN",
-    "galleryIndex": 89,
+    "galleryIndex": 109,
     "title": "The Death of Marat",
     "aliases": [
       "La Mort de Marat"
@@ -2053,7 +2598,7 @@
   {
     "id": "the-death-of-sardanapalus",
     "shareId": "I3HC5B",
-    "galleryIndex": 90,
+    "galleryIndex": 110,
     "title": "The Death of Sardanapalus",
     "aliases": [
       "La Mort de Sardanapale"
@@ -2063,7 +2608,7 @@
     "movement": "Romanticism",
     "difficulty": "Hard",
     "collection": "Musée du Louvre, Paris",
-    "description": "A reclining ruler presides over a chaotic scene of destruction, rendered in rich colour and sweeping movement.",
+    "description": "Delacroix drew inspiration from Byron's drama about the Assyrian king. The ruler's almost motionless figure contrasts with the sweeping diagonals and turmoil surrounding his bed.",
     "image": "assets/medias/paintings/eugene-delacroix_the-death-of-sardanapalus.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Death_of_Sardanapalus",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_Mort_de_Sardanapale.jpg",
@@ -2075,7 +2620,7 @@
   {
     "id": "the-death-of-socrates",
     "shareId": "2DYEET",
-    "galleryIndex": 91,
+    "galleryIndex": 111,
     "title": "The Death of Socrates",
     "aliases": [
       "La Mort de Socrate"
@@ -2085,7 +2630,7 @@
     "movement": "Neoclassicism",
     "difficulty": "Medium",
     "collection": "Metropolitan Museum of Art, New York",
-    "description": "Socrates reaches for the cup of poison while continuing to teach, embodying resolve amid the grief of his followers.",
+    "description": "Socrates continues to gesture upwards even as he reaches for the cup. David contrasts the philosopher's composure with the grief of his companions, turning the scene into a study of conviction.",
     "image": "assets/medias/paintings/jacques-louis-david_the-death-of-socrates.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Death_of_Socrates",
     "imageSource": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
@@ -2097,40 +2642,64 @@
   {
     "id": "the-descent-from-the-cross",
     "shareId": "W8P3NE",
-    "galleryIndex": 92,
+    "galleryIndex": 112,
     "title": "The Descent from the Cross",
     "aliases": [
       "The Deposition",
       "El Descendimiento",
       "De kruisafneming",
-      "La Descente de croix"
+      "La Descente de croix",
+      "Kruisafneming"
     ],
     "artist": "Rogier van der Weyden",
     "date": "c. 1435",
-    "movement": "Renaissance",
-    "difficulty": "Medium",
+    "movement": "Northern Renaissance",
+    "difficulty": "Hard",
     "collection": "Museo del Prado, Madrid",
-    "description": "The fainting Virgin echoes the curve of Christ’s body as the mourners lower him from the cross.",
+    "description": "The Virgin's collapsing body echoes the curve of Christ's, linking their suffering through pose alone. The shallow golden setting makes the figures resemble a sculpted altarpiece.",
     "image": "assets/medias/paintings/rogier-van-der-weyden_the-descent-from-the-cross.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Descent_from_the_Cross_(van_der_Weyden)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg#Licensing",
-    "imageCredit": "Rogier van der Weyden / Museo del Prado / Google Earth / Wikimedia Commons",
+    "imageCredit": "Rogier van der Weyden / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "the-desperate-man",
+    "shareId": "9LG269",
+    "galleryIndex": 113,
+    "title": "The Desperate Man",
+    "aliases": [
+      "Le Désespéré",
+      "Self-Portrait (The Desperate Man)"
+    ],
+    "artist": "Gustave Courbet",
+    "date": "1843–1845",
+    "movement": "Romanticism",
+    "difficulty": "Medium",
+    "collection": "Private collection, BNP Paribas",
+    "description": "Courbet painted himself with an expression far removed from the composure of a conventional portrait. The tightly cropped hands and wide eyes make the viewer an immediate witness to his distress.",
+    "image": "assets/medias/paintings/gustave-courbet_the-desperate-man.jpg",
+    "source": "https://en.wikipedia.org/wiki/Le_D%C3%A9sesp%C3%A9r%C3%A9",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Le_D%C3%A9sesp%C3%A9r%C3%A9_%281843%29.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Le_D%C3%A9sesp%C3%A9r%C3%A9_%281843%29.jpg#Licensing",
+    "imageCredit": "Gustave Courbet / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "the-dream",
     "shareId": "CECL9K",
-    "galleryIndex": 93,
+    "galleryIndex": 114,
     "title": "The Dream",
     "aliases": [
       "Le Rêve"
     ],
     "artist": "Henri Rousseau",
     "date": "1910",
-    "movement": "Naïve art",
-    "difficulty": "Hard",
+    "movement": "Naïve Art",
+    "difficulty": "Medium",
     "collection": "Museum of Modern Art, New York",
     "description": "A sofa has somehow arrived in the jungle, and nobody seems troubled by it. Rousseau combines precise leaves and watchful animals with an impossible setting, letting the dream feel calmly convincing on its own terms.",
     "image": "assets/medias/paintings/henri-rousseau_the-dream.jpg",
@@ -2144,17 +2713,18 @@
   {
     "id": "the-dream-of-the-fishermans-wife",
     "shareId": "DTDFBM",
-    "galleryIndex": 94,
+    "galleryIndex": 115,
     "title": "The Dream of the Fisherman’s Wife",
     "aliases": [
       "Le Rêve de la femme du pêcheur",
       "Tako to Ama",
-      "The Octopuses and the Diver"
+      "The Octopuses and the Diver",
+      "蛸と海女"
     ],
     "artist": "Katsushika Hokusai",
     "date": "1814",
     "movement": "Ukiyo-e",
-    "difficulty": "Hard",
+    "difficulty": "Expert",
     "collection": "British Museum, London",
     "description": "This woodblock design appeared in Kinoe no Komatsu, an illustrated book published in 1814. It belongs to the shunga tradition within ukiyo-e and combines a marine setting with literary fantasy.",
     "image": "assets/medias/paintings/katsushika-hokusai_the-dream-of-the-fishermans-wife.jpg",
@@ -2168,7 +2738,7 @@
   {
     "id": "the-fallen-angel",
     "shareId": "Z7DK3T",
-    "galleryIndex": 95,
+    "galleryIndex": 116,
     "title": "The Fallen Angel",
     "aliases": [
       "L’Ange déchu",
@@ -2176,7 +2746,7 @@
     ],
     "artist": "Alexandre Cabanel",
     "date": "1847",
-    "movement": "Academic art",
+    "movement": "Academic Art",
     "difficulty": "Medium",
     "collection": "Musée Fabre, Montpellier",
     "description": "Cast out of heaven, the angel shields his face with his arm. A single tear catches the light beneath his defiant gaze.",
@@ -2191,17 +2761,18 @@
   {
     "id": "the-fighting-temeraire",
     "shareId": "JHZJQP",
-    "galleryIndex": 96,
+    "galleryIndex": 117,
     "title": "The Fighting Temeraire",
     "aliases": [
-      "The Fighting Temeraire tugged to her last berth to be broken up, 1838"
+      "The Fighting Temeraire tugged to her last berth to be broken up, 1838",
+      "The Fighting Téméraire"
     ],
     "artist": "J. M. W. Turner",
     "date": "1839",
     "movement": "Romanticism",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "National Gallery, London",
-    "description": "A steam tug leads the veteran warship Temeraire towards dismantling, setting an image of industrial change against a glowing evening sky.",
+    "description": "The old sailing warship is towed by a small steam-powered tug. Turner contrasts the fading grandeur of sail with the industrial technology that is taking its place.",
     "image": "assets/medias/paintings/j-m-w-turner_the-fighting-temeraire.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire",
     "imageSource": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg",
@@ -2213,7 +2784,7 @@
   {
     "id": "the-floor-scrapers",
     "shareId": "YYW6SX",
-    "galleryIndex": 97,
+    "galleryIndex": 118,
     "title": "The Floor Scrapers",
     "aliases": [
       "Les Raboteurs de parquet",
@@ -2222,7 +2793,7 @@
     "artist": "Gustave Caillebotte",
     "date": "1875",
     "movement": "Impressionism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
     "description": "The men’s backs repeat the long strips of floor they are scraping. Caillebotte gives this unglamorous labour the scale and precision of a major subject, with the window light making the wooden surface almost as expressive as the bodies.",
     "image": "assets/medias/paintings/gustave-caillebotte_the-floor-scrapers.jpg",
@@ -2236,18 +2807,19 @@
   {
     "id": "the-fourth-estate",
     "shareId": "JWQKUQ",
-    "galleryIndex": 98,
+    "galleryIndex": 119,
     "title": "The Fourth Estate",
     "aliases": [
       "Il quarto stato",
-      "The Fourth State"
+      "The Fourth State",
+      "Le Quatrième État"
     ],
     "artist": "Giuseppe Pellizza da Volpedo",
     "date": "1901",
-    "movement": "Post-Impressionism",
+    "movement": "Divisionism",
     "difficulty": "Hard",
     "collection": "Galleria d’Arte Moderna, Milan",
-    "description": "A group of workers advances towards the viewer in a monumental composition built from finely divided touches of colour.",
+    "description": "Pellizza uses finely divided touches of colour to give a crowd of workers monumental presence. Their steady advance towards the viewer makes collective action, rather than a single hero, the subject.",
     "image": "assets/medias/paintings/giuseppe-pellizza-da-volpedo_the-fourth-estate.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Fourth_Estate_(painting)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Quarto_Stato.jpg",
@@ -2259,7 +2831,7 @@
   {
     "id": "the-garden-of-earthly-delights",
     "shareId": "VVCXDC",
-    "galleryIndex": 99,
+    "galleryIndex": 120,
     "title": "The Garden of Earthly Delights",
     "aliases": [
       "Le Jardin des délices",
@@ -2268,8 +2840,8 @@
     ],
     "artist": "Hieronymus Bosch",
     "date": "c. 1490–1510",
-    "movement": "Renaissance",
-    "difficulty": "Hard",
+    "movement": "Northern Renaissance",
+    "difficulty": "Easy",
     "collection": "Museo del Prado, Madrid",
     "description": "Treat this triptych like a book that refuses to end. Its tiny figures, oversized fruit and improbable creatures reward close looking, but the pleasures of the central panel become harder to separate from the punishments waiting on the right.",
     "image": "assets/medias/paintings/hieronymus-bosch_the-garden-of-earthly-delights.jpg",
@@ -2283,7 +2855,7 @@
   {
     "id": "the-gleaners",
     "shareId": "BQNM43",
-    "galleryIndex": 100,
+    "galleryIndex": 121,
     "title": "The Gleaners",
     "aliases": [
       "Des glaneuses",
@@ -2306,7 +2878,7 @@
   {
     "id": "the-goldfinch",
     "shareId": "F7C2QW",
-    "galleryIndex": 101,
+    "galleryIndex": 122,
     "title": "The Goldfinch",
     "aliases": [
       "Het puttertje",
@@ -2314,8 +2886,8 @@
     ],
     "artist": "Carel Fabritius",
     "date": "1654",
-    "movement": "Baroque",
-    "difficulty": "Medium",
+    "movement": "Dutch Golden Age",
+    "difficulty": "Hard",
     "collection": "Mauritshuis, The Hague",
     "description": "The bird is life-sized, perched above its box and held by a fine chain. Against the pale wall, a few economical strokes make feathers and metal feel tangible; the little captive looks almost ready to step out of the painting.",
     "image": "assets/medias/paintings/carel-fabritius_the-goldfinch.jpg",
@@ -2323,18 +2895,43 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg#Licensing",
-    "imageCredit": "Carel Fabritius / Mauritshuis / Wikimedia Commons",
+    "imageCredit": "Carel Fabritius / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
+    "id": "the-great-day-of-his-wrath",
+    "shareId": "US5FVU",
+    "galleryIndex": 123,
+    "title": "The Great Day of His Wrath",
+    "aliases": [
+      "Le Grand Jour de Sa colère",
+      "The End of the World"
+    ],
+    "artist": "John Martin",
+    "date": "1851–1853",
+    "movement": "Romanticism",
+    "difficulty": "Expert",
+    "collection": "Tate Britain, London",
+    "description": "A vast landscape collapses into a fiery cataclysm as cities and mountains tumble into an abyss. Martin's apocalyptic scene is one panel of his triptych The Last Judgement.",
+    "image": "assets/medias/paintings/john-martin_the-great-day-of-his-wrath.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Great_Day_of_His_Wrath",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg#Licensing",
+    "imageCredit": "John Martin / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "the-great-wave-off-kanagawa",
     "shareId": "YRRAW4",
-    "galleryIndex": 102,
+    "galleryIndex": 124,
     "title": "The Great Wave off Kanagawa",
     "aliases": [
       "The Great Wave",
       "神奈川沖浪裏",
-      "Kanagawa-oki nami ura"
+      "Kanagawa-oki nami ura",
+      "Kanagawa oki nami ura",
+      "La Grande Vague de Kanagawa"
     ],
     "artist": "Katsushika Hokusai",
     "date": "c. 1831",
@@ -2353,17 +2950,18 @@
   {
     "id": "the-gulf-stream",
     "shareId": "ZH9GVX",
-    "galleryIndex": 103,
+    "galleryIndex": 125,
     "title": "The Gulf Stream",
     "aliases": [
-      "Le Gulf Stream"
+      "Le Gulf Stream",
+      "Gulf Stream"
     ],
     "artist": "Winslow Homer",
     "date": "1899",
-    "movement": "Realism",
+    "movement": "American Realism",
     "difficulty": "Hard",
     "collection": "Metropolitan Museum of Art, New York",
-    "description": "A man lies on a damaged boat surrounded by sharks and unsettled seas, with a distant ship on the horizon.",
+    "description": "A distant ship offers a small possibility of rescue, almost lost against the horizon. Homer places the solitary man between immediate danger and a hope that may never reach him.",
     "image": "assets/medias/paintings/winslow-homer_the-gulf-stream.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Gulf_Stream_(painting)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Gulf_Stream_-_Metropolitan_Museum_of_Art.jpg",
@@ -2375,7 +2973,7 @@
   {
     "id": "the-hay-wain",
     "shareId": "7BM3HS",
-    "galleryIndex": 104,
+    "galleryIndex": 126,
     "title": "The Hay Wain",
     "aliases": [
       "La Charrette de foin",
@@ -2386,7 +2984,7 @@
     "movement": "Romanticism",
     "difficulty": "Medium",
     "collection": "National Gallery, London",
-    "description": "A horse-drawn wagon crosses shallow water beside a cottage in the Suffolk countryside.",
+    "description": "Constable painted the Suffolk countryside he had known since childhood. The cottage on the left, once home to a tenant farmer, still stands today.",
     "image": "assets/medias/paintings/john-constable_the-hay-wain.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Hay_Wain",
     "imageSource": "https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821).jpg",
@@ -2398,17 +2996,18 @@
   {
     "id": "the-horse-fair",
     "shareId": "FX8Q9W",
-    "galleryIndex": 105,
+    "galleryIndex": 127,
     "title": "The Horse Fair",
     "aliases": [
-      "Le Marché aux chevaux"
+      "Le Marché aux chevaux",
+      "The Horse Market"
     ],
     "artist": "Rosa Bonheur",
     "date": "1852–1855",
     "movement": "Realism",
     "difficulty": "Hard",
     "collection": "Metropolitan Museum of Art, New York",
-    "description": "Handlers guide powerful horses through a Parisian market in a monumental study of animal movement.",
+    "description": "Rosa Bonheur obtained permission to wear trousers so she could study horses at the Paris horse market. Her close observation gives this monumental scene its convincing sense of movement.",
     "image": "assets/medias/paintings/rosa-bonheur_the-horse-fair.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Horse_Fair",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Rosa_Bonheur,_The_Horse_Fair,_1852%E2%80%9355.jpg",
@@ -2420,7 +3019,7 @@
   {
     "id": "the-hunters-in-the-snow",
     "shareId": "ISJAM9",
-    "galleryIndex": 106,
+    "galleryIndex": 128,
     "title": "The Hunters in the Snow",
     "aliases": [
       "Les Chasseurs dans la neige",
@@ -2430,10 +3029,10 @@
     ],
     "artist": "Pieter Bruegel the Elder",
     "date": "1565",
-    "movement": "Renaissance",
+    "movement": "Northern Renaissance",
     "difficulty": "Medium",
     "collection": "Kunsthistorisches Museum, Vienna",
-    "description": "Hunters return to a snow-covered village overlooking a broad winter landscape.",
+    "description": "The hunters return with little to show for their efforts, while villagers skate on frozen ponds below. Bruegel brings the hardships and pleasures of winter into the same landscape.",
     "image": "assets/medias/paintings/pieter-bruegel-the-elder_the-hunters-in-the-snow.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg",
@@ -2443,17 +3042,42 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-judgement-of-paris",
+    "shareId": "AABVKL",
+    "galleryIndex": 129,
+    "title": "The Judgement of Paris",
+    "aliases": [
+      "Le Jugement de Pâris",
+      "The Judgment of Paris",
+      "Het oordeel van Paris"
+    ],
+    "artist": "Peter Paul Rubens",
+    "date": "c. 1636",
+    "movement": "Baroque",
+    "difficulty": "Hard",
+    "collection": "National Gallery, London",
+    "description": "Paris awards the golden apple to one of the three goddesses, setting the events of the Trojan War in motion. Rubens stages the myth as a richly animated pastoral scene.",
+    "image": "assets/medias/paintings/peter-paul-rubens_the-judgement-of-paris.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Judgement_of_Paris_(Rubens)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Rubens_-_Judgement_of_Paris.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rubens_-_Judgement_of_Paris.jpg#Licensing",
+    "imageCredit": "Peter Paul Rubens / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-kiss",
     "shareId": "H7H3C3",
-    "galleryIndex": 107,
+    "galleryIndex": 130,
     "title": "The Kiss",
     "aliases": [
-      "Der Kuss"
+      "Der Kuss",
+      "Le Baiser"
     ],
     "artist": "Gustav Klimt",
     "date": "1907–1908",
-    "movement": "Symbolism",
-    "difficulty": "Medium",
+    "movement": "Vienna Secession",
+    "difficulty": "Easy",
     "collection": "Belvedere, Vienna",
     "description": "The lovers almost disappear into their golden covering. Rectangles gather around one figure and rounded motifs around the other; Klimt makes their embrace a meeting of patterns as well as bodies.",
     "image": "assets/medias/paintings/gustav-klimt_the-kiss.jpg",
@@ -2467,15 +3091,17 @@
   {
     "id": "the-kiss-hayez",
     "shareId": "RV8ULD",
-    "galleryIndex": 108,
+    "galleryIndex": 131,
     "title": "The Kiss (Hayez)",
     "aliases": [
-      "Le Baiser (Hayez)"
+      "Le Baiser (Hayez)",
+      "Il bacio",
+      "The Kiss by Hayez"
     ],
     "artist": "Francesco Hayez",
     "date": "1859",
     "movement": "Romanticism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Pinacoteca di Brera, Milan",
     "description": "One foot is already on the step: this embrace seems to contain a departure. Painted during the struggle for Italian unification, the lovers’ farewell has often been read as a patriotic image as well as a romantic one.",
     "image": "assets/medias/paintings/francesco-hayez_the-kiss-hayez.jpg",
@@ -2489,7 +3115,7 @@
   {
     "id": "the-lady-of-shalott",
     "shareId": "OHZ8GU",
-    "galleryIndex": 109,
+    "galleryIndex": 132,
     "title": "The Lady of Shalott",
     "aliases": [
       "La Dame de Shalott"
@@ -2497,9 +3123,9 @@
     "artist": "John William Waterhouse",
     "date": "1888",
     "movement": "Pre-Raphaelitism",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "Tate Britain, London",
-    "description": "Inspired by Tennyson’s poem, a woman sits in a boat as it carries her towards Camelot.",
+    "description": "In Tennyson's poem, the Lady is cursed to see the outside world only through a mirror. Waterhouse depicts her departure towards Camelot, with the tapestry she once wove trailing from the boat.",
     "image": "assets/medias/paintings/john-william-waterhouse_the-lady-of-shalott.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Lady_of_Shalott_(painting)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Waterhouse-ladyofshalot.png",
@@ -2511,7 +3137,7 @@
   {
     "id": "the-last-supper",
     "shareId": "BJAZGA",
-    "galleryIndex": 110,
+    "galleryIndex": 133,
     "title": "The Last Supper",
     "aliases": [
       "La Cène",
@@ -2533,9 +3159,33 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-laughing-cavalier",
+    "shareId": "WPRAKS",
+    "galleryIndex": 134,
+    "title": "The Laughing Cavalier",
+    "aliases": [
+      "Laughing Cavalier",
+      "Le Cavalier riant",
+      "De lachende cavalier"
+    ],
+    "artist": "Frans Hals",
+    "date": "1624",
+    "movement": "Dutch Golden Age",
+    "difficulty": "Hard",
+    "collection": "Wallace Collection, London",
+    "description": "Despite the title, the sitter is neither visibly laughing nor known to have been a cavalier. Hals gives his expression its lively character through a slight smile and remarkably free brushwork.",
+    "image": "assets/medias/paintings/frans-hals_the-laughing-cavalier.jpg",
+    "source": "https://en.wikipedia.org/wiki/Laughing_Cavalier",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Cavalier_soldier_Hals-1624x.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cavalier_soldier_Hals-1624x.jpg#Licensing",
+    "imageCredit": "Frans Hals / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-luncheon-on-the-grass",
     "shareId": "YEK4AK",
-    "galleryIndex": 111,
+    "galleryIndex": 135,
     "title": "The Luncheon on the Grass",
     "aliases": [
       "Le Déjeuner sur l’herbe",
@@ -2559,10 +3209,12 @@
   {
     "id": "the-massacre-at-chios",
     "shareId": "HPJZ7X",
-    "galleryIndex": 112,
+    "galleryIndex": 136,
     "title": "The Massacre at Chios",
     "aliases": [
-      "Scènes des massacres de Scio"
+      "Scènes des massacres de Scio",
+      "Le Massacre de Scio",
+      "The Massacres at Chios"
     ],
     "artist": "Eugène Delacroix",
     "date": "1824",
@@ -2581,17 +3233,19 @@
   {
     "id": "the-milkmaid",
     "shareId": "LMYNZC",
-    "galleryIndex": 113,
+    "galleryIndex": 137,
     "title": "The Milkmaid",
     "aliases": [
-      "Het melkmeisje"
+      "Het melkmeisje",
+      "La Laitière",
+      "The Kitchen Maid"
     ],
     "artist": "Johannes Vermeer",
     "date": "c. 1658",
-    "movement": "Baroque",
+    "movement": "Dutch Golden Age",
     "difficulty": "Medium",
     "collection": "Rijksmuseum, Amsterdam",
-    "description": "A kitchen maid pours milk into a vessel in a quiet interior. Vermeer gives everyday work a remarkable stillness through light and careful observation.",
+    "description": "A few small dots of paint suggest light on the bread and basket. Vermeer gives an ordinary kitchen task the concentration and stillness usually reserved for more elevated subjects.",
     "image": "assets/medias/paintings/johannes-vermeer_the-milkmaid.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Milkmaid_%28Vermeer%29",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png",
@@ -2603,15 +3257,16 @@
   {
     "id": "the-naked-maja",
     "shareId": "3DFR9L",
-    "galleryIndex": 114,
+    "galleryIndex": 138,
     "title": "The Naked Maja",
     "aliases": [
-      "La Maja nue"
+      "La Maja nue",
+      "La maja desnuda"
     ],
     "artist": "Francisco Goya",
     "date": "c. 1797–1800",
     "movement": "Romanticism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Museo del Prado, Madrid",
     "description": "Goya also painted a clothed companion in almost exactly the same pose. Unlike a mythological Venus, this sitter offers no classical disguise for her nudity; her identity remains uncertain despite many proposed names.",
     "image": "assets/medias/paintings/francisco-goya_the-naked-maja.jpg",
@@ -2625,11 +3280,12 @@
   {
     "id": "the-night-cafe",
     "shareId": "Y3FX7H",
-    "galleryIndex": 115,
+    "galleryIndex": 139,
     "title": "The Night Café",
     "aliases": [
       "Le Café de nuit",
-      "The Night Cafe"
+      "The Night Cafe",
+      "Het nachtcafé"
     ],
     "artist": "Vincent van Gogh",
     "date": "1888",
@@ -2648,15 +3304,17 @@
   {
     "id": "the-night-watch",
     "shareId": "FDMGNU",
-    "galleryIndex": 116,
+    "galleryIndex": 140,
     "title": "The Night Watch",
     "aliases": [
-      "De Nachtwacht"
+      "De Nachtwacht",
+      "La Ronde de nuit",
+      "The Nightwatch"
     ],
     "artist": "Rembrandt van Rijn",
     "date": "1642",
-    "movement": "Baroque",
-    "difficulty": "Medium",
+    "movement": "Dutch Golden Age",
+    "difficulty": "Easy",
     "collection": "Rijksmuseum, Amsterdam",
     "description": "The title is misleading: the scene is not a night patrol. Rembrandt transforms a civic guard portrait into a moment of gathering movement, with hands, weapons and shafts of light pulling the company out toward the viewer.",
     "image": "assets/medias/paintings/rembrandt-van-rijn_the-night-watch.jpg",
@@ -2670,7 +3328,7 @@
   {
     "id": "the-nightmare",
     "shareId": "PRVZOT",
-    "galleryIndex": 117,
+    "galleryIndex": 141,
     "title": "The Nightmare",
     "aliases": [
       "Le Cauchemar",
@@ -2693,7 +3351,7 @@
   {
     "id": "the-ninth-wave",
     "shareId": "2HZU2K",
-    "galleryIndex": 118,
+    "galleryIndex": 142,
     "title": "The Ninth Wave",
     "aliases": [
       "La Neuvième Vague",
@@ -2703,9 +3361,9 @@
     "artist": "Ivan Aivazovsky",
     "date": "1850",
     "movement": "Romanticism",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "State Russian Museum, Saint Petersburg",
-    "description": "Shipwreck survivors cling to wreckage beneath a luminous sky and towering waves.",
+    "description": "Maritime folklore describes the ninth wave as especially powerful. Aivazovsky sets the survivors clinging to wreckage against enormous waves, while the warm sunrise leaves room for hope.",
     "image": "assets/medias/paintings/ivan-aivazovsky_the-ninth-wave.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Ninth_Wave",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg",
@@ -2717,7 +3375,7 @@
   {
     "id": "the-origin-of-the-world",
     "shareId": "Z2K8KT",
-    "galleryIndex": 119,
+    "galleryIndex": 143,
     "title": "The Origin of the World",
     "aliases": [
       "L’Origine du monde"
@@ -2725,7 +3383,7 @@
     "artist": "Gustave Courbet",
     "date": "1866",
     "movement": "Realism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
     "description": "Courbet presents a tightly cropped study of a nude body. Its direct treatment challenged conventions of idealised nudity and made the painting a lasting subject of debate.",
     "image": "assets/medias/paintings/gustave-courbet_the-origin-of-the-world.jpg",
@@ -2739,11 +3397,12 @@
   {
     "id": "the-persistence-of-memory",
     "shareId": "4SXD5E",
-    "galleryIndex": 120,
+    "galleryIndex": 144,
     "title": "The Persistence of Memory",
     "aliases": [
       "La Persistance de la mémoire",
-      "La persistencia de la memoria"
+      "La persistencia de la memoria",
+      "Melting Clocks"
     ],
     "artist": "Salvador Dalí",
     "date": "1931",
@@ -2760,9 +3419,32 @@
     "rights": "The artwork remains under copyright."
   },
   {
+    "id": "the-potato-eaters",
+    "shareId": "M9DQGL",
+    "galleryIndex": 145,
+    "title": "The Potato Eaters",
+    "aliases": [
+      "Les Mangeurs de pommes de terre",
+      "De Aardappeleters"
+    ],
+    "artist": "Vincent van Gogh",
+    "date": "1885",
+    "movement": "Post-Impressionism",
+    "difficulty": "Medium",
+    "collection": "Van Gogh Museum, Amsterdam",
+    "description": "A peasant family gathers around a small table to eat potatoes by lamplight. Van Gogh used earthy tones and rough forms to emphasize the workers' hard life and the food they had grown themselves.",
+    "image": "assets/medias/paintings/vincent-van-gogh_the-potato-eaters.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Potato_Eaters",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Van-willem-vincent-gogh-die-kartoffelesser-03850.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Van-willem-vincent-gogh-die-kartoffelesser-03850.jpg#Licensing",
+    "imageCredit": "Vincent van Gogh / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-problem-we-all-live-with",
     "shareId": "NRM4N6",
-    "galleryIndex": 121,
+    "galleryIndex": 146,
     "title": "The Problem We All Live With",
     "aliases": [
       "Notre problème à tous"
@@ -2770,7 +3452,7 @@
     "artist": "Norman Rockwell",
     "date": "1964",
     "movement": "American Realism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Lucas Museum of Narrative Art, Los Angeles",
     "description": "Ruby Bridges walks toward school between four federal marshals. The cropped guards, hostile graffiti and splattered tomato make the violence of segregation impossible to miss.",
     "image": "assets/medias/paintings/norman-rockwell_the-problem-we-all-live-with.jpg",
@@ -2784,7 +3466,7 @@
   {
     "id": "the-raft-of-the-medusa",
     "shareId": "4XNDDH",
-    "galleryIndex": 122,
+    "galleryIndex": 147,
     "title": "The Raft of the Medusa",
     "aliases": [
       "Le Radeau de la Méduse"
@@ -2792,7 +3474,7 @@
     "artist": "Théodore Géricault",
     "date": "1818–1819",
     "movement": "Romanticism",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "collection": "Musée du Louvre, Paris",
     "description": "The bodies form a rising wave toward the tiny ship on the horizon. Hope is almost invisible, but Géricault builds the whole composition around it, moving from the dead in the foreground to the figures straining to be seen.",
     "image": "assets/medias/paintings/theodore-gericault_the-raft-of-the-medusa.jpg",
@@ -2804,9 +3486,32 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-ray",
+    "shareId": "YGZAGR",
+    "galleryIndex": 148,
+    "title": "The Ray",
+    "aliases": [
+      "La Raie",
+      "The Skate"
+    ],
+    "artist": "Jean Siméon Chardin",
+    "date": "1728",
+    "movement": "Rococo",
+    "difficulty": "Expert",
+    "collection": "Louvre Museum, Paris",
+    "description": "A gutted skate hangs above a kitchen table among oysters and utensils, while a cat recoils nearby. Chardin contrasts the unsettling central subject with carefully observed everyday objects.",
+    "image": "assets/medias/paintings/jean-simeon-chardin_the-ray.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Ray_(Chardin)",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:La_Raie_-_Jean_Baptiste_Sim%C3%A9on_Chardin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3197.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:La_Raie_-_Jean_Baptiste_Sim%C3%A9on_Chardin_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3197.jpg#Licensing",
+    "imageCredit": "Jean Siméon Chardin / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-return-of-the-prodigal-son",
     "shareId": "ODLWFE",
-    "galleryIndex": 123,
+    "galleryIndex": 149,
     "title": "The Return of the Prodigal Son",
     "aliases": [
       "Le Retour du fils prodigue",
@@ -2814,10 +3519,10 @@
     ],
     "artist": "Rembrandt van Rijn",
     "date": "c. 1668",
-    "movement": "Baroque",
-    "difficulty": "Medium",
+    "movement": "Dutch Golden Age",
+    "difficulty": "Hard",
     "collection": "State Hermitage Museum, Saint Petersburg",
-    "description": "A father embraces his kneeling son in a quiet scene of reconciliation drawn from the biblical parable.",
+    "description": "The father's hands rest on the son's worn clothing, making touch the centre of the biblical scene. Rembrandt lets the surrounding figures recede into shadow, leaving reconciliation quietly illuminated.",
     "image": "assets/medias/paintings/rembrandt-van-rijn_the-return-of-the-prodigal-son.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Return_of_the_Prodigal_Son_(Rembrandt)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Return_of_the_Prodigal_Son.jpg",
@@ -2829,7 +3534,7 @@
   {
     "id": "the-rhinoceros",
     "shareId": "R4N6VP",
-    "galleryIndex": 124,
+    "galleryIndex": 150,
     "title": "The Rhinoceros",
     "aliases": [
       "Dürer’s Rhinoceros",
@@ -2839,32 +3544,34 @@
     ],
     "artist": "Albrecht Dürer",
     "date": "1515",
-    "movement": "Renaissance",
-    "difficulty": "Medium",
-    "collection": "Various collections (woodcut)",
+    "movement": "Northern Renaissance",
+    "difficulty": "Hard",
+    "collection": "National Gallery of Art, Washington, D.C.",
     "description": "Working from reports of a rhinoceros brought to Lisbon, Dürer imagined its hide as overlapping plates of armour.",
     "image": "assets/medias/paintings/albrecht-durer_the-rhinoceros.jpg",
     "source": "https://en.wikipedia.org/wiki/D%C3%BCrer%27s_Rhinoceros",
     "imageSource": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg#Licensing",
-    "imageCredit": "Albrecht Dürer / Christie’s / Wikimedia Commons",
+    "imageCredit": "Albrecht Dürer / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "the-school-of-athens",
     "shareId": "3QYM6N",
-    "galleryIndex": 125,
+    "galleryIndex": 151,
     "title": "The School of Athens",
     "aliases": [
-      "Scuola di Atene"
+      "Scuola di Atene",
+      "La Scuola di Atene",
+      "L’École d’Athènes"
     ],
     "artist": "Raphael",
     "date": "1509–1511",
     "movement": "Renaissance",
     "difficulty": "Medium",
     "collection": "Apostolic Palace, Vatican City",
-    "description": "Raphael gathers philosophers of antiquity beneath monumental arches, with Plato and Aristotle at the centre of an imagined intellectual conversation.",
+    "description": "Raphael gave some ancient philosophers features associated with Renaissance artists. Plato is traditionally linked to Leonardo da Vinci, while the solitary Heraclitus is often identified with Michelangelo.",
     "image": "assets/medias/paintings/raphael_the-school-of-athens.jpg",
     "source": "https://en.wikipedia.org/wiki/The_School_of_Athens",
     "imageSource": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
@@ -2876,11 +3583,13 @@
   {
     "id": "the-scream",
     "shareId": "2ZR5KE",
-    "galleryIndex": 126,
+    "galleryIndex": 152,
     "title": "The Scream",
     "aliases": [
       "Skrik",
-      "Der Schrei"
+      "Der Schrei",
+      "Le Cri",
+      "The Cry"
     ],
     "artist": "Edvard Munch",
     "date": "1893",
@@ -2899,7 +3608,7 @@
   {
     "id": "the-seed-of-the-areoi",
     "shareId": "672UHC",
-    "galleryIndex": 127,
+    "galleryIndex": 153,
     "title": "The Seed of the Areoi",
     "aliases": [
       "Te aa no areois",
@@ -2922,7 +3631,7 @@
   {
     "id": "the-ship-of-fools",
     "shareId": "S4F8QZ",
-    "galleryIndex": 128,
+    "galleryIndex": 154,
     "title": "The Ship of Fools",
     "aliases": [
       "Ship of Fools",
@@ -2932,8 +3641,8 @@
     ],
     "artist": "Hieronymus Bosch",
     "date": "c. 1500",
-    "movement": "Renaissance",
-    "difficulty": "Medium",
+    "movement": "Northern Renaissance",
+    "difficulty": "Hard",
     "collection": "Musée du Louvre, Paris",
     "description": "The passengers sing, eat and drink beneath a leafy mast while a fool sits apart from the crowd. No one seems to be steering.",
     "image": "assets/medias/paintings/hieronymus-bosch_the-ship-of-fools.jpg",
@@ -2941,13 +3650,13 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg#Licensing",
-    "imageCredit": "Hieronymus Bosch / Shonagon / Wikimedia Commons",
+    "imageCredit": "Hieronymus Bosch / Wikimedia Commons",
     "rights": "Public domain reproduction."
   },
   {
     "id": "the-sleeping-gypsy",
     "shareId": "5VTV8B",
-    "galleryIndex": 129,
+    "galleryIndex": 155,
     "title": "The Sleeping Gypsy",
     "aliases": [
       "La Bohémienne endormie",
@@ -2955,8 +3664,8 @@
     ],
     "artist": "Henri Rousseau",
     "date": "1897",
-    "movement": "Naïve art",
-    "difficulty": "Medium",
+    "movement": "Naïve Art",
+    "difficulty": "Hard",
     "collection": "Museum of Modern Art, New York",
     "description": "The lion’s stillness is more unsettling than an attack would be. Rousseau holds animal, sleeper and moonlit landscape in an improbable pause, leaving the scene suspended between danger and a strangely peaceful encounter.",
     "image": "assets/medias/paintings/henri-rousseau_the-sleeping-gypsy.jpg",
@@ -2970,10 +3679,11 @@
   {
     "id": "the-snow-storm-hannibal-and-his-army-crossing-the-alps",
     "shareId": "GTHHT2",
-    "galleryIndex": 130,
+    "galleryIndex": 156,
     "title": "The Snow Storm: Hannibal and his Army Crossing the Alps",
     "aliases": [
-      "Hannibal traversant les Alpes"
+      "Hannibal traversant les Alpes",
+      "Snow Storm: Hannibal and his Army Crossing the Alps"
     ],
     "artist": "J. M. W. Turner",
     "date": "1812",
@@ -2993,7 +3703,7 @@
     "id": "the-son-of-man",
     "shareId": "M7Q4ZP",
     "title": "The Son of Man",
-    "galleryIndex": 131,
+    "galleryIndex": 157,
     "aliases": [
       "Le fils de l’homme"
     ],
@@ -3008,17 +3718,41 @@
     "imageSource": "https://en.wikipedia.org/wiki/File:Magritte_TheSonOfMan.jpg",
     "license": "Copyrighted",
     "licenseUrl": "https://en.wikipedia.org/wiki/File:Magritte_TheSonOfMan.jpg",
-    "imageCredit": "René Magritte / Los Angeles County Museum of Art / Wikimedia Commons",
+    "imageCredit": "René Magritte / Los Angeles County Museum of Art / Wikipedia",
     "rights": "The artwork remains under copyright."
+  },
+  {
+    "id": "the-souls-of-paolo-and-francesca",
+    "shareId": "LVQPBX",
+    "galleryIndex": 158,
+    "title": "The Souls of Paolo and Francesca",
+    "aliases": [
+      "Francesca and Paolo da Rimini",
+      "Paolo and Francesca"
+    ],
+    "artist": "Gustave Doré",
+    "date": "1857",
+    "movement": "Romanticism",
+    "difficulty": "Expert",
+    "collection": "Illustration for Dante's Inferno, Canto V",
+    "description": "Dante and Virgil encounter the lovers as their souls are swept through the whirlwind of the second circle. Doré's wood engraving captures Paolo and Francesca clasped together in motion.",
+    "image": "assets/medias/paintings/gustave-dore_the-souls-of-paolo-and-francesca.jpg",
+    "source": "https://en.wikipedia.org/wiki/Francesca_da_Rimini",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Dore_Gustave_Francesca_and_Paolo_da_Rimini_Canto_5_73-75.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Dore_Gustave_Francesca_and_Paolo_da_Rimini_Canto_5_73-75.jpg#Licensing",
+    "imageCredit": "Gustave Doré / Wikimedia Commons",
+    "rights": "Public domain reproduction."
   },
   {
     "id": "the-starry-night",
     "shareId": "7L6JBF",
-    "galleryIndex": 132,
+    "galleryIndex": 159,
     "title": "The Starry Night",
     "aliases": [
       "Starry Night",
-      "De sterrennacht"
+      "De sterrennacht",
+      "La Nuit étoilée"
     ],
     "artist": "Vincent van Gogh",
     "date": "1889",
@@ -3037,15 +3771,16 @@
   {
     "id": "the-storm-on-the-sea-of-galilee",
     "shareId": "V48YTJ",
-    "galleryIndex": 133,
+    "galleryIndex": 160,
     "title": "The Storm on the Sea of Galilee",
     "aliases": [
       "Le Christ dans la tempête sur la mer de Galilée",
-      "Christ in the Storm on the Sea of Galilee"
+      "Christ in the Storm on the Sea of Galilee",
+      "De storm op het Meer van Galilea"
     ],
     "artist": "Rembrandt van Rijn",
     "date": "1633",
-    "movement": "Dutch Golden Age painting",
+    "movement": "Dutch Golden Age",
     "difficulty": "Medium",
     "collection": "Isabella Stewart Gardner Museum, Boston (stolen in 1990)",
     "description": "Rembrandt’s only painted seascape was stolen from the Gardner Museum in 1990. The drama splits the boat between panicked sailors and the calm figure of Christ; its empty frame remains a reminder of the missing work.",
@@ -3058,20 +3793,46 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-surrender-of-breda",
+    "shareId": "E92MCY",
+    "galleryIndex": 161,
+    "title": "The Surrender of Breda",
+    "aliases": [
+      "Las lanzas",
+      "La Reddition de Bréda",
+      "La rendición de Breda",
+      "The Lances"
+    ],
+    "artist": "Diego Velázquez",
+    "date": "1634–1635",
+    "movement": "Baroque",
+    "difficulty": "Hard",
+    "collection": "Museo del Prado, Madrid",
+    "description": "The Dutch commander hands over the keys to Breda, and the Spanish general Ambrogio Spinola receives him with a courteous gesture. The forest of upright lances gives the scene its alternate title, Las lanzas.",
+    "image": "assets/medias/paintings/diego-velazquez_the-surrender-of-breda.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Surrender_of_Breda",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Velazquez-The_Surrender_of_Breda.jpg#Licensing",
+    "imageCredit": "Diego Velázquez / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-swing",
     "shareId": "X2XLJ9",
-    "galleryIndex": 134,
+    "galleryIndex": 162,
     "title": "The Swing",
     "aliases": [
       "Les Hasards heureux de l’escarpolette",
-      "The Happy Accidents of the Swing"
+      "The Happy Accidents of the Swing",
+      "L’Escarpolette"
     ],
     "artist": "Jean-Honoré Fragonard",
     "date": "c. 1767",
     "movement": "Rococo",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "Wallace Collection, London",
-    "description": "A woman swings through a lush garden while a hidden admirer looks on. Playful movement and elaborate foliage exemplify the Rococo taste for theatrical romance.",
+    "description": "The flying shoe and the hidden admirer give the garden scene its playful erotic undertones. A statue of Cupid holds a finger to his lips, as though guarding the lovers' secret.",
     "image": "assets/medias/paintings/jean-honore-fragonard_the-swing.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Swing_%28Fragonard%29",
     "imageSource": "https://commons.wikimedia.org/wiki/File:The_Swing_(P430).jpg",
@@ -3083,16 +3844,19 @@
   {
     "id": "the-third-of-may-1808",
     "shareId": "ZMQNMX",
-    "galleryIndex": 135,
+    "galleryIndex": 163,
     "title": "The Third of May 1808",
     "aliases": [
       "El tres de mayo de 1808",
-      "The Third of May 1808 in Madrid"
+      "The Third of May 1808 in Madrid",
+      "El 3 de mayo de 1808 en Madrid",
+      "Los fusilamientos del tres de mayo",
+      "Le Trois Mai 1808"
     ],
     "artist": "Francisco Goya",
     "date": "1814",
     "movement": "Romanticism",
-    "difficulty": "Hard",
+    "difficulty": "Medium",
     "collection": "Museo del Prado, Madrid",
     "description": "The lantern lights the victims, not the soldiers’ faces. Goya sets an exposed human gesture against a repeated row of weapons, making the firing squad feel like a machine and the man in white painfully individual.",
     "image": "assets/medias/paintings/francisco-goya_the-third-of-may-1808.jpg",
@@ -3104,9 +3868,32 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "the-tortoise-trainer",
+    "shareId": "P3ZVLZ",
+    "galleryIndex": 164,
+    "title": "The Tortoise Trainer",
+    "aliases": [
+      "Le Dresseur de tortues",
+      "Kaplumbağa Terbiyecisi"
+    ],
+    "artist": "Osman Hamdi Bey",
+    "date": "1906",
+    "movement": "Orientalism",
+    "difficulty": "Hard",
+    "collection": "Pera Museum, Istanbul",
+    "description": "A dervish plays a reed flute as tortoises move among the objects in a richly tiled room. Osman Hamdi Bey's painting combines close observation with a quiet meditation on patience and reform.",
+    "image": "assets/medias/paintings/osman-hamdi-bey_the-tortoise-trainer.jpg",
+    "source": "https://en.wikipedia.org/wiki/The_Tortoise_Trainer",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg#Licensing",
+    "imageCredit": "Osman Hamdi Bey / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "the-tower-of-babel",
     "shareId": "BOV6J2",
-    "galleryIndex": 136,
+    "galleryIndex": 165,
     "title": "The Tower of Babel",
     "aliases": [
       "La Tour de Babel",
@@ -3115,10 +3902,10 @@
     ],
     "artist": "Pieter Bruegel the Elder",
     "date": "1563",
-    "movement": "Renaissance",
+    "movement": "Northern Renaissance",
     "difficulty": "Medium",
     "collection": "Kunsthistorisches Museum, Vienna",
-    "description": "An immense unfinished tower dominates a harbour landscape, turning the biblical story into a study of human ambition.",
+    "description": "Bruegel's immense tower recalls the architecture of the Roman Colosseum. Its carefully rendered construction details make the biblical story of human ambition feel like a plausible engineering project.",
     "image": "assets/medias/paintings/pieter-bruegel-the-elder_the-tower-of-babel.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_(Vienna)_-_Google_Art_Project.jpg",
@@ -3130,32 +3917,32 @@
   {
     "id": "the-treachery-of-images",
     "shareId": "J8X3VN",
-    "galleryIndex": 137,
+    "galleryIndex": 166,
     "title": "The Treachery of Images",
     "aliases": [
       "La Trahison des images",
       "This Is Not a Pipe",
       "Ceci n’est pas une pipe",
-      "The Wind and the Song"
+      "Ceci n'est pas une pipe"
     ],
     "artist": "René Magritte",
     "date": "1929",
     "movement": "Surrealism",
     "difficulty": "Easy",
     "collection": "Los Angeles County Museum of Art, Los Angeles",
-    "description": "This is not a pipe” challenges the distinction between an object and its representation. After all, you cannot smoke a painted pipe.",
+    "description": "Magritte reminds us that a painted pipe is not a pipe, but its representation. The familiar object and the apparently contradictory sentence invite us to question how images and words acquire meaning.",
     "image": "assets/medias/paintings/rene-magritte_the-treachery-of-images.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Treachery_of_Images",
     "imageSource": "https://en.wikipedia.org/wiki/File:MagrittePipe.jpg",
     "license": "Copyrighted",
     "licenseUrl": "https://en.wikipedia.org/wiki/File:MagrittePipe.jpg",
-    "imageCredit": "René Magritte / Los Angeles County Museum of Art / Wikimedia Commons",
+    "imageCredit": "René Magritte / Los Angeles County Museum of Art / Wikipedia",
     "rights": "The artwork remains under copyright."
   },
   {
     "id": "the-triumph-of-death",
     "shareId": "CT53SS",
-    "galleryIndex": 138,
+    "galleryIndex": 167,
     "title": "The Triumph of Death",
     "aliases": [
       "De triomf van de dood",
@@ -3164,10 +3951,10 @@
     ],
     "artist": "Pieter Bruegel the Elder",
     "date": "c. 1562",
-    "movement": "Renaissance",
+    "movement": "Northern Renaissance",
     "difficulty": "Hard",
     "collection": "Museo del Prado, Madrid",
-    "description": "An army of skeletons overwhelms a vast landscape in an allegory of the inevitability of death.",
+    "description": "Tiny episodes of disaster fill almost every corner of the landscape. Bruegel gives no social rank or occupation an escape from death, making the entire world part of the same allegory.",
     "image": "assets/medias/paintings/pieter-bruegel-the-elder_the-triumph-of-death.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Triumph_of_Death",
     "imageSource": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg",
@@ -3179,7 +3966,7 @@
   {
     "id": "the-two-fridas",
     "shareId": "F8R3KV",
-    "galleryIndex": 139,
+    "galleryIndex": 168,
     "title": "The Two Fridas",
     "aliases": [
       "Las dos Fridas",
@@ -3190,7 +3977,7 @@
     "movement": "Surrealism",
     "difficulty": "Medium",
     "collection": "Museo de Arte Moderno, Mexico City",
-    "description": "The Frida on the left wears a European-style dress and holds a small portrait of Rivera, while the Frida on the right wears traditional Tehuana attire and has her heart exposed. Painted during her divorce from Diego Rivera, this double self-portrait explores Kahlo’s dual identity and emotional suffering.",
+    "description": "Both Fridas have visible hearts connected by a blood vessel. One wears a European-style dress and the other Tehuana clothing; painted around the time of her divorce, the double portrait explores divided identity and loss.",
     "image": "assets/medias/paintings/frida-kahlo_the-two-fridas.jpg",
     "source": "https://en.wikipedia.org/wiki/The_Two_Fridas",
     "imageSource": "https://en.wikipedia.org/wiki/File:The_Two_Fridas.jpg",
@@ -3202,15 +3989,17 @@
   {
     "id": "the-wedding-at-cana",
     "shareId": "DG8497",
-    "galleryIndex": 140,
+    "galleryIndex": 169,
     "title": "The Wedding at Cana",
     "aliases": [
-      "Les Noces de Cana"
+      "Les Noces de Cana",
+      "Le nozze di Cana",
+      "The Marriage at Cana"
     ],
     "artist": "Paolo Veronese",
     "date": "1562–1563",
-    "movement": "Mannerism",
-    "difficulty": "Medium",
+    "movement": "Venetian Renaissance",
+    "difficulty": "Hard",
     "collection": "Louvre, Paris",
     "description": "Made for a monastery dining hall in Venice, this enormous banquet gave the monks painted company at mealtimes. Christ sits quietly at its centre while musicians, servants and richly dressed guests turn the miracle into a Venetian spectacle.",
     "image": "assets/medias/paintings/paolo-veronese_the-wedding-at-cana.jpg",
@@ -3224,15 +4013,16 @@
   {
     "id": "the-weeping-woman",
     "shareId": "R8V3CJ",
-    "galleryIndex": 141,
+    "galleryIndex": 170,
     "title": "The Weeping Woman",
     "aliases": [
-      "La Femme qui pleure"
+      "La Femme qui pleure",
+      "La mujer que llora"
     ],
     "artist": "Pablo Picasso",
     "date": "1937",
     "movement": "Cubism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Tate Modern, London",
     "description": "Dora Maar’s tearful face is rendered in sharp, vivid planes. This Tate canvas belongs to Picasso’s series responding to the bombing of Guernica.",
     "image": "assets/medias/paintings/pablo-picasso_the-weeping-woman.jpg",
@@ -3246,18 +4036,19 @@
   {
     "id": "the-yellow-cow",
     "shareId": "NF8WH2",
-    "galleryIndex": 142,
+    "galleryIndex": 171,
     "title": "The Yellow Cow",
     "aliases": [
       "Yellow Cow",
-      "Die gelbe Kuh"
+      "Die gelbe Kuh",
+      "La Vache jaune"
     ],
     "artist": "Franz Marc",
     "date": "1911",
     "movement": "Expressionism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Solomon R. Guggenheim Museum, New York",
-    "description": "A bright yellow cow leaps across a landscape of simplified forms and vivid contrasting colours.",
+    "description": "Marc associated yellow with feminine qualities and blue with masculine ones. The leaping cow turns an ordinary animal into an exuberant expression of his personal language of colour.",
     "image": "assets/medias/paintings/franz-marc_the-yellow-cow.jpg",
     "source": "https://en.wikipedia.org/wiki/Yellow_Cow",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Franz_Marc-The_Yellow_Cow-1911.jpg",
@@ -3269,7 +4060,7 @@
   {
     "id": "triple-self-portrait",
     "shareId": "RCKWLL",
-    "galleryIndex": 143,
+    "galleryIndex": 172,
     "title": "Triple Self-Portrait",
     "aliases": [
       "Triple Autoportrait"
@@ -3277,7 +4068,7 @@
     "artist": "Norman Rockwell",
     "date": "1960",
     "movement": "American Realism",
-    "difficulty": "Medium",
+    "difficulty": "Hard",
     "collection": "Norman Rockwell Museum, Stockbridge",
     "description": "Rockwell humorously paints an idealized version of himself, surrounded by self-portraits of four great masters: Dürer, Rembrandt, Picasso and Van Gogh.",
     "image": "assets/medias/paintings/norman-rockwell_triple-self-portrait.jpg",
@@ -3289,12 +4080,36 @@
     "rights": "The artwork remains under copyright."
   },
   {
+    "id": "vanitas-with-the-spinario",
+    "shareId": "KGZF9P",
+    "galleryIndex": 173,
+    "title": "Vanitas with the Spinario",
+    "aliases": [
+      "Vanitas Still Life with the Spinario",
+      "Vanité avec le Spinario"
+    ],
+    "artist": "Pieter Claesz",
+    "date": "1628",
+    "movement": "Dutch Golden Age",
+    "difficulty": "Expert",
+    "collection": "Rijksmuseum, Amsterdam",
+    "description": "A skull, extinguished candle and opened watch turn the still life into a meditation on mortality and passing time. A small copy of the ancient Spinario statue adds a classical note to the vanitas symbols.",
+    "image": "assets/medias/paintings/pieter-claesz_vanitas-with-the-spinario.jpg",
+    "source": "https://en.wikipedia.org/wiki/Vanitas_with_the_Spinario",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Pieter_Claeszoon_-_Vanitas.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pieter_Claeszoon_-_Vanitas.JPG#Licensing",
+    "imageCredit": "Pieter Claesz / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "venus-of-urbino",
     "shareId": "HS3DYA",
-    "galleryIndex": 144,
+    "galleryIndex": 174,
     "title": "Venus of Urbino",
     "aliases": [
-      "La Vénus d’Urbin"
+      "La Vénus d’Urbin",
+      "Venere di Urbino"
     ],
     "artist": "Titian",
     "date": "1538",
@@ -3311,20 +4126,46 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "vercingetorix-throwing-down-his-weapons-at-the-feet-of-julius-caesar",
+    "shareId": "98AVBZ",
+    "galleryIndex": 175,
+    "title": "Vercingetorix Throwing down His Weapons at the feet of Julius Caesar",
+    "aliases": [
+      "Vercingetorix Throws Down His Arms at the Feet of Julius Caesar",
+      "Vercingétorix jette ses armes aux pieds de César",
+      "Vercingetorix Surrenders to Caesar",
+      "Vercingétorix jette ses armes aux pieds de Jules César"
+    ],
+    "artist": "Lionel Royer",
+    "date": "1899",
+    "movement": "Academic Art",
+    "difficulty": "Hard",
+    "collection": "Crozatier Museum, Le Puy-en-Velay",
+    "description": "Despite his defeat at Alesia, Vercingetorix towers over the seated Caesar. Royer transforms a moment of surrender into an image of Gallic pride.",
+    "image": "assets/medias/paintings/lionel-royer_vercingetorix-throwing-down-his-weapons-at-the-feet-of-julius-caesar.jpg",
+    "source": "https://en.wikipedia.org/wiki/Lionel_Royer",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg#Licensing",
+    "imageCredit": "Lionel Royer / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "vertumnus",
     "shareId": "YFHU84",
-    "galleryIndex": 145,
+    "galleryIndex": 176,
     "title": "Vertumnus",
     "aliases": [
       "Vertumne",
-      "Vertumno"
+      "Vertumno",
+      "Vertumnus (Rudolf II)"
     ],
     "artist": "Giuseppe Arcimboldo",
     "date": "1591",
-    "movement": "Renaissance",
+    "movement": "Mannerism",
     "difficulty": "Medium",
     "collection": "Skokloster Castle, Sweden",
-    "description": "Fruit, vegetables and flowers form a portrait of Emperor Rudolf II as Vertumnus, the Roman god associated with seasonal change.",
+    "description": "The fruit and vegetables form the face of Emperor Rudolf II as Vertumnus, the Roman god of seasonal change. Arcimboldo turns the abundance of nature into an elaborate compliment to his patron.",
     "image": "assets/medias/paintings/giuseppe-arcimboldo_vertumnus.jpg",
     "source": "https://en.wikipedia.org/wiki/Vertumnus_%28Arcimboldo%29",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Vertumnus_%C3%A5rstidernas_gud_m%C3%A5lad_av_Giuseppe_Arcimboldo_1591_-_Skoklosters_slott_-_91503.jpg",
@@ -3334,20 +4175,44 @@
     "rights": "Public domain reproduction."
   },
   {
+    "id": "view-of-toledo",
+    "shareId": "KWXVK6",
+    "galleryIndex": 177,
+    "title": "View of Toledo",
+    "aliases": [
+      "Vista de Toledo",
+      "Vue de Tolède"
+    ],
+    "artist": "El Greco",
+    "date": "1596–1600",
+    "movement": "Mannerism",
+    "difficulty": "Hard",
+    "collection": "Metropolitan Museum of Art, New York",
+    "description": "Toledo rises beneath a turbulent, darkened sky, its buildings and surrounding landscape rendered in dramatic greens and blues. It is one of only two surviving landscapes painted by El Greco.",
+    "image": "assets/medias/paintings/el-greco_view-of-toledo.jpg",
+    "source": "https://en.wikipedia.org/wiki/View_of_Toledo",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:El_Greco_View_of_Toledo.jpg",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:El_Greco_View_of_Toledo.jpg#Licensing",
+    "imageCredit": "El Greco / Wikimedia Commons",
+    "rights": "Public domain reproduction."
+  },
+  {
     "id": "vitruvian-man",
     "shareId": "ARFE2T",
-    "galleryIndex": 146,
+    "galleryIndex": 178,
     "title": "Vitruvian Man",
     "aliases": [
       "L’Homme de Vitruve",
-      "Uomo vitruviano"
+      "Uomo vitruviano",
+      "L’Uomo vitruviano"
     ],
     "artist": "Leonardo da Vinci",
     "date": "c. 1490",
     "movement": "Renaissance",
     "difficulty": "Easy",
     "collection": "Gallerie dell’Accademia, Venice",
-    "description": "A figure in overlapping poses fits within a circle and a square. Leonardo’s drawing examines the proportions of the human body through art, measurement and geometry.",
+    "description": "Leonardo draws on the Roman architect Vitruvius to explore human proportions. The circle and square have different centres, allowing the overlapping poses to fit both geometric forms.",
     "image": "assets/medias/paintings/leonardo-da-vinci_vitruvian-man.jpg",
     "source": "https://en.wikipedia.org/wiki/Vitruvian_Man",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
@@ -3359,16 +4224,19 @@
   {
     "id": "wanderer-above-the-sea-of-fog",
     "shareId": "PDVC9V",
-    "galleryIndex": 147,
+    "galleryIndex": 179,
     "title": "Wanderer above the Sea of Fog",
     "aliases": [
       "Der Wanderer über dem Nebelmeer",
-      "Le Voyageur contemplant une mer de nuages"
+      "Le Voyageur contemplant une mer de nuages",
+      "Wanderer über dem Nebelmeer",
+      "Wanderer Above the Sea of Mist",
+      "Wanderer above the Mist"
     ],
     "artist": "Caspar David Friedrich",
     "date": "c. 1818",
     "movement": "Romanticism",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "collection": "Hamburger Kunsthalle, Hamburg",
     "description": "We see the view through someone who blocks part of it. The traveller’s firm silhouette promises mastery, but the sea of fog hides the ground ahead, leaving his position balanced between confidence and uncertainty.",
     "image": "assets/medias/paintings/caspar-david-friedrich_wanderer-above-the-sea-of-fog.jpg",
@@ -3382,7 +4250,7 @@
   {
     "id": "washington-crossing-the-delaware",
     "shareId": "2PM7JX",
-    "galleryIndex": 148,
+    "galleryIndex": 180,
     "title": "Washington Crossing the Delaware",
     "aliases": [],
     "artist": "Emanuel Leutze",
@@ -3390,7 +4258,7 @@
     "movement": "Romanticism",
     "difficulty": "Medium",
     "collection": "Metropolitan Museum of Art, New York",
-    "description": "Washington stands near the bow of a crowded boat as soldiers negotiate an icy river. Leutze commemorates the crossing that preceded the Battle of Trenton.",
+    "description": "Leutze painted this patriotic scene in Germany, decades after the crossing. The flag shown in the boat was adopted only after the historical event.",
     "image": "assets/medias/paintings/emanuel-leutze_washington-crossing-the-delaware.jpg",
     "source": "https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_%281851_paintings%29",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_by_Emanuel_Leutze,_MMA-NYC,_1851.jpg",
@@ -3402,16 +4270,17 @@
   {
     "id": "water-lilies",
     "shareId": "9KYBSA",
-    "galleryIndex": 149,
+    "galleryIndex": 181,
     "title": "Water Lilies",
     "aliases": [
       "Les Nymphéas",
-      "Nymphéas"
+      "Nymphéas",
+      "Water Lilies (Nymphéas)"
     ],
     "artist": "Claude Monet",
     "date": "1906",
     "movement": "Impressionism",
-    "difficulty": "Medium",
+    "difficulty": "Easy",
     "collection": "Art Institute of Chicago",
     "description": "The horizon has disappeared. Reflections, floating leaves and water share one surface, so your eye keeps shifting between looking down into a pond and looking at a sky that seems to lie beneath it.",
     "image": "assets/medias/paintings/claude-monet_water-lilies.jpg",
@@ -3425,7 +4294,7 @@
   {
     "id": "where-do-we-come-from-what-are-we-where-are-we-going",
     "shareId": "NKCTCX",
-    "galleryIndex": 150,
+    "galleryIndex": 182,
     "title": "Where Do We Come From? What Are We? Where Are We Going?",
     "aliases": [
       "D’où venons-nous ? Que sommes-nous ? Où allons-nous ?"
@@ -3447,18 +4316,20 @@
   {
     "id": "whistlers-mother",
     "shareId": "WJFCX2",
-    "galleryIndex": 151,
+    "galleryIndex": 183,
     "title": "Whistler’s Mother",
     "aliases": [
       "Arrangement in Grey and Black No. 1",
-      "Arrangement in Grey and Black No. 1: Portrait of the Artist’s Mother"
+      "Arrangement in Grey and Black No. 1: Portrait of the Artist’s Mother",
+      "Arrangement in Gray and Black No. 1",
+      "Portrait of the Artist's Mother"
     ],
     "artist": "James McNeill Whistler",
     "date": "1871",
     "movement": "Aestheticism",
     "difficulty": "Hard",
     "collection": "Musée d’Orsay, Paris",
-    "description": "The artist’s mother sits in profile within a carefully balanced interior. The formal title, Arrangement in Grey and Black No. 1, stresses colour and composition.",
+    "description": "The familiar nickname obscures Whistler's formal title, Arrangement in Grey and Black No. 1. The restrained palette and rectangular shapes make the painting as much a study of composition as a family portrait.",
     "image": "assets/medias/paintings/james-mcneill-whistler_whistlers-mother.jpg",
     "source": "https://en.wikipedia.org/wiki/Whistler%27s_Mother",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg",
@@ -3470,17 +4341,20 @@
   {
     "id": "woman-with-a-parasol",
     "shareId": "YBGAD7",
-    "galleryIndex": 152,
+    "galleryIndex": 184,
     "title": "Woman with a Parasol",
     "aliases": [
-      "La Promenade"
+      "La Promenade",
+      "Woman with a Parasol – Madame Monet and Her Son",
+      "La Femme à l’ombrelle",
+      "Madame Monet and Her Son"
     ],
     "artist": "Claude Monet",
     "date": "1875",
     "movement": "Impressionism",
     "difficulty": "Medium",
     "collection": "National Gallery of Art, Washington, D.C.",
-    "description": "Camille Monet and her son stand on a grassy rise as wind catches her veil and dress. Quick brushwork captures the shifting light of an outdoor moment.",
+    "description": "Monet painted his wife Camille and their son from a low viewpoint. The quick strokes of the veil, grass and clouds make the portrait feel like a passing encounter with the wind.",
     "image": "assets/medias/paintings/claude-monet_woman-with-a-parasol.jpg",
     "source": "https://en.wikipedia.org/wiki/Woman_with_a_Parasol_–_Madame_Monet_and_Her_Son",
     "imageSource": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg",
@@ -3492,7 +4366,7 @@
   {
     "id": "young-hare",
     "shareId": "Y3Q6HA",
-    "galleryIndex": 153,
+    "galleryIndex": 185,
     "title": "Young Hare",
     "aliases": [
       "A Young Hare",
@@ -3501,8 +4375,8 @@
     ],
     "artist": "Albrecht Dürer",
     "date": "1502",
-    "movement": "Renaissance",
-    "difficulty": "Easy",
+    "movement": "Northern Renaissance",
+    "difficulty": "Medium",
     "collection": "Albertina, Vienna",
     "description": "The fur is painstakingly observed, but the pose never feels stiff. Look for the tiny bright reflection in the eye: a minute touch brings the whole animal into alert, breathing presence.",
     "image": "assets/medias/paintings/albrecht-durer_young-hare.jpg",
@@ -3510,7 +4384,7 @@
     "imageSource": "https://commons.wikimedia.org/wiki/File:Durer_Young_Hare.jpg",
     "license": "Public domain",
     "licenseUrl": "https://commons.wikimedia.org/wiki/File:Durer_Young_Hare.jpg#Licensing",
-    "imageCredit": "Albrecht Dürer / Web Gallery of Art / Wikimedia Commons",
+    "imageCredit": "Albrecht Dürer / Wikimedia Commons",
     "rights": "Public domain reproduction."
   }
 ]
