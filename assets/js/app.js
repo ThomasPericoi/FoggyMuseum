@@ -19,6 +19,9 @@ import { FRAME_COUNT, frameFor } from "./frames.js";
 import { loadCollection } from "./collection.js";
 import { read, savedGames, write as store } from "./storage.js";
 import { copyText, linkValue } from "./share.js";
+import { initializeIcons, setIcon } from "./components/icon.js";
+
+initializeIcons();
 
 /*____________________________________ ASCII CONSOLE ART ____________________________________*/
 
@@ -278,6 +281,7 @@ function makeGuess(id) {
   const previous = state;
   state = submit(state, id, paintings);
   if (state === previous) return;
+  const missed = id !== painting.id;
   selected = null;
   byId("guess").value = "";
   closeSuggestions();
@@ -292,8 +296,9 @@ function makeGuess(id) {
   );
   saveAndRender();
   if (evaluate(state).finished) byId("reveal").focus({ preventScroll: true });
-  else if (id !== null) byId("guess").focus();
-  if (id === null) {
+  else if (!missed) byId("guess").focus();
+  if (missed) {
+    byId("guess").blur();
     if (location.hash === "#painting") byId("painting").scrollIntoView();
     else location.hash = "painting";
   }
@@ -314,6 +319,16 @@ function renderPainting({ finished, attempts }) {
 
 function render() {
   const { won, finished, attempts } = evaluate(state);
+  const today = dateInZone(daily.timezone);
+  const todayPainting = dailyPainting(daily, today);
+  const dailyDone =
+    mode === "daily" && date === today
+      ? finished
+      : savedGames(paintings, "daily").some(
+          (game) =>
+            game.painting === todayPainting && evaluate(game).finished,
+        );
+  setIcon(byId("daily-link"), dailyDone ? "check" : "daily");
   renderPainting({ finished, attempts });
   byId("artwork-actions").hidden = !finished || !imageReady;
   renderAttempts(state, painting, { won, finished, attempts });

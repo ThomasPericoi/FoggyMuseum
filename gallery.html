@@ -44,7 +44,7 @@
       <span class="museum">Museum</span>
     </a>
     <nav aria-label="Museum">
-      <a class="inline-link text-button" href="./">Back to the game</a>
+      <a class="inline-link text-button" href="./" data-icon="back">Back to the game</a>
     </nav>
   </header>
 
@@ -55,9 +55,9 @@
           <h1 id="gallery-title">Your gallery</h1>
           <p id="gallery-summary" class="gallery-summary" role="status">Hanging the paintings…</p>
         </div>
-        <button id="share-gallery" class="button primary button--arrow" type="button" hidden>Share
+        <button id="share-gallery" class="button primary" type="button" data-icon="share-external" hidden>Share
           your gallery</button>
-        <a id="gallery-play" class="button primary button--arrow" href="./" hidden>Play today’s
+        <a id="gallery-play" class="button primary" href="./" data-icon="arrow-right" hidden>Play today’s
           painting</a>
       </div>
       <p id="share-feedback" class="share-feedback" role="status"></p>
@@ -75,7 +75,7 @@
     </div>
     <section class="way-out">
       <p id="remaining" class="remaining"></p>
-      <a id="way-out-link" class="button primary button--arrow" href="./?mode=random" hidden>Sharpen
+      <a id="way-out-link" class="button primary" href="./?mode=random" data-icon="random" hidden>Sharpen
         your expertise</a>
     </section>
   </main>
@@ -149,9 +149,9 @@
         <a class="inline-link" id="art-license" target="_blank" rel="noopener noreferrer"></a>
       </p>
       <div class="result-actions">
-        <button id="work-close" class="button primary" type="button" autofocus>Back to the
+        <button id="work-close" class="button primary" type="button" data-icon="back" autofocus>Back to the
           wall</button>
-        <button id="work-pin" class="button" type="button">Pin to the top 3</button>
+        <button id="work-pin" class="button" type="button" data-icon="pin">Pin to the top 3</button>
       </div>
     </div>
   </dialog>

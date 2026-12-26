@@ -84,8 +84,8 @@
       <span class="museum">Museum</span>
     </a>
     <nav aria-label="Information">
-      <a class="inline-link text-button" href="gallery.html">Your gallery</a>
-      <button class="inline-link text-button" id="help-open">How to play</button>
+      <a class="inline-link text-button" href="gallery.html" data-icon="gallery">Your gallery</a>
+      <button class="inline-link text-button" id="help-open" data-icon="help">How to play</button>
     </nav>
   </header>
 
@@ -95,18 +95,19 @@
         <span id="exhibition">EXHIBITION No. 001</span><span class="date" id="date"></span>
       </div>
       <nav class="modes" aria-label="Game mode">
-        <a id="daily-link" href="./">Daily</a><a id="random-link" href="?mode=random">Random</a>
+        <a id="daily-link" href="./" data-icon="daily">Daily</a><a id="random-link"
+          href="?mode=random" data-icon="random">Random</a>
       </nav>
     </div>
     <div id="random-controls" class="random-controls" hidden>
       <div class="challenge-reference">
         <span class="challenge-code">ID <span id="painting-code"></span></span>
-        <button id="copy-link" class="inline-link text-button" type="button">
+        <button id="copy-link" class="inline-link text-button" type="button" data-icon="link">
           Copy link
         </button>
       </div>
-      <button id="change-random" class="inline-link text-button" type="button">
-        Another painting
+      <button id="change-random" class="inline-link text-button" type="button" data-icon="refresh">
+        Change painting
       </button>
       <p id="link-feedback" role="status" class="feedback"></p>
       <textarea id="link-output" aria-label="Copy this painting’s link" readonly hidden></textarea>
@@ -123,10 +124,10 @@
           </div>
         </figure>
         <div id="artwork-actions" class="artwork-actions" hidden>
-          <a id="see-gallery" class="button primary button--arrow" href="gallery.html" hidden>
+          <a id="see-gallery" class="button primary" href="gallery.html" data-icon="gallery" hidden>
             See it in your gallery
           </a>
-          <button id="artwork-open" class="button button--arrow" type="button">
+          <button id="artwork-open" class="button" type="button" data-icon="expand">
             View full-size artwork
           </button>
         </div>
@@ -152,10 +153,10 @@
                   aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions"
                   autocomplete="off" spellcheck="false" />
                 <button id="guess-dismiss" class="guess-dismiss" type="button"
-                  aria-label="Close suggestions and leave search" hidden>×</button>
+                  aria-label="Close suggestions and leave search" data-icon="close" hidden></button>
                 <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
               </div>
-              <button id="submit" class="button primary button--arrow" disabled>
+              <button id="submit" class="button primary" data-icon="arrow-right" disabled>
                 Submit guess
               </button>
             </div>
@@ -164,10 +165,10 @@
             Select a painting from the collection.
           </p>
           <div class="guess-actions">
-            <button id="skip" class="inline-link text-button" disabled>
+            <button id="skip" class="inline-link text-button" data-icon="skip" disabled>
               Skip a glimpse
             </button>
-            <button id="give-up" class="inline-link text-button" disabled>
+            <button id="give-up" class="inline-link text-button" data-icon="eye" disabled>
               Reveal artwork
             </button>
           </div>
@@ -189,8 +190,8 @@
             <a class="inline-link" id="art-license" target="_blank" rel="noopener noreferrer"></a>
           </p>
           <div class="result-actions">
-            <button id="share" class="button primary button--arrow">Share your visit</button><button
-              id="next-random" class="button button--arrow">
+            <button id="share" class="button primary" data-icon="share-external">Share your visit</button><button
+              id="next-random" class="button" data-icon="random">
               Discover another
             </button>
           </div>
@@ -237,7 +238,7 @@
   <dialog id="artwork-dialog" class="artwork-dialog" aria-labelledby="artwork-view-title">
     <div class="artwork-viewer-header">
       <h2 id="artwork-view-title">Full-size artwork</h2>
-      <button id="artwork-close" class="button" type="button">
+      <button id="artwork-close" class="button" type="button" data-icon="close">
         Close
       </button>
     </div>
@@ -246,7 +247,8 @@
   </dialog>
 
   <dialog id="help-dialog" aria-labelledby="help-title">
-    <button class="inline-link close text-button" data-close aria-label="Close help">
+    <button class="inline-link close text-button" data-icon="close" data-close
+      aria-label="Close help">
       Close
     </button>
     <p class="eyebrow">FoggyMuseum</p>
@@ -307,15 +309,15 @@
         harder ones clearer. Recognition varies with cultural background.
       </p>
     </details>
-    <button class="button button--arrow primary" data-close>Start looking</button>
+    <button class="button primary" data-icon="arrow-right" data-close>Start looking</button>
   </dialog>
 
   <dialog id="giveup-dialog" aria-labelledby="giveup-title">
     <h2 id="giveup-title">Reveal the artwork?</h2>
     <p>This will end your current visit and reveal the painting.</p>
     <div class="result-actions">
-      <button class="button" data-close>Keep looking</button><button
-        class="button primary button--arrow" id="confirm-giveup">Reveal painting</button>
+      <button class="button" data-icon="close" data-close>Keep looking</button><button
+        class="button primary" id="confirm-giveup" data-icon="eye">Reveal painting</button>
     </div>
   </dialog>
 

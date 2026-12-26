@@ -15,6 +15,9 @@ import {
 import { loadCollection } from "./collection.js";
 import { copyText, linkValue } from "./share.js";
 import { read, savedGames, write } from "./storage.js";
+import { initializeIcons, setButtonLabel } from "./components/icon.js";
+
+initializeIcons();
 
 /*____________________________________ GALLERY STATE AND HELPERS ____________________________________*/
 
@@ -65,9 +68,11 @@ function openWork(work, element, onPin) {
   byId("work-result").textContent =
     `${describe(work)} · ${painting.difficulty}`.toUpperCase();
   renderMuseumLabel(painting);
-  byId("work-pin").textContent = work.pinned
-    ? "Unpin from the top 3"
-    : "Pin to the top 3";
+  setButtonLabel(
+    byId("work-pin"),
+    work.pinned ? "Unpin from the top 3" : "Pin to the top 3",
+    "pin",
+  );
   byId("work-pin").onclick = () => onPin(painting.id);
   byId("work-dialog").showModal();
   byId("work-dialog").scrollTop = 0;

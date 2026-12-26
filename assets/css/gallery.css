@@ -1,5 +1,14 @@
 /*____________________________________ ENTRANCE ____________________________________*/
-/* The game's colours, reversed. --light is how any light fades from its centre. */
+
+.museum .site-header {
+  flex-wrap: wrap;
+  gap: 0 24px;
+
+  @media (min-width: 761px) {
+    gap: 24px;
+  }
+}
+
 .museum {
   --paper: #1f2321;
   --ink: #f5f1e8;
@@ -36,20 +45,20 @@
 }
 
 .entrance {
-  position: relative;
-  z-index: 1;
   max-width: calc(var(--content-width) + 2 * var(--page-gutter));
   margin: auto;
   padding: 0 var(--page-gutter);
+  position: relative;
+  z-index: 1;
 }
 
 .entrance-bar {
+  padding: 24px 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 16px 24px;
-  padding: 24px 0;
 }
 
 .gallery-summary {
@@ -61,11 +70,15 @@
 .share-feedback {
   margin: 0;
   font-size: 12px;
-  text-align: right;
-}
+  text-align: left;
 
-.share-feedback:not(:empty) {
-  padding-bottom: 16px;
+  @media (min-width: 761px) {
+    text-align: right;
+  }
+
+  &:not(:empty) {
+    padding-bottom: 16px;
+  }
 }
 
 #share-output {
@@ -74,6 +87,7 @@
 }
 
 /*____________________________________ ROOM ____________________________________*/
+
 .room {
   isolation: isolate;
   overflow-x: clip;
@@ -81,55 +95,61 @@
 
 .wall {
   --box: 220px;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
-  gap: 8px 24px;
   width: min(100% - 2 * var(--page-gutter), 1120px);
   margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 0 24px;
+
+  @media (min-width: 761px) {
+    row-gap: 8px;
+  }
 }
 
 .highlights {
   --box: 240px;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 356px), 1fr));
   padding-bottom: 56px;
-}
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 356px), 1fr));
 
-.highlights:empty {
-  min-height: 220px;
-}
+  &[data-count="3"] {
+    @media (min-width: 1160px) {
+      --widest: 1.05;
+      grid-template-columns: 1fr 1.25fr 1fr;
+    }
 
-.highlights[data-count="3"] .work:first-child {
-  grid-column: 1 / -1;
-}
+    & .work:first-child {
+      grid-column: 1 / -1;
 
-@media (min-width: 1160px) {
-  .highlights[data-count="3"] {
-    --widest: 1.05;
-    grid-template-columns: 1fr 1.25fr 1fr;
+      @media (min-width: 1160px) {
+        --box: 290px;
+        --widest: 1.2;
+        grid-area: 1 / 2;
+      }
+    }
+
+    & .work:nth-child(2) {
+      @media (min-width: 1160px) {
+        grid-area: 1 / 1;
+      }
+    }
   }
 
-  .highlights[data-count="3"] .work:first-child {
-    --box: 290px;
-    --widest: 1.2;
-    grid-area: 1 / 2;
-  }
-
-  .highlights[data-count="3"] .work:nth-child(2) {
-    grid-area: 1 / 1;
+  &:empty {
+    min-height: 220px;
   }
 }
 
 .long-gallery {
   padding-bottom: 72px;
   text-align: center;
-}
 
-.long-gallery::before {
-  content: "";
-  display: block;
-  width: min(100% - 2 * var(--page-gutter), var(--content-width));
-  margin: 0 auto 48px;
-  border-top: 1px solid var(--line);
+  &:before {
+    content: "";
+    display: block;
+    width: min(100% - 2 * var(--page-gutter), var(--content-width));
+    margin: 0 auto 48px;
+    border-top: 1px solid var(--line);
+  }
 }
 
 .long-gallery h2 {
@@ -192,8 +212,7 @@
 }
 
 /*____________________________________ TIERS ____________________________________*/
-/* Tier 1 is the best. --lamp is the strength of its picture light, --halo of the light
-   around it, --frame-gain of the light on its frame. */
+
 [data-tier="1"] {
   --frame: 32px;
   --frame-image: url("../medias/frames/gilt-0.webp");
@@ -235,107 +254,133 @@
 }
 
 /*____________________________________ ONE WORK ____________________________________*/
+
 .work {
   --lit: 0;
   --fade: opacity 0.9s ease-out;
+  min-width: 0;
+  min-height: 0;
+  padding: 84px 0 24px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-width: 0;
-  min-height: calc(var(--box) + 246px);
-  padding-top: 84px;
   text-align: center;
-}
 
-.work.lit {
-  --lit: 1;
+  @media (min-width: 761px) {
+    min-height: calc(var(--box) + 246px);
+    padding: 84px 0 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    --fade: none;
+  }
+
+  &.lit {
+    --lit: 1;
+  }
 }
 
 .work-art {
   position: relative;
+
+  &:before {
+    inset: -62% -58% -58%;
+    background: radial-gradient(50% 50% at 50% 47%, var(--light));
+    opacity: calc(var(--lit) * var(--halo));
+  }
 }
 
-.work-art::before,
-.work-light::after {
+.work-art:before,
+.work-light:after {
   content: "";
   position: absolute;
   transition: var(--fade);
   pointer-events: none;
 }
 
-.work-art::before {
-  inset: -62% -58% -58%;
-  background: radial-gradient(50% 50% at 50% 47%, var(--light));
-  opacity: calc(var(--lit) * var(--halo));
-}
-
-/* A brass picture light. Its arm runs down behind the frame. */
 .work-light {
-  position: absolute;
-  left: 50%;
   width: min(56%, 176px);
   aspect-ratio: 360 / 84;
+  position: absolute;
+  left: 50%;
   bottom: calc(100% + 9px);
   transform: translate(-50%, 43%);
   pointer-events: none;
-}
 
-.work-light::before {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  background: url("../medias/picture-light.webp") center / contain no-repeat;
-}
+  &:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: url("../medias/picture-light.webp") center / contain no-repeat;
+  }
 
-.work-light::after {
-  inset: 14% -46% -160%;
-  background: radial-gradient(50% 50% at 50% 50%, var(--light));
-  opacity: calc(var(--lit) * var(--lamp) * 0.6);
+  &:after {
+    inset: 14% -46% -160%;
+    background: radial-gradient(50% 50% at 50% 50%, var(--light));
+    opacity: calc(var(--lit) * var(--lamp) * 0.6);
+  }
 }
 
 .work-frame {
+  padding: var(--frame);
   position: relative;
   z-index: 1;
   display: block;
-  padding: var(--frame);
+  line-height: 0;
   border: 0;
   background: #1b1712;
-  line-height: 0;
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.6),
     0 10px 12px -2px rgba(0, 0, 0, 0.45),
     0 34px 38px -6px rgba(0, 0, 0, 0.6);
-}
 
-.work-frame::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border: var(--frame) solid transparent;
-  border-image: var(--frame-image) 20% round;
-  filter: brightness(var(--frame-gain));
-}
+  &:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: var(--frame) solid transparent;
+    border-image: var(--frame-image) 20% round;
+    filter: brightness(var(--frame-gain));
+  }
 
-.work .work-frame::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(16, 18, 16, 0.45);
-  opacity: calc(1 - var(--lit));
-  transition: var(--fade);
+  &:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(16, 18, 16, 0.45);
+    opacity: calc(1 - var(--lit));
+    transition: var(--fade);
+  }
 }
 
 .work-picture {
   position: relative;
   display: block;
+
+  &:before,
+  &:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  &:before {
+    background: radial-gradient(75% 85% at 50% 0, #4d4433, #1d1913 60%, #0a0907);
+    opacity: var(--lamp);
+    mix-blend-mode: color-dodge;
+  }
+
+  &:after {
+    box-shadow: inset 0 4px 6px -1px rgba(6, 4, 2, 0.5), inset 0 0 1px 1px rgba(6, 4, 2, 0.4);
+  }
 }
 
 .work-picture img {
-  display: block;
   max-width: min(calc(var(--box) * var(--widest, 1.2)), calc(100vw - 2 * var(--page-gutter) - 2 * var(--frame)));
   max-height: var(--box);
+  display: block;
 }
 
 .work:not(.hung) .work-picture img {
@@ -343,28 +388,11 @@
   height: var(--box);
 }
 
-.work-picture::before,
-.work-picture::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-}
-
-.work-picture::before {
-  background: radial-gradient(75% 85% at 50% 0, #4d4433, #1d1913 60%, #0a0907);
-  opacity: var(--lamp);
-  mix-blend-mode: color-dodge;
-}
-
-.work-picture::after {
-  box-shadow: inset 0 4px 6px -1px rgba(6, 4, 2, 0.5), inset 0 0 1px 1px rgba(6, 4, 2, 0.4);
-}
-
 .work-label {
-  position: relative;
-  z-index: 1;
   max-width: 260px;
   margin-top: 26px;
+  position: relative;
+  z-index: 1;
 }
 
 .work-label p {
@@ -381,75 +409,55 @@
   color: var(--muted);
 }
 
-.veiled::before {
+.veiled:before {
   content: "";
   width: calc(var(--box) * 0.85);
   height: var(--box);
   background: radial-gradient(closest-side, rgba(226, 232, 222, 0.3), rgba(226, 232, 222, 0));
 }
 
+.veiled {
+  padding-top: 0;
+
+  @media (min-width: 761px) {
+    padding-top: 84px;
+  }
+}
+
 /*____________________________________ CLOSER LOOK ____________________________________*/
+
 .work-dialog {
   max-width: 1000px;
+  padding: 24px;
+
+  @media (min-width: 761px) {
+    padding: 40px;
+  }
 }
 
 .work-dialog[open] {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 1fr);
+  grid-template-columns: 1fr;
   align-items: center;
-  gap: 40px;
+  gap: 28px;
+
+  @media (min-width: 761px) {
+    grid-template-columns: minmax(0, 1.2fr) minmax(260px, 1fr);
+    gap: 40px;
+  }
 }
 
 .work-stage {
-  --box: min(56vh, 460px);
+  --box: 42vh;
+  min-width: 0;
   display: flex;
   justify-content: center;
-  min-width: 0;
+
+  @media (min-width: 761px) {
+    --box: min(56vh, 460px);
+  }
 }
 
 .work-stage .work-picture img {
   max-width: 100%;
-}
-
-@media (max-width: 760px) {
-  .wall {
-    row-gap: 0;
-  }
-
-  .work {
-    min-height: 0;
-    padding-bottom: 24px;
-  }
-
-  .veiled {
-    padding-top: 0;
-  }
-
-  .share-feedback {
-    text-align: left;
-  }
-
-  .museum .site-header {
-    flex-wrap: wrap;
-    gap: 0 24px;
-  }
-
-  .work-dialog {
-    padding: 24px;
-  }
-
-  .work-dialog[open] {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-
-  .work-stage {
-    --box: 42vh;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .work {
-    --fade: none;
-  }
 }
