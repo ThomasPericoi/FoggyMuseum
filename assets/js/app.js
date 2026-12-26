@@ -291,7 +291,11 @@ function makeGuess(id) {
   );
   saveAndRender();
   if (evaluate(state).finished) byId("reveal").focus({ preventScroll: true });
-  else byId("guess").focus();
+  else if (id !== null) byId("guess").focus();
+  if (id === null) {
+    if (location.hash === "#painting") byId("painting").scrollIntoView();
+    else location.hash = "painting";
+  }
 }
 function saveAndRender() {
   write(storageKey, state);
