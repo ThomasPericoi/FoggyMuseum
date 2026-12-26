@@ -4,6 +4,7 @@ export const COUNTRIES = {
   AM: { name: "Armenia", demonyms: ["Armenian"] },
   AT: { name: "Austria", demonyms: ["Austrian"] },
   BE: { name: "Belgium", demonyms: ["Belgian", "Flemish"] },
+  BR: { name: "Brazil", demonyms: ["Brazilian"] },
   CH: { name: "Switzerland", demonyms: ["Swiss"] },
   DE: { name: "Germany", demonyms: ["German"] },
   ES: { name: "Spain", demonyms: ["Spanish"] },
