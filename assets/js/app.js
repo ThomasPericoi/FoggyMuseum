@@ -132,6 +132,7 @@ byId("copy-link").onclick = () =>
 
 function closeSuggestions() {
   byId("suggestions").hidden = true;
+  byId("guess-dismiss").hidden = true;
   byId("guess").setAttribute("aria-expanded", "false");
   byId("guess").removeAttribute("aria-activedescendant");
   active = -1;
@@ -214,11 +215,19 @@ function suggest() {
     byId("suggestions").append(item);
   }
   byId("suggestions").hidden = !matches.length;
+  byId("guess-dismiss").hidden = !matches.length;
   byId("guess").setAttribute("aria-expanded", String(!!matches.length));
   byId("hint").textContent = matches.length
     ? "Select a painting from the collection."
     : "No matching paintings. Try an artist, country, style or another title.";
 }
+byId("guess-dismiss").addEventListener("pointerdown", (event) => {
+  event.preventDefault();
+});
+byId("guess-dismiss").addEventListener("click", () => {
+  closeSuggestions();
+  byId("guess").blur();
+});
 byId("guess").addEventListener("input", suggest);
 byId("guess").addEventListener("focus", () => {
   if (!selected) suggest();
@@ -226,7 +235,10 @@ byId("guess").addEventListener("focus", () => {
 byId("guess").addEventListener("blur", () => {
   // Let a touch selection finish before the blur closes the list.
   setTimeout(() => {
-    if (!touchSelectionPending) closeSuggestions();
+    if (
+      !touchSelectionPending &&
+      document.activeElement !== byId("guess-dismiss")
+    ) closeSuggestions();
   }, 0);
 });
 byId("guess").addEventListener("keydown", (e) => {

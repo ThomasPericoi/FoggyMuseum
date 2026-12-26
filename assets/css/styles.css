@@ -393,12 +393,37 @@ main {
 .guess-input {
   border: 1px solid var(--control-edge);
   background: var(--surface);
-  padding: 12px 14px;
+  padding: 12px 44px 12px 14px;
   width: 100%;
   height: var(--control-height);
   border-radius: 0;
   color: var(--ink);
   font-size: 16px;
+}
+
+.guess-dismiss {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.guess-dismiss[hidden] {
+  display: none;
+}
+
+.guess-dismiss:hover {
+  color: var(--ink);
 }
 
 input::placeholder {
