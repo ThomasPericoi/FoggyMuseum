@@ -55,12 +55,17 @@
           <h1 id="gallery-title">Your gallery</h1>
           <p id="gallery-summary" class="gallery-summary" role="status">Hanging the paintings…</p>
         </div>
-        <button id="share-gallery" class="button primary" type="button" data-icon="share-external" hidden>Share
-          your gallery</button>
-        <a id="gallery-play" class="button primary" href="./" data-icon="arrow-right" hidden>Play today’s
-          painting</a>
+        <div class="entrance-actions">
+          <button id="share-gallery" class="button primary" type="button" data-icon="share-external" hidden>Share
+            your gallery</button>
+          <button id="reset-random" class="text-button inline-link" type="button" data-icon="trash" hidden>Reset
+            Random progress</button>
+          <a id="gallery-play" class="button primary" href="./" data-icon="arrow-right" hidden>Play today’s
+            painting</a>
+        </div>
       </div>
       <p id="share-feedback" class="share-feedback" role="status"></p>
+      <p id="reset-feedback" class="share-feedback" role="status"></p>
       <textarea id="share-output" aria-label="Copy your gallery link" readonly hidden></textarea>
     </section>
     <div class="room">

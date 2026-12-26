@@ -61,6 +61,13 @@
   gap: 16px 24px;
 }
 
+.entrance-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
 .gallery-summary {
   margin: 6px 0 0;
   font-size: 12px;

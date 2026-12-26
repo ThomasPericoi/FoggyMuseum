@@ -83,13 +83,13 @@ byId("daily-link").onclick = () => {
 /*____________________________________ RANDOM SELECTION AND STABLE CHALLENGE LINKS ____________________________________*/
 
 function randomPool(excludeId) {
-  // Avoid drawing the current work or any painting already identified on this browser.
-  const solved = new Set();
-  if (state && evaluate(state).won) solved.add(state.painting);
+  // Avoid drawing the current work or any painting with a finished game on this browser.
+  const finished = new Set();
+  if (state && evaluate(state).finished) finished.add(state.painting);
   for (const saved of savedGames(paintings))
-    if (evaluate(saved).won) solved.add(saved.painting);
+    if (evaluate(saved).finished) finished.add(saved.painting);
   return paintings.filter(
-    (item) => item.id !== excludeId && !solved.has(item.id),
+    (item) => item.id !== excludeId && !finished.has(item.id),
   );
 }
 function openRandomPainting(event) {

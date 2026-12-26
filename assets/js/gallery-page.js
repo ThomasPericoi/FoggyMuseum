@@ -112,6 +112,7 @@ function renderGallery(museum) {
   const code = linkValue(link, "works");
   const visiting = code !== null;
   const ownGames = savedGames(paintings);
+  const randomGames = savedGames(paintings, "random");
   const glimpses = visiting
     ? decodeGallery(code, paintings.length)
     : collectGlimpses(paintings, savedGames(paintings, "daily"));
@@ -151,12 +152,37 @@ function renderGallery(museum) {
     ? `${works.length} of ${plural(paintings.length, "painting")} identified, ${total.toLocaleString("en")} points.`
     : "The walls are waiting. Identify a daily painting and it will hang here.";
   byId("share-gallery").hidden = visiting || !works.length;
+  byId("reset-random").hidden = visiting || !randomGames.length;
   byId("gallery-play").hidden = !visiting && works.length > 0;
   byId("share-gallery").onclick = () =>
     shareGallery({
       works: encodeGallery(glimpses),
       ...(pins.length && { top: encodePins(paintings, pins) }),
     });
+  byId("reset-random").onclick = () => {
+    if (
+      !window.confirm(
+        "Reset Random progress only? Daily progress and your gallery will be kept.",
+      )
+    )
+      return;
+    try {
+      Object.keys(localStorage)
+        .filter(
+          (key) =>
+            key === "foggymuseum:random" ||
+            key.startsWith("foggymuseum:random:"),
+        )
+        .forEach((key) => localStorage.removeItem(key));
+    } catch {
+      byId("reset-feedback").textContent =
+        "Random progress could not be reset. Please check your browser storage and try again.";
+      return;
+    }
+    byId("reset-feedback").textContent =
+      "Random progress reset. Daily progress and your gallery are unchanged.";
+    renderGallery(museum);
+  };
   byId("work-pin").hidden = visiting;
 
   byId("highlights").replaceChildren(...highlights.map(hang));
