@@ -659,6 +659,14 @@ input::placeholder {
   color: var(--muted);
 }
 
+#new-exhibition-status:empty {
+  margin: 0;
+}
+
+.next-exhibition .button {
+  margin-top: 14px;
+}
+
 .site-footer {
   padding: 8px var(--page-gutter) 20px;
   display: flex;

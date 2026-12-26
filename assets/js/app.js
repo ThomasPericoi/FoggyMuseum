@@ -517,14 +517,27 @@ async function start() {
   let deadline = nextDailyTime(daily.timezone);
   function tick() {
     const now = Date.now();
+    const today = dateInZone(daily.timezone, now);
+    const newerExhibition = mode === "daily" && date < today;
+    byId("next-exhibition-countdown").hidden = newerExhibition;
+    byId("today-link").hidden = !newerExhibition;
+    byId("today-link").href = `?daily=${today}`;
+    const message = newerExhibition
+      ? "A new exhibition is available. You can finish your current visit."
+      : "";
+    if (byId("new-exhibition-status").textContent !== message)
+      byId("new-exhibition-status").textContent = message;
     if (now >= deadline) deadline = nextDailyTime(daily.timezone, now);
     const minutes = Math.ceil((deadline - now) / 60000);
     const hours = Math.floor(minutes / 60);
     byId("countdown").textContent = `${hours}h ${String(minutes % 60).padStart(2, "0")}m`;
-    byId("today-link").hidden = mode !== "daily" || date === dateInZone(daily.timezone);
   }
   tick();
   setInterval(tick, 1000);
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) tick();
+  });
+  window.addEventListener("pageshow", tick);
 }
 start().catch((error) => {
   byId("image-loading").textContent = error.message;
