@@ -45,6 +45,7 @@ let paintings,
   selected = null,
   active = -1,
   touchSelectionPending = false,
+  touchSelectionTimer,
   imageReady = false;
 function write(key, value) {
   if (!store(key, value)) byId("storage-warning").hidden = false;
@@ -131,6 +132,8 @@ byId("copy-link").onclick = () =>
 /*____________________________________ SEARCH AND KEYBOARD INTERACTION ____________________________________*/
 
 function closeSuggestions() {
+  clearTimeout(touchSelectionTimer);
+  touchSelectionPending = false;
   byId("suggestions").hidden = true;
   byId("guess-dismiss").hidden = true;
   byId("guess").setAttribute("aria-expanded", "false");
@@ -179,39 +182,37 @@ function suggest() {
       ` · ${p.date} · ${p.movement}`,
     );
     item.append(title, detail);
-    let touchStart;
+    let touchPointerId;
     item.onpointerdown = (event) => {
-      // Keep the input focused while a suggestion is being chosen.
-      event.preventDefault();
       if (event.pointerType === "touch") {
+        clearTimeout(touchSelectionTimer);
         touchSelectionPending = true;
-        touchStart = {
-          id: event.pointerId,
-          x: event.clientX,
-          y: event.clientY,
-        };
-      }
+        touchPointerId = event.pointerId;
+      } else event.preventDefault();
     };
     item.onpointerup = (event) => {
-      if (event.pointerType !== "touch" || touchStart?.id !== event.pointerId)
+      if (event.pointerType !== "touch" || touchPointerId !== event.pointerId)
         return;
-      const moved = Math.hypot(
-        event.clientX - touchStart.x,
-        event.clientY - touchStart.y,
-      );
-      touchStart = null;
-      touchSelectionPending = false;
-      // Fallback for mobile browsers that suppress click when pointerdown is canceled.
-      if (moved < 12) choose(i);
-      else if (document.activeElement !== byId("guess")) closeSuggestions();
+      touchPointerId = null;
+      touchSelectionTimer = setTimeout(() => {
+        touchSelectionPending = false;
+        if (document.activeElement !== byId("guess")) closeSuggestions();
+      }, 1000);
     };
     item.onpointercancel = () => {
-      touchStart = null;
+      touchPointerId = null;
+      clearTimeout(touchSelectionTimer);
       touchSelectionPending = false;
       if (document.activeElement !== byId("guess")) closeSuggestions();
     };
     item.onpointermove = () => highlight(i);
-    item.onclick = () => choose(i);
+    item.onclick = (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      clearTimeout(touchSelectionTimer);
+      touchSelectionPending = false;
+      choose(i);
+    };
     byId("suggestions").append(item);
   }
   byId("suggestions").hidden = !matches.length;
