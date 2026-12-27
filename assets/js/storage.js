@@ -34,3 +34,15 @@ export function savedGames(paintings, mode = "") {
     return [];
   }
 }
+
+/** Clear only Random saves; Daily games and gallery pins remain untouched. */
+export function resetRandom() {
+  try {
+    Object.keys(localStorage)
+      .filter((key) => key === "foggymuseum:random" || key.startsWith("foggymuseum:random:"))
+      .forEach((key) => localStorage.removeItem(key));
+    return true;
+  } catch {
+    return false;
+  }
+}

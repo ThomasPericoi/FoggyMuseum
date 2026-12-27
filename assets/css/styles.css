@@ -12,6 +12,17 @@
   --muted: #62685f;
   --font-body: Arial, Helvetica, sans-serif;
   --font-display: Georgia, "Times New Roman", serif;
+  --text-micro: 0.5625rem;
+  --text-caption: 0.625rem;
+  --text-small: 0.6875rem;
+  --text-label: 0.75rem;
+  --text-control: 0.8125rem;
+  --text-body: 0.875rem;
+  --text-lead: 1rem;
+  --text-subheading: 1.25rem;
+  --text-heading: 1.5rem;
+  --text-title: 1.75rem;
+  --text-display: 2rem;
   --content-width: 1000px;
   --form-width: 620px;
   --control-height: 48px;
@@ -19,7 +30,7 @@
   --line: #d5d1c4;
   --brass: #9a8458;
 
-  @media (min-width: 1500px) {
+  @media (min-width: 1200px) {
     --content-width: 1120px;
   }
 }
@@ -38,7 +49,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 14px/1.6 var(--font-body);
+  font: var(--text-body)/1.6 var(--font-body);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -117,11 +128,11 @@ textarea:focus-visible {
 
 .wordmark {
   font-family: var(--font-display);
-  font-size: 24px;
+  font-size: var(--text-heading);
   letter-spacing: -1.3px;
 
   @media (min-width: 761px) {
-    font-size: 31px;
+    font-size: var(--text-display);
   }
 }
 
@@ -143,14 +154,10 @@ textarea:focus-visible {
   gap: 26px;
 }
 
-a.text-button {
-  display: inline-flex;
-  align-items: center;
-}
-
 .eyebrow {
-  font-size: 10px;
+  font-size: var(--text-caption);
   letter-spacing: 2px;
+  text-transform: uppercase;
   font-weight: 600;
   color: var(--green);
   margin: 0 0 15px;
@@ -165,22 +172,22 @@ h2 {
 }
 
 h1 {
-  font-size: 29px;
+  font-size: var(--text-title);
   margin: 0;
   letter-spacing: -1px;
 
   @media (min-width: 761px) {
-    font-size: 34px;
+    font-size: var(--text-display);
     letter-spacing: -1.5px;
   }
 }
 
 h2 {
-  font-size: 29px;
+  font-size: var(--text-title);
   margin: 8px 0 16px;
 
   @media (min-width: 761px) {
-    font-size: 35px;
+    font-size: var(--text-display);
   }
 }
 
@@ -211,12 +218,12 @@ main {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 9px;
+  font-size: var(--text-micro);
   letter-spacing: 1px;
 
   @media (min-width: 761px) {
     gap: 12px;
-    font-size: 10px;
+    font-size: var(--text-caption);
     letter-spacing: 1.4px;
   }
 }
@@ -226,7 +233,7 @@ main {
   display: none;
   color: var(--muted);
   letter-spacing: 0;
-  font-size: 11px;
+  font-size: var(--text-small);
 
   @media (min-width: 761px) {
     display: initial;
@@ -248,7 +255,7 @@ main {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
   border-bottom: 2px solid transparent;
   transition: color var(--motion-fast) ease;
@@ -326,7 +333,7 @@ main {
     min-width: 0;
     padding: 10px 8px;
     flex: 1 1 0;
-    font-size: 12px;
+    font-size: var(--text-label);
   }
 
   @media (min-width: 761px) {
@@ -337,13 +344,9 @@ main {
       min-width: initial;
       padding: 12px 20px;
       flex: 0 1 auto;
-      font-size: 13px;
+      font-size: var(--text-control);
     }
   }
-}
-
-#artwork-open {
-  min-height: 44px;
 }
 
 .artwork-image {
@@ -363,7 +366,7 @@ main {
     max-height: 480px;
   }
 
-  @media (min-width: 1500px) {
+  @media (min-width: 1200px) {
     max-height: 520px;
   }
 }
@@ -393,7 +396,7 @@ main {
   align-items: center;
   margin: 12px 0 20px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-small);
 
   @media (min-width: 761px) {
     margin: 18px 0 26px;
@@ -426,12 +429,12 @@ main {
   margin-bottom: 14px;
   display: block;
   font-family: var(--font-display);
-  font-size: 25px;
+  font-size: var(--text-heading);
   letter-spacing: -0.4px;
 
   @media (min-width: 761px) {
     margin-bottom: 18px;
-    font-size: 32px;
+    font-size: var(--text-display);
   }
 }
 
@@ -456,7 +459,7 @@ main {
   height: var(--control-height);
   padding: 12px 44px 12px 14px;
   color: var(--ink);
-  font-size: 16px;
+  font-size: var(--text-control);
   border: 1px solid var(--control-edge);
   border-radius: 0;
   background: var(--surface);
@@ -471,16 +474,12 @@ main {
   display: grid;
   place-items: center;
   color: var(--muted);
-  font-size: 24px;
+  font-size: var(--text-heading);
   line-height: 1;
   border: 0;
   background: transparent;
   transform: translateY(-50%);
   cursor: pointer;
-
-  &[hidden] {
-    display: none;
-  }
 
   &:hover {
     color: var(--ink);
@@ -506,13 +505,13 @@ input::placeholder {
   justify-content: center;
   gap: 8px;
   color: var(--button-ink);
-  font-size: 13px;
+  font-size: var(--text-control);
   line-height: 1.4;
   text-align: center;
   border: 1px solid var(--button-edge);
   border-radius: 0;
   background: var(--button-fill);
-  transition: background-color var(--motion-fast) ease, color var(--motion-fast) ease, border-color var(--motion-fast) ease;
+  transition: background-color var(--motion-fast) ease, color var(--motion-fast) ease;
 
   &.primary {
     --button-ink: #fff;
@@ -563,18 +562,15 @@ input::placeholder {
 .text-button {
   min-height: 44px;
   padding: 8px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: var(--text-label);
   line-height: 1.4;
   border: 0;
   border-radius: 0;
   background: transparent;
-
-  &[data-icon] {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-  }
 }
 
 .suggestions {
@@ -596,7 +592,7 @@ input::placeholder {
 .suggestions li {
   min-height: 54px;
   padding: 10px 14px;
-  font-size: 13px;
+  font-size: var(--text-control);
   border-bottom: 1px solid var(--line);
   cursor: pointer;
 
@@ -612,7 +608,7 @@ input::placeholder {
 .suggestions small {
   display: block;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-small);
 }
 
 .country {
@@ -632,14 +628,17 @@ input::placeholder {
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
-  border-top: 1px solid var(--line);
+
+  &:not(:first-child) {
+    border-top: 1px solid var(--line);
+  }
 }
 
 .feedback {
   margin: 12px 0;
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--green);
 }
 
@@ -655,7 +654,7 @@ input::placeholder {
 
 .next-exhibition p {
   margin: 7px 0 0;
-  font-size: 11px;
+  font-size: var(--text-small);
   color: var(--muted);
 }
 
@@ -683,11 +682,11 @@ input::placeholder {
   align-items: center;
   color: var(--ink);
   font-family: "DynaPuff", system-ui, sans-serif;
-  font-size: 12px;
+  font-size: var(--text-label);
   font-weight: 700;
 
   @media (min-width: 575px) {
-    font-size: 16px;
+    font-size: var(--text-lead);
   }
 
   &:hover,
@@ -739,30 +738,30 @@ input::placeholder {
 
 .artist {
   margin: 0 0 8px;
-  font-size: 16px;
+  font-size: var(--text-lead);
 }
 
 .collection {
   margin: 0;
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
 }
 
 .description {
   max-width: 520px;
   margin: 20px 0;
-  font-size: 13px;
+  font-size: var(--text-control);
   color: #565e54;
 }
 
 .source {
-  font-size: 11px;
+  font-size: var(--text-small);
 }
 
 .image-credit {
   margin: 8px 0 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-small);
   line-height: 1.6;
 }
 
@@ -848,16 +847,16 @@ dialog {
 }
 
 .random-controls .text-button {
-  font-size: 11px;
+  font-size: var(--text-small);
 
   @media (min-width: 761px) {
-    font-size: 12px;
+    font-size: var(--text-label);
   }
 }
 
 .artwork-viewer-header h2 {
   margin: 0;
-  font-size: 20px;
+  font-size: var(--text-subheading);
   letter-spacing: 0;
 }
 
@@ -870,7 +869,7 @@ dialog {
 
 #artwork-fullscreen {
   max-width: 100%;
-  max-height: calc(100dvh - 120px);
+  max-height: calc(100dvh - 150px);
   object-fit: contain;
 }
 
@@ -879,13 +878,13 @@ dialog {
   min-height: 1.6em;
   margin: 0;
   text-align: center;
-  font-size: 12px;
+  font-size: var(--text-label);
   color: #d0d2ca;
 }
 
 dialog p,
 dialog li {
-  font-size: 13px;
+  font-size: var(--text-control);
   color: #596052;
 }
 
@@ -953,14 +952,14 @@ dialog ol {
 
 .challenge-code {
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-small);
   white-space: nowrap;
 }
 
 #painting-code {
   margin-left: 8px;
   color: var(--ink);
-  font: 12px monospace;
+  font: var(--text-label) monospace;
   letter-spacing: 1px;
 }
 
@@ -973,7 +972,6 @@ dialog ol {
 .difficulty {
   margin: 0;
   color: var(--muted);
-  letter-spacing: 1.6px;
   font-weight: 400;
   text-transform: uppercase;
 }
@@ -984,6 +982,7 @@ dialog ol {
 }
 
 #art-title {
+  font-style: italic;
   overflow-wrap: anywhere;
 }
 
@@ -1010,7 +1009,7 @@ dialog ol {
 .input-hint {
   margin: 10px 0 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: var(--text-small);
 }
 
 .guess-actions {
@@ -1042,12 +1041,12 @@ dialog ol {
 
 .difficulty-guide summary {
   color: var(--green);
-  font-size: 12px;
+  font-size: var(--text-label);
   cursor: pointer;
 }
 
 .difficulty-guide dl {
-  font-size: 12px;
+  font-size: var(--text-label);
 }
 
 .difficulty-guide dl div {
@@ -1067,7 +1066,10 @@ dialog ol {
     scroll-behavior: auto;
   }
 
-  * {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
     transition: none !important;
   }
 }

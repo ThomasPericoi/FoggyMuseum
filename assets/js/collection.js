@@ -1,23 +1,22 @@
-import { COUNTRIES } from "./countries.js";
-import { validDate } from "./game.js";
+import { BLUR_SCALE, validDate } from "./game.js";
 
 /*____________________________________ ARTIST COUNTRIES ____________________________________*/
 
-function countriesOf(artist, artists) {
-  const codes = artists[artist];
-  if (!codes?.length) throw Error(`No country is recorded for ${artist}.`);
+function countriesOf(artist, artists, countries) {
+  const codes = artists?.[artist];
+  if (!Array.isArray(codes) || !codes.length) throw Error(`No country is recorded for ${artist}.`);
   return codes.map((code) => {
-    if (!COUNTRIES[code])
+    if (!countries[code])
       throw Error(`Unknown country code ${code} for ${artist}.`);
-    return { code, ...COUNTRIES[code] };
+    return { code, ...countries[code] };
   });
 }
 
 /*____________________________________ COLLECTION LOADING ____________________________________*/
 
 export async function loadCollection() {
-  const [paintings, daily, artists] = await Promise.all(
-    ["paintings", "daily", "artists"].map(async (name) => {
+  const [paintings, daily, artists, countries] = await Promise.all(
+    ["paintings", "daily", "artists", "countries"].map(async (name) => {
       const response = await fetch(`assets/data/${name}.json`, { cache: "no-cache" });
       if (!response.ok)
         throw Error(
@@ -27,12 +26,26 @@ export async function loadCollection() {
     }),
   );
   if (
+    !Array.isArray(paintings) || !paintings.length ||
+    !paintings.every((painting) => painting &&
+      [painting.id, painting.title, painting.artist, painting.image]
+        .every((value) => typeof value === "string" && value.trim()) &&
+      /^[A-Z2-9]{6}$/.test(painting.shareId) &&
+      Object.hasOwn(BLUR_SCALE, painting.difficulty) &&
+      Array.isArray(painting.aliases) &&
+      painting.aliases.every((alias) => typeof alias === "string")
+    )
+  ) throw Error("The collection is unavailable.");
+  const ids = new Set(paintings.map(({ id }) => id));
+  const shareIds = new Set(paintings.map(({ shareId }) => shareId));
+  if (ids.size !== paintings.length || shareIds.size !== paintings.length)
+    throw Error("The collection contains duplicate identifiers.");
+  if (
     !daily || !validDate(daily.startDate) ||
     typeof daily.timezone !== "string" || !daily.timezone ||
     !Array.isArray(daily.rotation) || !daily.rotation.length ||
     new Set(daily.rotation).size !== daily.rotation.length ||
-    !Array.isArray(paintings) ||
-    !daily.rotation.every((id) => paintings.some((painting) => painting.id === id))
+    !daily.rotation.every((id) => ids.has(id))
   ) throw Error("The daily configuration is unavailable.");
   const indices = paintings.map(({ galleryIndex }) => galleryIndex);
   if (
@@ -43,7 +56,7 @@ export async function loadCollection() {
   return {
     paintings: paintings.map((painting) => ({
       ...painting,
-      countries: countriesOf(painting.artist, artists),
+      countries: countriesOf(painting.artist, artists, countries),
     })),
     daily,
   };

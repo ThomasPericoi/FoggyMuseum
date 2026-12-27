@@ -10,7 +10,7 @@
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&amp;display=swap" />
   <link rel="icon" href="favicon.svg?v=6" type="image/svg+xml" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
   <script defer src="assets/js/ascii-printer.min.js"></script>
   <script type="module" src="assets/js/app.js"></script>
 
@@ -37,18 +37,18 @@
   <meta property="og:description"
     content="One painting. Five chances. Discover a masterpiece, one glimpse at a time." />
   <meta property="og:image"
-    content="https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png?v=2" />
+    content="https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="White FoggyMuseum wordmark over a blurred Mona Lisa." />
+  <meta property="og:image:alt" content="White Foggy Museum wordmark over a blurred Mona Lisa." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Foggy Museum - Art comes into focus" />
   <meta name="twitter:description"
     content="One painting. Five chances. Discover a masterpiece, one glimpse at a time." />
   <meta name="twitter:image"
-    content="https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png?v=2" />
-  <meta name="twitter:image:alt" content="White FoggyMuseum wordmark over a blurred Mona Lisa." />
+    content="https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png" />
+  <meta name="twitter:image:alt" content="White Foggy Museum wordmark over a blurred Mona Lisa." />
 
   <!-- Chrome Theme -->
   <meta name="theme-color" content="#f5f1e8" />
@@ -64,7 +64,7 @@
       "applicationCategory": "GameApplication",
       "operatingSystem": "Any",
       "inLanguage": "en",
-      "image": "https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png?v=2",
+      "image": "https://foggy-museum.thomaspericoi.com/assets/medias/social-preview.png",
       "author": {
         "@type": "Person",
         "name": "Thomas Pericoi",
@@ -89,7 +89,7 @@
     </nav>
   </header>
 
-  <main aria-label="FoggyMuseum art guessing game">
+  <main aria-label="Foggy Museum art guessing game">
     <div class="exhibition-bar">
       <div class="exhibition-name">
         <span id="exhibition">EXHIBITION No. 001</span><span class="date" id="date"></span>
@@ -98,19 +98,6 @@
         <a id="daily-link" href="./" data-icon="daily">Daily</a><a id="random-link"
           href="?mode=random" data-icon="random">Random</a>
       </nav>
-    </div>
-    <div id="random-controls" class="random-controls" hidden>
-      <div class="challenge-reference">
-        <span class="challenge-code">ID <span id="painting-code"></span></span>
-        <button id="copy-link" class="inline-link text-button" type="button" data-icon="link">
-          Copy link
-        </button>
-      </div>
-      <button id="change-random" class="inline-link text-button" type="button" data-icon="refresh">
-        Change painting
-      </button>
-      <p id="link-feedback" role="status" class="feedback"></p>
-      <textarea id="link-output" aria-label="Copy this painting’s link" readonly hidden></textarea>
     </div>
     <div class="exhibition-room">
       <section class="gallery" aria-label="The painting">
@@ -124,12 +111,12 @@
           </div>
         </figure>
         <div id="artwork-actions" class="artwork-actions" hidden>
-          <a id="see-gallery" class="button primary" href="gallery.html" data-icon="gallery" hidden>
-            See it in your gallery
-          </a>
-          <button id="artwork-open" class="button" type="button" data-icon="expand">
+          <button id="artwork-open" class="button primary" type="button" data-icon="expand">
             View full-size artwork
           </button>
+          <a id="see-gallery" class="button" href="gallery.html" data-icon="gallery" hidden>
+            See it in your gallery
+          </a>
         </div>
         <div id="image-error" class="image-status" hidden>
           <p>The painting couldn’t be loaded.</p>
@@ -190,10 +177,9 @@
             <a class="inline-link" id="art-license" target="_blank" rel="noopener noreferrer"></a>
           </p>
           <div class="result-actions">
-            <button id="share" class="button primary" data-icon="share-external">Share your visit</button><button
-              id="next-random" class="button" data-icon="random">
-              Discover another
-            </button>
+            <button id="share" class="button primary" data-icon="share-external">Share your
+              visit</button>
+            <button id="next-random" class="button" data-icon="random">Discover another</button>
           </div>
           <textarea id="share-text" aria-label="Copy your result" readonly hidden></textarea>
         </div>
@@ -204,10 +190,25 @@
         </p>
       </section>
     </div>
+    <div id="random-controls" class="random-controls" hidden>
+      <div class="challenge-reference">
+        <span class="challenge-code">ID <span id="painting-code"></span></span>
+        <button id="copy-link" class="inline-link text-button" type="button" data-icon="link">
+          Copy link
+        </button>
+      </div>
+      <button id="change-random" class="inline-link text-button" type="button" data-icon="refresh">
+        Change painting
+      </button>
+      <p id="link-feedback" role="status" class="feedback"></p>
+      <textarea id="link-output" aria-label="Copy this painting’s link" readonly hidden></textarea>
+    </div>
     <div class="next-exhibition">
-      <p id="next-exhibition-countdown">Next exhibition opens in <span id="countdown">—</span> · Louvre time (Paris)</p>
+      <p id="next-exhibition-countdown">Next exhibition opens in <span id="countdown">—</span> ·
+        Louvre time (Paris)</p>
       <p id="new-exhibition-status" role="status" aria-atomic="true"></p>
-      <a class="button primary button--arrow" id="today-link" href="./" hidden>Visit today’s exhibition</a>
+      <a class="button primary button--arrow" id="today-link" href="./" hidden>Visit today’s
+        exhibition</a>
     </div>
   </main>
 
@@ -252,7 +253,7 @@
       aria-label="Close help">
       Close
     </button>
-    <p class="eyebrow">FoggyMuseum</p>
+    <p class="eyebrow">How to wander the Foggy Museum</p>
     <h2 id="help-title"><em>Art comes into focus</em></h2>
 
     <p>
@@ -274,16 +275,11 @@
     </ol>
     <p>
       Daily exhibitions change at midnight in Paris. Random mode is always
-      open. In Random mode, copy the painting’s link to challenge a friend.
-      Your game progress is saved on this browser.
+      open. Your game progress is saved on this browser.
     </p>
     <p>
       Every daily painting you identify hangs in your gallery. Early guesses and
       harder paintings score more, and earn richer frames and more light.
-    </p>
-    <p>
-      After the reveal, select “View full-size artwork” to see the painting at
-      full screen.
     </p>
     <details class="difficulty-guide">
       <summary>About the difficulty levels</summary>
@@ -317,8 +313,8 @@
     <h2 id="giveup-title">Reveal the artwork?</h2>
     <p>This will end your current visit and reveal the painting.</p>
     <div class="result-actions">
-      <button class="button" data-icon="close" data-close>Keep looking</button><button
-        class="button primary" id="confirm-giveup" data-icon="eye">Reveal painting</button>
+      <button class="button" data-icon="close" data-close>Keep looking</button>
+      <button class="button primary" id="confirm-giveup" data-icon="eye">Reveal painting</button>
     </div>
   </dialog>
 

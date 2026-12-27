@@ -9,11 +9,18 @@ export function linkValue(params, name) {
 
 const CLIPBOARD_TIMEOUT = 1000;
 
-function writeClipboard(text) {
-  return Promise.race([
-    navigator.clipboard.writeText(text),
-    new Promise((_, reject) => setTimeout(reject, CLIPBOARD_TIMEOUT)),
-  ]);
+async function writeClipboard(text) {
+  let timeout;
+  try {
+    await Promise.race([
+      navigator.clipboard.writeText(text),
+      new Promise((_, reject) => {
+        timeout = setTimeout(() => reject(new Error("Clipboard timeout")), CLIPBOARD_TIMEOUT);
+      }),
+    ]);
+  } finally {
+    clearTimeout(timeout);
+  }
 }
 
 /*____________________________________ TEXT SHARING ____________________________________*/
@@ -36,7 +43,11 @@ export async function copyText(text, output) {
     output.value = text;
     output.focus();
     output.select();
-    if (!document.execCommand("copy")) return false;
+    try {
+      if (!document.execCommand("copy")) return false;
+    } catch {
+      return false;
+    }
     output.hidden = true;
     trigger?.focus({ preventScroll: true });
     return true;

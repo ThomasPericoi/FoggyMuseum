@@ -14,7 +14,7 @@ import {
 } from "./gallery.js";
 import { loadCollection } from "./collection.js";
 import { copyText, linkValue } from "./share.js";
-import { read, savedGames, write } from "./storage.js";
+import { read, resetRandom, savedGames, write } from "./storage.js";
 import { initializeIcons, setButtonLabel } from "./components/icon.js";
 
 initializeIcons();
@@ -53,6 +53,7 @@ function renderWork(work, onPin) {
   image.src = painting.image;
   image.alt = `${painting.title}, ${painting.artist}`;
   element.querySelector(".work-title").textContent = painting.title;
+  element.querySelector(".work-artist").textContent = painting.artist;
   element.querySelector(".work-score").textContent = describe(work);
   element.querySelector(".work-frame").onclick = () => openWork(work, element, onPin);
   lightSwitch.observe(element);
@@ -105,6 +106,7 @@ function savedPins() {
 }
 
 function renderGallery(museum) {
+  lightSwitch.disconnect();
   const { daily } = museum;
   // Shared links use permanent indices, independently of catalogue sorting.
   const paintings = [...museum.paintings].sort((a, b) => a.galleryIndex - b.galleryIndex);
@@ -136,7 +138,11 @@ function renderGallery(museum) {
   );
   const hang = (work) =>
     renderWork({ ...work, pinned: pins.includes(work.painting.id) }, (id) => {
-      write(PINS_KEY, togglePin(pins, id));
+      if (!write(PINS_KEY, togglePin(pins, id))) {
+        byId("work-dialog").close();
+        byId("share-feedback").textContent = "Your pinned paintings could not be saved. Please check your browser storage.";
+        return;
+      }
       byId("work-dialog").close();
       renderGallery(museum);
       document.querySelector(`[data-painting="${id}"] .work-frame`).focus();
@@ -166,15 +172,7 @@ function renderGallery(museum) {
       )
     )
       return;
-    try {
-      Object.keys(localStorage)
-        .filter(
-          (key) =>
-            key === "foggymuseum:random" ||
-            key.startsWith("foggymuseum:random:"),
-        )
-        .forEach((key) => localStorage.removeItem(key));
-    } catch {
+    if (!resetRandom()) {
       byId("reset-feedback").textContent =
         "Random progress could not be reset. Please check your browser storage and try again.";
       return;

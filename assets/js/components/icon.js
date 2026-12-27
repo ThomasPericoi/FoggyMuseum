@@ -15,7 +15,9 @@ function createIcon(name) {
 }
 
 export function setIcon(element, name) {
-  element.querySelector(":scope > .icon")?.remove();
+  const current = element.querySelector(":scope > .icon");
+  if (current?.querySelector("use")?.getAttribute("href") === `${ICON_SPRITE.href}#${name}`) return;
+  current?.remove();
   element.append(createIcon(name));
 }
 

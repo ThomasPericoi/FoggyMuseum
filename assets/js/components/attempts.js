@@ -17,6 +17,6 @@ export function renderAttempts(state, painting, { won, finished, attempts }) {
   byId("attempt-label").textContent = finished
     ? won
       ? `Identified in ${attempts} of 5`
-      : "The full picture"
+      : "Not identified"
     : `Glimpse ${attempts + 1} of 5`;
 }

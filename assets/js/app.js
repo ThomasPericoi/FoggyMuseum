@@ -17,7 +17,7 @@ import {
 } from "./game.js";
 import { FRAME_COUNT, frameFor } from "./frames.js";
 import { loadCollection } from "./collection.js";
-import { read, savedGames, write as store } from "./storage.js";
+import { read, resetRandom, savedGames, write as store } from "./storage.js";
 import { copyText, linkValue } from "./share.js";
 import { initializeIcons, setIcon } from "./components/icon.js";
 
@@ -61,11 +61,6 @@ const announce = (message) => {
 
 byId("help-open").onclick = () => byId("help-dialog").showModal();
 
-try {
-  localStorage.removeItem("foggymuseum:results");
-} catch {
-  // Storage may be disabled; the game still works for the current visit.
-}
 for (const button of document.querySelectorAll("[data-close]"))
   button.onclick = () => button.closest("dialog").close();
 byId("give-up").onclick = () => byId("giveup-dialog").showModal();
@@ -83,14 +78,22 @@ byId("daily-link").onclick = () => {
 /*____________________________________ RANDOM SELECTION AND STABLE CHALLENGE LINKS ____________________________________*/
 
 function randomPool(excludeId) {
-  // Avoid drawing the current work or any painting with a finished game on this browser.
-  const finished = new Set();
-  if (state && evaluate(state).finished) finished.add(state.painting);
-  for (const saved of savedGames(paintings))
-    if (evaluate(saved).finished) finished.add(saved.painting);
-  return paintings.filter(
-    (item) => item.id !== excludeId && !finished.has(item.id),
+  // Random has its own cycle, independent of Daily progress.
+  const finished = new Set(
+    savedGames(paintings, "random")
+      .filter((saved) => evaluate(saved).finished)
+      .map((saved) => saved.painting),
   );
+  let pool = paintings.filter((item) => !finished.has(item.id));
+  if (!pool.length) {
+    if (!resetRandom()) {
+      byId("storage-warning").hidden = false;
+      return [];
+    }
+    pool = paintings;
+  }
+  const alternatives = pool.filter((item) => item.id !== excludeId);
+  return alternatives.length ? alternatives : pool;
 }
 function openRandomPainting(event) {
   event?.preventDefault();
@@ -98,7 +101,7 @@ function openRandomPainting(event) {
   const pool = randomPool(painting?.id);
   if (!pool.length) {
     announce(
-      "No new paintings left to draw. You can still revisit a challenge through its shared link.",
+      "Random progress could not be reset. Please check your browser storage and try again.",
     );
     return;
   }
@@ -286,18 +289,15 @@ function makeGuess(id) {
   byId("guess").value = "";
   closeSuggestions();
   announce(
-    id === painting.id
-      ? "The painting is revealed."
-      : evaluate(state).finished
-        ? "The exhibition is revealed."
-        : id
-          ? "Not this painting. A little more detail is now visible."
-          : "A little more detail is now visible.",
+    evaluate(state).finished
+      ? ""
+      : id
+        ? "Not this painting. A little more detail is now visible."
+        : "A little more detail is now visible.",
   );
   saveAndRender();
   if (evaluate(state).finished) byId("reveal").focus({ preventScroll: true });
-  else if (!missed) byId("guess").focus();
-  if (missed) {
+  else if (missed) {
     byId("guess").blur();
     if (location.hash === "#painting") byId("painting").scrollIntoView();
     else location.hash = "painting";
@@ -317,18 +317,24 @@ function renderPainting({ finished, attempts }) {
     : "A blurred painting to identify";
 }
 
-function render() {
-  const { won, finished, attempts } = evaluate(state);
+function renderDailyLink() {
   const today = dateInZone(daily.timezone);
   const todayPainting = dailyPainting(daily, today);
   const dailyDone =
     mode === "daily" && date === today
-      ? finished
+      ? evaluate(state).finished
       : savedGames(paintings, "daily").some(
-          (game) =>
-            game.painting === todayPainting && evaluate(game).finished,
-        );
+        (game) =>
+          game.painting === todayPainting && evaluate(game).finished,
+      );
   setIcon(byId("daily-link"), dailyDone ? "check" : "daily");
+}
+
+function render() {
+  const { won, finished, attempts } = evaluate(state);
+  byId("feedback").hidden = finished;
+  if (finished) announce("");
+  renderDailyLink();
   renderPainting({ finished, attempts });
   byId("artwork-actions").hidden = !finished || !imageReady;
   renderAttempts(state, painting, { won, finished, attempts });
@@ -365,7 +371,7 @@ byId("share").onclick = async () => {
   const squares = Array.from({ length: 5 }, (_, i) =>
     i >= attempts ? "⬜" : state.guesses[i] === painting.id ? "🟩" : "🟥",
   ).join("");
-  const text = `FoggyMuseum ${mode === "daily" ? "#" + exhibitionNumber(date, daily.startDate) : "· " + painting.shareId}\n🎨 ${won ? attempts : "X"}/5\n${squares}\n${challengeURL()}`;
+  const text = `Foggy Museum ${mode === "daily" ? "#" + exhibitionNumber(date, daily.startDate) : "· " + painting.shareId}\n🎨 ${won ? attempts : "X"}/5\n${squares}\n${challengeURL()}`;
   await copyAndAnnounce(
     text,
     "Your spoiler-free result has been copied.",
@@ -416,11 +422,6 @@ async function start() {
   const collection = await loadCollection();
   paintings = collection.paintings;
   daily = collection.daily;
-  if (
-    !paintings.every((item) => /^[A-Z2-9]{6}$/.test(item.shareId)) ||
-    new Set(paintings.map((item) => item.shareId)).size !== paintings.length
-  )
-    throw Error("The collection is unavailable.");
   const params = new URLSearchParams(location.search);
   mode =
     params.has("painting") || params.get("mode") === "random"
@@ -447,7 +448,6 @@ async function start() {
   document
     .querySelector('.modes [aria-current="false"]')
     .removeAttribute("aria-current");
-  const legacy = mode === "random" ? read("foggymuseum:random") : null;
   let id;
   if (mode === "daily") {
     id = dailyPainting(daily, date);
@@ -460,21 +460,17 @@ async function start() {
       );
     id = match.id;
   } else {
-    // Keep old random URLs and unfinished single-slot saves working.
-    id = legacy?.painting;
-    if (params.has("new") || !randomPool().some((item) => item.id === id)) {
-      const pool = randomPool();
-      if (!pool.length)
-        throw Error(
-          "You have identified every painting in the collection. Open a shared link to revisit a challenge.",
-        );
-      id = pool[Math.floor(Math.random() * pool.length)].id;
-    }
+    const pool = randomPool();
+    if (!pool.length)
+      throw Error(
+        "Random progress could not be reset. Please check your browser storage and try again.",
+      );
+    id = pool[Math.floor(Math.random() * pool.length)].id;
   }
+
   storageKey =
     mode === "daily" ? `foggymuseum:daily:${date}` : `foggymuseum:random:${id}`;
-  const saved =
-    read(storageKey) || (validState(legacy, paintings, id) ? legacy : null);
+  const saved = read(storageKey);
   state = validState(saved, paintings, id)
     ? saved
     : {
@@ -482,10 +478,9 @@ async function start() {
       guesses: [],
       gaveUp: false,
     };
-  delete state.visit; // Discard the old statistics identifier on restored games.
   painting = paintings.find((p) => p.id === id);
-  if (mode === "random")
-    state.frame ??= Math.floor(Math.random() * FRAME_COUNT);
+  if (mode === "random" && (!Number.isInteger(state.frame) || state.frame < 0 || state.frame >= FRAME_COUNT))
+    state.frame = Math.floor(Math.random() * FRAME_COUNT);
   showFrame(mode === "daily" ? exhibitionNumber(date, daily.startDate) - 1 : state.frame);
   byId("difficulty").textContent =
     `Estimated difficulty · ${painting.difficulty}`;
@@ -512,12 +507,18 @@ async function start() {
       }).format(new Date(date))
       : "";
   write(storageKey, state);
-  render();
   loadImage();
   let deadline = nextDailyTime(daily.timezone);
+  let clockTimer;
+  let clockDate;
   function tick() {
+    clearTimeout(clockTimer);
     const now = Date.now();
     const today = dateInZone(daily.timezone, now);
+    if (clockDate !== today) {
+      clockDate = today;
+      renderDailyLink();
+    }
     const newerExhibition = mode === "daily" && date < today;
     byId("next-exhibition-countdown").hidden = newerExhibition;
     byId("today-link").hidden = !newerExhibition;
@@ -531,13 +532,15 @@ async function start() {
     const minutes = Math.ceil((deadline - now) / 60000);
     const hours = Math.floor(minutes / 60);
     byId("countdown").textContent = `${hours}h ${String(minutes % 60).padStart(2, "0")}m`;
+    clockTimer = setTimeout(tick, 60000 - (now % 60000));
   }
   tick();
-  setInterval(tick, 1000);
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden) tick();
+    if (document.hidden) clearTimeout(clockTimer);
+    else tick();
   });
   window.addEventListener("pageshow", tick);
+  window.addEventListener("pagehide", () => clearTimeout(clockTimer));
 }
 start().catch((error) => {
   byId("image-loading").textContent = error.message;

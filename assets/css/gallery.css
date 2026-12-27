@@ -70,13 +70,13 @@
 
 .gallery-summary {
   margin: 6px 0 0;
-  font-size: 12px;
+  font-size: var(--text-label);
   color: var(--muted);
 }
 
 .share-feedback {
   margin: 0;
-  font-size: 12px;
+  font-size: var(--text-label);
   text-align: left;
 
   @media (min-width: 761px) {
@@ -161,13 +161,13 @@
 
 .long-gallery h2 {
   margin: 0;
-  font-size: 28px;
+  font-size: var(--text-title);
   letter-spacing: -0.8px;
 }
 
 .long-gallery-intro {
   margin: 8px var(--page-gutter) 26px;
-  font-size: 13px;
+  font-size: var(--text-control);
   color: var(--muted);
 }
 
@@ -186,13 +186,13 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 12px;
+  font-size: var(--text-label);
   line-height: 1.4;
 }
 
 .tier-key small {
   display: block;
-  font-size: 11px;
+  font-size: var(--text-small);
   color: var(--muted);
 }
 
@@ -213,7 +213,7 @@
 
 .remaining {
   margin: 0;
-  font: 24px/1.3 var(--font-display);
+  font: var(--text-heading)/1.3 var(--font-display);
   letter-spacing: -0.4px;
   text-align: center;
 }
@@ -407,12 +407,18 @@
 }
 
 .work-title {
-  font: 16px/1.3 var(--font-display);
+  font: var(--text-lead)/1.3 var(--font-display);
+  font-style: italic;
+}
+
+.work-label .work-artist {
+  margin-top: 6px;
+  font-size: var(--text-label);
 }
 
 .work-label .work-score {
   margin-top: 4px;
-  font-size: 11px;
+  font-size: var(--text-small);
   color: var(--muted);
 }
 
@@ -434,7 +440,7 @@
 /*____________________________________ CLOSER LOOK ____________________________________*/
 
 .work-dialog {
-  max-width: 1000px;
+  max-width: var(--content-width);
   padding: 24px;
 
   @media (min-width: 761px) {
@@ -467,4 +473,10 @@
 
 .work-stage .work-picture img {
   max-width: 100%;
+}
+
+.work-stage .work-frame:after,
+.work-stage .work-picture:before,
+.work-stage .work-picture:after {
+  content: none;
 }

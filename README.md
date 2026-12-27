@@ -25,7 +25,10 @@ and can be opened directly with `?painting=ABC234`.
   and share it with a link.
 
 Progress is saved in the browser, independently for each artwork. Random mode
-does not immediately repeat paintings already identified on the same browser.
+excludes artworks already finished in Random (identified or revealed). Once all
+artworks have been finished, the next random draw clears only Random progress and
+starts a new cycle. Daily progress and gallery pins are preserved. Opening a shared
+challenge still restores that artwork’s saved game until the next cycle starts.
 No account or personal information is required.
 
 ## Gallery and scores
@@ -77,7 +80,6 @@ assets/js/
   game.js
   frames.js
   collection.js
-  countries.js
   gallery.js
   gallery-page.js
   storage.js
@@ -91,6 +93,7 @@ assets/js/
 assets/data/
   paintings.json
   artists.json
+  countries.json
   daily.json
 assets/medias/
   paintings/
@@ -112,7 +115,7 @@ assets/medias/
   [`assets/js/storage.js`](assets/js/storage.js) handle catalogue loading and saved games.
 - [`assets/js/share.js`](assets/js/share.js) reads shared-link values and copies links or
   results to the clipboard.
-- [`assets/js/countries.js`](assets/js/countries.js) names the countries and the words that find
+- [`assets/data/countries.json`](assets/data/countries.json) names the countries and the words that find
   them in the search.
 - [`assets/js/components/`](assets/js/components/) contains the native rendering components
   used for attempts, guess history, countries and museum labels.
@@ -135,10 +138,24 @@ Add an artwork to [`assets/data/paintings.json`](assets/data/paintings.json) wit
 
 The catalogue currently contains 200 artworks.
 
+Estimate `difficulty` from recognition of the specific artwork by a non-specialist,
+not the artist’s fame, the market price or the complexity of the image:
+
+- `Easy`: widely recognisable popular icons, such as the Mona Lisa or The Great Wave.
+- `Medium`: familiar works often encountered at school, in museums or in reproductions.
+- `Hard`: works more likely to be recognised by someone with an interest in art.
+- `Expert`: less familiar works that usually require knowledge of the artist or period.
+
+These are editorial estimates, with recognition varying by country. Difficulty also
+adjusts blur and scoring, so change it deliberately. Use the existing English labels
+for `movement` (including established schools or periods when more useful), with
+consistent capitalisation. Keep `aliases` to recognised alternative or translated
+titles; accents and letter case are already ignored by search.
+
 A new artist also needs an entry in [`assets/data/artists.json`](assets/data/artists.json),
 spelled exactly as in the catalogue, with an ISO 3166 alpha-2 country code. Use the
 modern country for early artists, and two codes only when a dual nationality is well
-documented. A new country needs an entry in [`assets/js/countries.js`](assets/js/countries.js) and
+documented. A new country needs an entry in [`assets/data/countries.json`](assets/data/countries.json) and
 its flag emoji is generated from the country code.
 
 Download the usable reproduction into [`assets/medias/paintings/`](assets/medias/paintings/)
