@@ -653,7 +653,7 @@ input::placeholder {
 }
 
 .next-exhibition p {
-  margin: 7px 0 0;
+  margin: 0;
   font-size: var(--text-small);
   color: var(--muted);
 }
@@ -664,62 +664,6 @@ input::placeholder {
 
 .next-exhibition .button {
   margin-top: 14px;
-}
-
-.site-footer {
-  padding: 8px var(--page-gutter) 20px;
-  display: flex;
-  justify-content: center;
-
-  @media (min-width: 761px) {
-    padding-bottom: 24px;
-  }
-}
-
-.signature {
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  color: var(--ink);
-  font-family: "DynaPuff", system-ui, sans-serif;
-  font-size: var(--text-label);
-  font-weight: 700;
-
-  @media (min-width: 575px) {
-    font-size: var(--text-lead);
-  }
-
-  &:hover,
-  &:focus-visible {
-    color: var(--green);
-  }
-}
-
-.signature-logo {
-  width: 32px;
-  height: 32px;
-  flex: 0 0 auto;
-  overflow: visible;
-
-  @media (min-width: 575px) {
-    width: 48px;
-    height: 48px;
-  }
-}
-
-.signature-logo-pupil {
-  transform-box: fill-box;
-  transform-origin: center;
-  transition: transform var(--motion-fast) ease;
-}
-
-.signature:hover .signature-logo-pupil,
-.signature:focus-visible .signature-logo-pupil {
-  transform: translateX(30px);
-}
-
-.signature-tagline {
-  transform: scaleY(1.75) skewX(5deg);
 }
 
 #countdown {
@@ -1059,6 +1003,90 @@ dialog ol {
 .difficulty-guide dd {
   margin: 0;
   color: var(--muted);
+}
+
+/*____________________________________ FOOTER AND SIGNATURE ____________________________________*/
+
+.site-footer {
+  width: calc(100% - 2 * var(--page-gutter));
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 24px 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 20px 24px;
+  border-top: 1px solid var(--line);
+
+  @media (min-width: 761px) {
+    grid-template-columns: 1fr auto 1fr;
+  }
+
+  .signature {
+    justify-self: center;
+  }
+}
+
+.footer-description {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--text-label);
+
+  @media (min-width: 761px) {
+    grid-column: auto;
+  }
+}
+
+.footer-repository {
+  justify-self: end;
+  font-size: var(--text-label);
+}
+
+.signature {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--ink);
+  font-family: "DynaPuff", system-ui, sans-serif;
+  font-size: var(--text-label);
+  font-weight: 700;
+
+  @media (min-width: 575px) {
+    font-size: var(--text-lead);
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--green);
+  }
+}
+
+.signature-logo {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  overflow: visible;
+
+  @media (min-width: 575px) {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.signature-logo-pupil {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform var(--motion-fast) ease;
+}
+
+.signature:hover .signature-logo-pupil,
+.signature:focus-visible .signature-logo-pupil {
+  transform: translateX(30px);
+}
+
+.signature-tagline {
+  transform: scaleY(1.75) skewX(5deg);
 }
 
 @media (prefers-reduced-motion: reduce) {
