@@ -232,6 +232,10 @@ changes.
 
 ## Credits
 
+Icons from [IconSVG](https://iconsvg.xyz/).
+
+Web analytics by [GoatCounter](https://www.goatcounter.com/).
+
 The artwork reproductions are bundled with the site. Source, licence and credit
 information is preserved in the catalogue and shown in the museum label after
 reveal.
