@@ -1,5 +1,6 @@
 import { renderMuseumLabel } from "./components/museum-label.js";
-import { dailyPainting, dateInZone, evaluate } from "./game.js";
+import { evaluate } from "./game.js";
+import { dailyPainting, dateInZone } from "./daily.js";
 import {
   HIGHLIGHTS,
   TIER_FLOORS,
@@ -68,7 +69,7 @@ function openWork(work, element, onPin) {
   );
   byId("work-result").textContent =
     `${describe(work)} · ${painting.difficulty}`.toUpperCase();
-  renderMuseumLabel(painting);
+  renderMuseumLabel(byId("work-dialog"), painting);
   setButtonLabel(
     byId("work-pin"),
     work.pinned ? "Unpin from the top 3" : "Pin to the top 3",

@@ -1,8 +1,7 @@
 /*____________________________________ ATTEMPTS ____________________________________*/
 
-const byId = (id) => document.getElementById(id);
-
-export function renderAttempts(state, painting, { won, finished, attempts }) {
+export function renderAttempts(root, state, painting, { won, finished, attempts }) {
+  const byId = (id) => root.querySelector(`#${id}`);
   byId("attempts").replaceChildren();
   for (let i = 0; i < 5; i++) {
     const dot = document.createElement("span");

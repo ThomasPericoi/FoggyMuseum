@@ -1,4 +1,5 @@
-import { BLUR_SCALE, validDate } from "./game.js";
+import { BLUR_SCALE } from "./game.js";
+import { validDate } from "./daily.js";
 
 /*____________________________________ ARTIST COUNTRIES ____________________________________*/
 

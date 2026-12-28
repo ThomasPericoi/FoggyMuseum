@@ -1,9 +1,7 @@
 /*____________________________________ HISTORY ____________________________________*/
 
-const byId = (id) => document.getElementById(id);
-
-export function renderHistory(state, painting, paintings) {
-  byId("history").replaceChildren();
+export function renderHistory(root, state, painting, paintings) {
+  root.replaceChildren();
   state.guesses.forEach((id, i) => {
     const li = document.createElement("li");
     const name = document.createElement("span");
@@ -11,6 +9,6 @@ export function renderHistory(state, painting, paintings) {
     const result = document.createElement("span");
     result.textContent = id === painting.id ? "Identified" : "—";
     li.append(name, result);
-    byId("history").append(li);
+    root.append(li);
   });
 }

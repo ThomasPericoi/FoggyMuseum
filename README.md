@@ -78,16 +78,23 @@ favicon.svg
 assets/js/
   app.js
   game.js
+  daily.js
+  search.js
+  countries.js
   frames.js
   collection.js
   gallery.js
   gallery-page.js
   storage.js
   share.js
-  ascii-printer.min.js
+  vendor/
+    ascii-printer.min.js
   components/
+    artwork.js
+    autocomplete.js
+    countdown.js
     attempts.js
-    countries.js
+    icon.js
     history.js
     museum-label.js
 assets/data/
@@ -102,10 +109,11 @@ assets/medias/
   social-preview.png
 ```
 
-- [`assets/js/game.js`](assets/js/game.js) contains the pure game rules, search and
-  Paris-time daily selection.
-- [`assets/js/app.js`](assets/js/app.js) handles the interface, persistence, sharing,
-  challenge navigation and console artwork.
+- [`assets/js/game.js`](assets/js/game.js) contains the pure game rules and saved-game validation.
+- [`assets/js/daily.js`](assets/js/daily.js) handles Paris dates and daily selection.
+- [`assets/js/search.js`](assets/js/search.js) handles catalogue search and text normalisation.
+- [`assets/js/app.js`](assets/js/app.js) owns the current game state and coordinates components,
+  persistence, sharing and challenge navigation.
 - [`assets/js/gallery.js`](assets/js/gallery.js) contains the pure gallery rules: scores,
   tiers, ranking and the shared link format.
 - [`assets/js/gallery-page.js`](assets/js/gallery-page.js) hangs the gallery and handles
@@ -118,7 +126,11 @@ assets/medias/
 - [`assets/data/countries.json`](assets/data/countries.json) names the countries and the words that find
   them in the search.
 - [`assets/js/components/`](assets/js/components/) contains the native rendering components
-  used for attempts, guess history, countries and museum labels.
+  used for autocomplete, artwork loading and full-screen viewing, the countdown,
+  attempts, guess history, icons and museum labels. Components receive their DOM
+  roots or elements explicitly; interactive components report actions through callbacks.
+- [`assets/js/countries.js`](assets/js/countries.js) formats country labels and flags.
+- [`assets/js/vendor/`](assets/js/vendor/) contains the third-party ASCII printer.
 - [`assets/data/paintings.json`](assets/data/paintings.json) contains the catalogue,
   challenge IDs and artwork metadata.
 - [`assets/data/artists.json`](assets/data/artists.json) maps each artist to their country codes.

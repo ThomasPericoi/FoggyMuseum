@@ -1,21 +1,19 @@
+import { createAutocomplete } from "./components/autocomplete.js";
+import { createArtwork } from "./components/artwork.js";
+import { startCountdown } from "./components/countdown.js";
+import { validDate, dateInZone, exhibitionNumber, dailyPainting } from "./daily.js";
+import { search } from "./search.js";
 import { renderHistory } from "./components/history.js";
 import { renderAttempts } from "./components/attempts.js";
-import { countryLabels } from "./components/countries.js";
 import { renderMuseumLabel } from "./components/museum-label.js";
 import {
   BLUR,
   BLUR_SCALE,
-  validDate,
-  dateInZone,
-  nextDailyTime,
-  exhibitionNumber,
-  dailyPainting,
   evaluate,
   submit,
-  search,
   validState,
 } from "./game.js";
-import { FRAME_COUNT, frameFor } from "./frames.js";
+import { FRAME_COUNT } from "./frames.js";
 import { loadCollection } from "./collection.js";
 import { read, resetRandom, savedGames, write as store } from "./storage.js";
 import { copyText, linkValue } from "./share.js";
@@ -32,10 +30,6 @@ if (globalThis.AsciiPrinter) {
 /*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
 
 const byId = (id) => document.getElementById(id);
-for (const image of [byId("painting"), byId("artwork-fullscreen")]) {
-  image.addEventListener("contextmenu", (event) => event.preventDefault());
-  image.addEventListener("dragstart", (event) => event.preventDefault());
-}
 
 let paintings,
   daily,
@@ -44,11 +38,7 @@ let paintings,
   storageKey,
   mode,
   date,
-  matches = [],
   selected = null,
-  active = -1,
-  touchSelectionPending = false,
-  touchSelectionTimer,
   imageReady = false;
 function write(key, value) {
   if (!store(key, value)) byId("storage-warning").hidden = false;
@@ -135,140 +125,30 @@ byId("copy-link").onclick = () =>
     byId("link-feedback"),
   );
 
-/*____________________________________ SEARCH AND KEYBOARD INTERACTION ____________________________________*/
+/*____________________________________ ARTWORK COMPONENT ____________________________________*/
 
-function closeSuggestions() {
-  clearTimeout(touchSelectionTimer);
-  touchSelectionPending = false;
-  byId("suggestions").hidden = true;
-  byId("guess-dismiss").hidden = true;
-  byId("guess").setAttribute("aria-expanded", "false");
-  byId("guess").removeAttribute("aria-activedescendant");
-  active = -1;
-}
-function highlight(index) {
-  active = index;
-  [...byId("suggestions").children].forEach((el, i) =>
-    el.setAttribute("aria-selected", String(i === active)),
-  );
-  const el = byId("suggestions").children[active];
-  if (el) {
-    byId("guess").setAttribute("aria-activedescendant", el.id);
-    el.scrollIntoView({ block: "nearest" });
-  }
-}
-function choose(index) {
-  if (!imageReady || !matches[index]) return;
-  selected = matches[index].id;
-  byId("guess").value = matches[index].title;
-  closeSuggestions();
-  byId("submit").disabled = false;
-  byId("hint").textContent =
-    `${matches[index].artist} · ${matches[index].countries.map(({ name }) => name).join(", ")} · ${matches[index].date} · ${matches[index].movement}`;
-}
-function suggest() {
-  if (!state || !imageReady || evaluate(state).finished) return;
-  selected = null;
-  byId("submit").disabled = true;
-  matches = search(paintings, byId("guess").value, state.guesses);
-  byId("suggestions").replaceChildren();
-  active = -1;
-  byId("guess").removeAttribute("aria-activedescendant");
-  for (const [i, p] of matches.entries()) {
-    const item = document.createElement("li");
-    item.id = `option-${i}`;
-    item.role = "option";
-    item.setAttribute("aria-selected", "false");
-    const title = document.createElement("span");
-    title.textContent = p.title;
-    const detail = document.createElement("small");
-    detail.append(
-      `${p.artist} · `,
-      ...countryLabels(p.countries),
-      ` · ${p.date} · ${p.movement}`,
-    );
-    item.append(title, detail);
-    let touchPointerId;
-    item.onpointerdown = (event) => {
-      if (event.pointerType === "touch") {
-        clearTimeout(touchSelectionTimer);
-        touchSelectionPending = true;
-        touchPointerId = event.pointerId;
-      } else event.preventDefault();
-    };
-    item.onpointerup = (event) => {
-      if (event.pointerType !== "touch" || touchPointerId !== event.pointerId)
-        return;
-      touchPointerId = null;
-      touchSelectionTimer = setTimeout(() => {
-        touchSelectionPending = false;
-        if (document.activeElement !== byId("guess")) closeSuggestions();
-      }, 1000);
-    };
-    item.onpointercancel = () => {
-      touchPointerId = null;
-      clearTimeout(touchSelectionTimer);
-      touchSelectionPending = false;
-      if (document.activeElement !== byId("guess")) closeSuggestions();
-    };
-    item.onpointermove = () => highlight(i);
-    item.onclick = (event) => {
-      event.preventDefault();
-      event.stopPropagation();
-      clearTimeout(touchSelectionTimer);
-      touchSelectionPending = false;
-      choose(i);
-    };
-    byId("suggestions").append(item);
-  }
-  byId("suggestions").hidden = !matches.length;
-  byId("guess-dismiss").hidden = !matches.length;
-  byId("guess").setAttribute("aria-expanded", String(!!matches.length));
-  byId("hint").textContent = matches.length
-    ? "Select a painting from the collection."
-    : "No matching paintings. Try an artist, country, style or another title.";
-}
-byId("guess-dismiss").addEventListener("pointerdown", (event) => {
-  event.preventDefault();
-});
-byId("guess-dismiss").addEventListener("click", () => {
-  closeSuggestions();
-  byId("guess").blur();
-});
-byId("guess").addEventListener("input", suggest);
-byId("guess").addEventListener("focus", () => {
-  if (!selected) suggest();
-});
-byId("guess").addEventListener("blur", () => {
-  // Let a touch selection finish before the blur closes the list.
-  setTimeout(() => {
-    if (
-      !touchSelectionPending &&
-      document.activeElement !== byId("guess-dismiss")
-    ) closeSuggestions();
-  }, 0);
-});
-byId("guess").addEventListener("keydown", (e) => {
-  if (e.key === "Escape") {
-    closeSuggestions();
-    return;
-  }
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-    e.preventDefault();
-    if (byId("suggestions").hidden) suggest();
-    if (matches.length)
-      highlight(
-        active < 0
-          ? e.key === "ArrowDown"
-            ? 0
-            : matches.length - 1
-          : (active + (e.key === "ArrowDown" ? 1 : -1) + matches.length) %
-          matches.length,
-      );
-  } else if (e.key === "Enter" && !byId("suggestions").hidden && active >= 0) {
-    e.preventDefault();
-    choose(active);
-  }
+const artwork = createArtwork(
+  Object.fromEntries([
+    "painting", "painting-frame", "artwork-fullscreen", "artwork-open",
+    "artwork-close", "artwork-caption", "artwork-dialog", "image-error",
+    "image-loading", "retry-image",
+  ].map((id) => [id, byId(id)])),
+  {
+    onReady: (ready) => {
+      imageReady = ready;
+      render();
+    },
+  },
+);
+
+/*____________________________________ GUESS INPUT ____________________________________*/
+
+const autocomplete = createAutocomplete(byId("play-area"), {
+  findMatches: (query) => search(paintings, query, state.guesses),
+  onSelect: (id) => {
+    selected = id;
+    byId("submit").disabled = !id || !imageReady || evaluate(state).finished;
+  },
 });
 byId("guess-form").onsubmit = (e) => {
   e.preventDefault();
@@ -285,9 +165,7 @@ function makeGuess(id) {
   state = submit(state, id, paintings);
   if (state === previous) return;
   const missed = id !== painting.id;
-  selected = null;
-  byId("guess").value = "";
-  closeSuggestions();
+  autocomplete.reset();
   announce(
     evaluate(state).finished
       ? ""
@@ -306,15 +184,6 @@ function makeGuess(id) {
 function saveAndRender() {
   write(storageKey, state);
   render();
-}
-function renderPainting({ finished, attempts }) {
-  const blur = finished
-    ? 0
-    : BLUR[attempts] * BLUR_SCALE[painting.difficulty];
-  byId("painting").style.setProperty("--blur", `${blur}px`);
-  byId("painting").alt = finished
-    ? `${painting.title}, ${painting.artist}, ${painting.date}`
-    : "A blurred painting to identify";
 }
 
 function renderDailyLink() {
@@ -335,37 +204,30 @@ function render() {
   byId("feedback").hidden = finished;
   if (finished) announce("");
   renderDailyLink();
-  renderPainting({ finished, attempts });
+  artwork.render({
+    finished,
+    blur: finished ? 0 : BLUR[attempts] * BLUR_SCALE[painting.difficulty],
+  });
   byId("artwork-actions").hidden = !finished || !imageReady;
-  renderAttempts(state, painting, { won, finished, attempts });
+  renderAttempts(byId("attempt-line"), state, painting, { won, finished, attempts });
   byId("play-area").hidden = finished;
   byId("reveal").hidden = !finished;
   byId("see-gallery").hidden = !won || mode !== "daily";
   byId("submit").disabled = !selected || !imageReady || finished;
-  byId("guess").disabled = !imageReady || finished;
+  autocomplete.setEnabled(imageReady && !finished);
   byId("skip").disabled = !imageReady || finished;
   byId("give-up").disabled = !imageReady || finished;
-  renderHistory(state, painting, paintings);
+  renderHistory(byId("history"), state, painting, paintings);
   if (finished) {
     byId("result").textContent = won
       ? "PAINTING IDENTIFIED"
       : "ARTWORK REVEALED";
-    renderMuseumLabel(painting);
+    renderMuseumLabel(byId("reveal"), painting);
   }
 }
 
-/*____________________________________ RESULT SHARING AND ARTWORK LOADING ____________________________________*/
+/*____________________________________ RESULT SHARING ____________________________________*/
 
-byId("artwork-open").onclick = () => {
-  if (!imageReady || !evaluate(state).finished) return;
-  byId("artwork-fullscreen").src = painting.image;
-  byId("artwork-fullscreen").alt =
-    `${painting.title}, ${painting.artist}, ${painting.date}`;
-  byId("artwork-caption").textContent =
-    `${painting.title} · ${painting.artist}, ${painting.date}`;
-  byId("artwork-dialog").showModal();
-};
-byId("artwork-close").onclick = () => byId("artwork-dialog").close();
 byId("share").onclick = async () => {
   const { won, attempts } = evaluate(state);
   const squares = Array.from({ length: 5 }, (_, i) =>
@@ -379,42 +241,6 @@ byId("share").onclick = async () => {
     byId("feedback"),
   );
 };
-/** Dress the figure in frame `number` and preload its texture with the painting. */
-function showFrame(number) {
-  const { style, scale, image } = frameFor(number);
-  const figure = byId("painting-frame");
-  figure.dataset.frame = style;
-  figure.style.setProperty("--frame-scale", scale);
-  figure.style.setProperty(
-    "--frame-image",
-    `url("${new URL(image, document.baseURI)}")`,
-  );
-  new Image().src = image;
-}
-function loadImage() {
-  // Until the image is ready, disable guesses so no action can reveal stale content.
-  imageReady = false;
-  closeSuggestions();
-  render();
-  byId("painting-frame").hidden = true;
-  byId("image-error").hidden = true;
-  byId("image-loading").hidden = false;
-  byId("painting").onload = () => {
-    imageReady = true;
-    byId("image-loading").hidden = true;
-    byId("painting-frame").hidden = false;
-    render();
-  };
-  byId("painting").onerror = () => {
-    imageReady = false;
-    byId("image-loading").hidden = true;
-    byId("image-error").hidden = false;
-    render();
-  };
-  byId("painting").style.borderImageSource = `url("${painting.image}")`;
-  byId("painting").src = painting.image;
-}
-byId("retry-image").onclick = loadImage;
 
 /*____________________________________ CATALOGUE LOADING AND CHALLENGE RESTORATION ____________________________________*/
 
@@ -481,7 +307,6 @@ async function start() {
   painting = paintings.find((p) => p.id === id);
   if (mode === "random" && (!Number.isInteger(state.frame) || state.frame < 0 || state.frame >= FRAME_COUNT))
     state.frame = Math.floor(Math.random() * FRAME_COUNT);
-  showFrame(mode === "daily" ? exhibitionNumber(date, daily.startDate) - 1 : state.frame);
   byId("difficulty").textContent =
     `Estimated difficulty · ${painting.difficulty}`;
   if (mode === "random") {
@@ -507,40 +332,13 @@ async function start() {
       }).format(new Date(date))
       : "";
   write(storageKey, state);
-  loadImage();
-  let deadline = nextDailyTime(daily.timezone);
-  let clockTimer;
-  let clockDate;
-  function tick() {
-    clearTimeout(clockTimer);
-    const now = Date.now();
-    const today = dateInZone(daily.timezone, now);
-    if (clockDate !== today) {
-      clockDate = today;
-      renderDailyLink();
-    }
-    const newerExhibition = mode === "daily" && date < today;
-    byId("next-exhibition-countdown").hidden = newerExhibition;
-    byId("today-link").hidden = !newerExhibition;
-    byId("today-link").href = `?daily=${today}`;
-    const message = newerExhibition
-      ? "A new exhibition is available. You can finish your current visit."
-      : "";
-    if (byId("new-exhibition-status").textContent !== message)
-      byId("new-exhibition-status").textContent = message;
-    if (now >= deadline) deadline = nextDailyTime(daily.timezone, now);
-    const minutes = Math.ceil((deadline - now) / 60000);
-    const hours = Math.floor(minutes / 60);
-    byId("countdown").textContent = `${hours}h ${String(minutes % 60).padStart(2, "0")}m`;
-    clockTimer = setTimeout(tick, 60000 - (now % 60000));
-  }
-  tick();
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) clearTimeout(clockTimer);
-    else tick();
+  artwork.load(painting, mode === "daily" ? exhibitionNumber(date, daily.startDate) - 1 : state.frame);
+  startCountdown(document.querySelector(".next-exhibition"), {
+    timezone: daily.timezone,
+    mode,
+    date,
+    onDateChange: renderDailyLink,
   });
-  window.addEventListener("pageshow", tick);
-  window.addEventListener("pagehide", () => clearTimeout(clockTimer));
 }
 start().catch((error) => {
   byId("image-loading").textContent = error.message;
