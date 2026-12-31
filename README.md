@@ -150,13 +150,19 @@ Add an artwork to [`assets/data/paintings.json`](assets/data/paintings.json) wit
 
 The catalogue currently contains 200 artworks.
 
-Estimate `difficulty` from recognition of the specific artwork by a non-specialist,
-not the artist’s fame, the market price or the complexity of the image:
+Estimate `difficulty` from how readily a non-specialist can identify the artwork,
+using both its familiarity and visible clues:
 
 - `Easy`: widely recognisable popular icons, such as the Mona Lisa or The Great Wave.
-- `Medium`: familiar works often encountered at school, in museums or in reproductions.
-- `Hard`: works more likely to be recognised by someone with an interest in art.
-- `Expert`: less familiar works that usually require knowledge of the artist or period.
+- `Medium`: familiar works or subjects that provide a clear route to the answer.
+- `Hard`: identifying the work usually calls for a broad interest in art.
+- `Expert`: identifying the specific work usually calls for closer knowledge of an artist or movement, even for an art enthusiast.
+
+A recognisable sitter, pose or distinctive portrait can make an unfamiliar title
+accessible through search. Portraits should therefore generally sit below equally
+unfamiliar landscapes or abstract works; an obscure sitter can still justify Hard.
+Recognising an artist’s style alone is not enough when several similar works are
+in the catalogue. Do not rank works by market price or impose quotas per level.
 
 These are editorial estimates, with recognition varying by country. Difficulty also
 adjusts blur and scoring, so change it deliberately. Use the existing English labels
