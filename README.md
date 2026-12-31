@@ -48,7 +48,7 @@ times keeps its best result.
 The three best scores hang first. Players can pin up to three paintings there
 instead, and the best scores fill the places left.
 
-A shared `gallery.html?works=` link holds one digit per painting, so there is no
+A shared `gallery?works=` link holds one digit per painting, so there is no
 server or account, and the link is a snapshot. An optional `top=` lists the
 catalogue positions of the pinned paintings. Visitors do not see today's
 painting until they have finished it themselves.
