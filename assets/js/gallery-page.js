@@ -1,3 +1,4 @@
+import { track } from "./analytics.js";
 import { renderMuseumLabel } from "./components/museum-label.js";
 import { evaluate } from "./game.js";
 import { dailyPainting, dateInZone } from "./daily.js";
@@ -14,7 +15,7 @@ import {
   togglePin,
 } from "./gallery.js";
 import { loadCollection } from "./collection.js";
-import { copyText, linkValue } from "./share.js";
+import { shareVisit, linkValue } from "./share.js";
 import { read, resetRandom, savedGames, write } from "./storage.js";
 import { initializeIcons, setButtonLabel } from "./components/icon.js";
 
@@ -200,10 +201,15 @@ async function shareGallery(link) {
   url.search = new URLSearchParams(link);
   url.hash = "";
   byId("share-feedback").textContent = "";
-  const copied = await copyText(url.href, byId("share-output"));
-  byId("share-feedback").textContent = copied
+  const result = await shareVisit({
+    title: "Foggy Museum · My gallery",
+    text: "Visit my gallery on Foggy Museum.",
+    url: url.href,
+  }, byId("share-output"), byId("share-gallery"));
+  if (result === "shared" || result === "copied") track("gallery", "shared");
+  byId("share-feedback").textContent = result === "copied"
     ? "Link copied. It shows your gallery as it is today."
-    : "Copy the selected link to share your gallery.";
+    : result === "manual" ? "Copy the selected text to share your gallery." : "";
 }
 
 /*____________________________________ OPENING ____________________________________*/

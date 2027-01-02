@@ -552,10 +552,14 @@ main {
   height: var(--control-height);
   padding: 12px 44px 12px 14px;
   color: var(--ink);
-  font-size: var(--text-control);
+  font-size: var(--text-lead);
   border: 1px solid var(--control-edge);
   border-radius: 0;
   background: var(--surface);
+
+  @media (min-width: 768px) {
+    font-size: var(--text-control);
+  }
 }
 
 .guess-dismiss {

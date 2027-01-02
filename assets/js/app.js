@@ -1,3 +1,5 @@
+import "./credits.js";
+import { track } from "./analytics.js";
 import { createAutocomplete } from "./components/autocomplete.js";
 import { createArtwork } from "./components/artwork.js";
 import { startCountdown } from "./components/countdown.js";
@@ -16,16 +18,10 @@ import {
 import { FRAME_COUNT } from "./frames.js";
 import { loadCollection } from "./collection.js";
 import { read, resetRandom, savedGames, write as store } from "./storage.js";
-import { copyText, linkValue } from "./share.js";
+import { copyText, shareVisit, linkValue } from "./share.js";
 import { initializeIcons, setIcon } from "./components/icon.js";
 
 initializeIcons();
-
-/*____________________________________ ASCII CONSOLE ART ____________________________________*/
-
-if (globalThis.AsciiPrinter) {
-  globalThis.AsciiPrinter.printRandom("art");
-}
 
 /*____________________________________ STATE AND BROWSER STORAGE ____________________________________*/
 
@@ -57,7 +53,9 @@ byId("give-up").onclick = () => byId("giveup-dialog").showModal();
 byId("confirm-giveup").onclick = () => {
   byId("giveup-dialog").close();
   if (!state || !imageReady || evaluate(state).finished) return;
+  if (!state.guesses.length) track(mode, "started");
   state.gaveUp = true;
+  track(mode, "gave-up");
   saveAndRender();
   byId("reveal").focus({ preventScroll: true });
 };
@@ -110,9 +108,10 @@ function challengeURL() {
   url.hash = "";
   return url.href;
 }
-async function copyAndAnnounce(text, message, output, status) {
+async function copyAndAnnounce(text, message, output, status, action) {
   status.textContent = "";
   const copied = await copyText(text, output);
+  if (copied) track(mode, action);
   status.textContent = copied
     ? message
     : "Copy the selected text to share this challenge.";
@@ -123,6 +122,7 @@ byId("copy-link").onclick = () =>
     "Link copied. Your friends will see the same painting.",
     byId("link-output"),
     byId("link-feedback"),
+    "link-copied",
   );
 
 /*____________________________________ ARTWORK COMPONENT ____________________________________*/
@@ -164,6 +164,10 @@ function makeGuess(id) {
   const previous = state;
   state = submit(state, id, paintings);
   if (state === previous) return;
+  if (!previous.guesses.length) track(mode, "started");
+  if (id === null) track(mode, "glimpse-skipped");
+  const { won, finished } = evaluate(state);
+  if (finished) track(mode, won ? "won" : "lost");
   const missed = id !== painting.id;
   autocomplete.reset();
   announce(
@@ -234,12 +238,12 @@ byId("share").onclick = async () => {
     i >= attempts ? "⬜" : state.guesses[i] === painting.id ? "🟩" : "🟥",
   ).join("");
   const text = `Foggy Museum ${mode === "daily" ? "#" + exhibitionNumber(date, daily.startDate) : "· " + painting.shareId}\n🎨 ${won ? attempts : "X"}/5\n${squares}\n${challengeURL()}`;
-  await copyAndAnnounce(
-    text,
-    "Your spoiler-free result has been copied.",
-    byId("share-text"),
-    byId("feedback"),
-  );
+  const result = await shareVisit({
+    title: "Foggy Museum",
+    text: text.slice(0, text.lastIndexOf("\n")),
+    url: challengeURL(),
+  }, byId("share-text"), byId("share"));
+  if (result === "shared" || result === "copied") track(mode, "shared");
 };
 
 /*____________________________________ CATALOGUE LOADING AND CHALLENGE RESTORATION ____________________________________*/

@@ -53,3 +53,23 @@ export async function copyText(text, output) {
     return true;
   }
 }
+
+/** Prefer the native share sheet, then offer clipboard or manual copying. */
+export async function shareVisit({ title, text, url }, output, button) {
+  output.hidden = true;
+  button.disabled = true;
+  try {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, text, url });
+        return "shared";
+      } catch (error) {
+        if (error.name === "AbortError") return "cancelled";
+      }
+    }
+    return await copyText([text, url].filter(Boolean).join("\n"), output)
+      ? "copied" : "manual";
+  } finally {
+    button.disabled = false;
+  }
+}

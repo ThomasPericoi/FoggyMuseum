@@ -5,6 +5,8 @@ then discover the artwork, its artist and its museum label.
 
 **[Play Foggy Museum](https://foggy-museum.thomaspericoi.com/)**
 
+[![Foggy Museum logo behind a blurred Mona Lisa](assets/medias/social-preview.png)](https://foggy-museum.thomaspericoi.com/)
+
 ## How to play
 
 **Daily** gives every player the same artwork. A new exhibition starts at
@@ -77,6 +79,7 @@ assets/css/gallery.css
 favicon.svg
 assets/js/
   app.js
+  analytics.js
   game.js
   daily.js
   search.js
