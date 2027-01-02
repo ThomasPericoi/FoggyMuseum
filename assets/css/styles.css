@@ -1,3 +1,55 @@
+/*____________________________________ FONTS ____________________________________*/
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans/dm-sans-variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Libre Baskerville";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/libre-baskerville/libre-baskerville-italic-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Libre Baskerville";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/libre-baskerville/libre-baskerville-italic-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Libre Baskerville";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/libre-baskerville/libre-baskerville-normal-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Libre Baskerville";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/libre-baskerville/libre-baskerville-normal-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "DynaPuff";
+  src: url("../fonts/dynapuff/dynapuff-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 /*____________________________________ SETTINGS ____________________________________*/
 
 :root {
@@ -10,8 +62,9 @@
   --ink: #282d29;
   --green: #214c3b;
   --muted: #62685f;
-  --font-body: Arial, Helvetica, sans-serif;
-  --font-display: Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-display: "Libre Baskerville", serif;
+  --font-signature: "DynaPuff", system-ui;
   --text-micro: 0.5625rem;
   --text-caption: 0.625rem;
   --text-small: 0.6875rem;
@@ -119,7 +172,7 @@ textarea:focus-visible {
   border-bottom: 1px solid var(--line);
   gap: 12px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     flex-direction: row;
     padding: 30px var(--page-gutter);
     gap: 24px;
@@ -134,7 +187,7 @@ textarea:focus-visible {
   font-size: var(--text-heading);
   letter-spacing: -1.3px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     font-size: var(--text-display);
   }
 
@@ -216,7 +269,7 @@ h1 {
   margin: 0;
   letter-spacing: -1px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     font-size: var(--text-display);
     letter-spacing: -1.5px;
   }
@@ -226,7 +279,7 @@ h2 {
   font-size: var(--text-title);
   margin: 8px 0 16px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     font-size: var(--text-display);
   }
 }
@@ -249,7 +302,7 @@ main {
   gap: 12px;
   border-bottom: 1px solid var(--line);
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     gap: 20px;
   }
 }
@@ -261,7 +314,7 @@ main {
   font-size: var(--text-micro);
   letter-spacing: 1px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     gap: 12px;
     font-size: var(--text-caption);
     letter-spacing: 1.4px;
@@ -275,7 +328,7 @@ main {
   letter-spacing: 0;
   font-size: var(--text-small);
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     display: initial;
   }
 }
@@ -285,7 +338,7 @@ main {
   gap: 16px;
   align-self: stretch;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     gap: 24px;
   }
 }
@@ -376,7 +429,7 @@ main {
     font-size: var(--text-label);
   }
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     align-items: center;
     gap: 12px;
 
@@ -402,7 +455,7 @@ main {
   border-image: none 1 stretch;
   filter: blur(var(--blur, 34px));
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     max-height: 480px;
   }
 
@@ -425,7 +478,7 @@ main {
   max-width: 520px;
   margin: 0 auto;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     max-width: var(--form-width);
   }
 }
@@ -438,7 +491,7 @@ main {
   color: var(--muted);
   font-size: var(--text-small);
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     margin: 18px 0 26px;
   }
 }
@@ -472,7 +525,7 @@ main {
   font-size: var(--text-heading);
   letter-spacing: -0.4px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     margin-bottom: 18px;
     font-size: var(--text-display);
   }
@@ -483,7 +536,7 @@ main {
   flex-direction: column;
   gap: 10px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     flex-direction: row;
   }
 }
@@ -687,7 +740,7 @@ input::placeholder {
   text-align: center;
   border-top: 1px solid var(--line);
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     padding: 26px 0;
   }
 }
@@ -715,7 +768,7 @@ input::placeholder {
   padding: 4px 0 0 18px;
   border-left: 2px solid var(--green);
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     padding-left: 25px;
   }
 }
@@ -758,7 +811,7 @@ input::placeholder {
   &>* {
     flex: 1 1 140px;
 
-    @media (min-width: 761px) {
+    @media (min-width: 768px) {
       flex: 0 1 auto;
     }
   }
@@ -785,7 +838,7 @@ dialog {
   background: var(--paper);
   overflow: auto;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     padding: 40px;
   }
 
@@ -825,7 +878,7 @@ dialog {
   justify-content: space-between;
   gap: 14px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     gap: 16px;
   }
 }
@@ -833,7 +886,7 @@ dialog {
 .random-controls .text-button {
   font-size: var(--text-small);
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     font-size: var(--text-label);
   }
 }
@@ -919,7 +972,7 @@ dialog ol {
   flex-wrap: wrap;
   gap: 4px 12px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     gap: 12px 24px;
   }
 }
@@ -929,7 +982,7 @@ dialog ol {
   align-items: center;
   gap: 14px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     gap: 16px;
   }
 }
@@ -943,7 +996,8 @@ dialog ol {
 #painting-code {
   margin-left: 8px;
   color: var(--ink);
-  font: var(--text-label) monospace;
+  font: var(--text-label) var(--font-body);
+  font-variant-numeric: tabular-nums;
   letter-spacing: 1px;
 }
 
@@ -983,7 +1037,7 @@ dialog ol {
   align-items: center;
   gap: 24px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     padding: 48px 0 56px;
     grid-template-columns: minmax(0, 1.35fr) minmax(300px, 1fr);
     gap: clamp(32px, 5vw, 64px);
@@ -1060,8 +1114,8 @@ dialog ol {
   gap: 20px 24px;
   border-top: 1px solid var(--line);
 
-  @media (min-width: 761px) {
-    grid-template-columns: 1fr auto 1fr;
+  @media (min-width: 768px) {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
     justify-items: stretch;
     text-align: left;
   }
@@ -1077,11 +1131,16 @@ dialog ol {
   font-size: var(--text-label);
 }
 
-.footer-repository {
+.footer-links {
   font-size: var(--text-label);
+  text-wrap: balance;
 
-  @media (min-width: 761px) {
-    justify-self: end;
+  & a {
+    white-space: nowrap;
+  }
+
+  @media (min-width: 768px) {
+    text-align: right;
   }
 }
 
@@ -1090,11 +1149,11 @@ dialog ol {
   display: inline-flex;
   align-items: center;
   color: var(--ink);
-  font-family: "DynaPuff", system-ui, sans-serif;
-  font-size: var(--text-label);
+  font-family: var(--font-signature);
+  font-size: calc(2.5rem / 3);
   font-weight: 700;
 
-  @media (min-width: 575px) {
+  @media (min-width: 768px) {
     font-size: var(--text-lead);
   }
 
@@ -1105,15 +1164,10 @@ dialog ol {
 }
 
 .signature-logo {
-  width: 32px;
-  height: 32px;
+  width: 3em;
+  height: 3em;
   flex: 0 0 auto;
   overflow: visible;
-
-  @media (min-width: 575px) {
-    width: 48px;
-    height: 48px;
-  }
 }
 
 .signature-logo-pupil {

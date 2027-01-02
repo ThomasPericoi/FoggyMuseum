@@ -28,3 +28,9 @@ granted by this project.
 
 Rights holders who believe that material has been used improperly may contact
 the project maintainer to request a correction, attribution, or removal.
+
+## FONTS
+
+DM Sans, Libre Baskerville and DynaPuff (weight 700) are bundled locally under
+the SIL Open Font License 1.1. Each family’s directory in assets/fonts/ contains
+its OFL.txt copyright notice and full license.

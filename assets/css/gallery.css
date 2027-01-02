@@ -4,7 +4,7 @@
   flex-wrap: wrap;
   gap: 0 24px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     gap: 24px;
   }
 }
@@ -79,7 +79,7 @@
   font-size: var(--text-label);
   text-align: left;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     text-align: right;
   }
 
@@ -108,7 +108,7 @@
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
   gap: 0 24px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     row-gap: 8px;
   }
 }
@@ -119,7 +119,7 @@
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 356px), 1fr));
 
   &[data-count="3"] {
-    @media (min-width: 1160px) {
+    @media (min-width: 1200px) {
       --widest: 1.05;
       grid-template-columns: 1fr 1.25fr 1fr;
     }
@@ -127,7 +127,7 @@
     & .work:first-child {
       grid-column: 1 / -1;
 
-      @media (min-width: 1160px) {
+      @media (min-width: 1200px) {
         --box: 290px;
         --widest: 1.2;
         grid-area: 1 / 2;
@@ -135,7 +135,7 @@
     }
 
     & .work:nth-child(2) {
-      @media (min-width: 1160px) {
+      @media (min-width: 1200px) {
         grid-area: 1 / 1;
       }
     }
@@ -274,7 +274,7 @@
   justify-content: center;
   text-align: center;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     min-height: calc(var(--box) + 246px);
     padding: 84px 0 0;
   }
@@ -432,7 +432,7 @@
 .veiled {
   padding-top: 0;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     padding-top: 84px;
   }
 }
@@ -443,7 +443,7 @@
   max-width: var(--content-width);
   padding: 24px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     padding: 40px;
   }
 }
@@ -454,7 +454,7 @@
   align-items: center;
   gap: 28px;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     grid-template-columns: minmax(0, 1.2fr) minmax(260px, 1fr);
     gap: 40px;
   }
@@ -466,7 +466,7 @@
   display: flex;
   justify-content: center;
 
-  @media (min-width: 761px) {
+  @media (min-width: 768px) {
     --box: min(56vh, 460px);
   }
 }
