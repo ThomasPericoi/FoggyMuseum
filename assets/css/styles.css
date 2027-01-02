@@ -865,6 +865,21 @@ textarea {
   border: 1px solid var(--line);
 }
 
+.visit-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.more-games {
+  width: 100%;
+  margin-top: 6px;
+}
+
+
 /*____________________________________ DIALOGS AND ACCESSIBILITY ____________________________________*/
 
 dialog {

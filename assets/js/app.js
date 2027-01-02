@@ -218,6 +218,7 @@ function render() {
   byId("play-area").hidden = finished;
   byId("reveal").hidden = !finished;
   byId("see-gallery").hidden = !won || mode !== "daily";
+  byId("more-games").hidden = !won;
   byId("submit").disabled = !selected || !imageReady || finished;
   autocomplete.setEnabled(imageReady && !finished);
   byId("skip").disabled = !imageReady || finished;
