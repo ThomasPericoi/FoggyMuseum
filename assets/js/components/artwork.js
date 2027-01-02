@@ -12,6 +12,7 @@ export function createArtwork(elements, { onReady }) {
   function render(view) {
     finished = view.finished;
     const { blur } = view;
+    byId("painting-frame").style.setProperty("--fog-density", finished ? 0 : Math.min(blur / 38, 1) * 0.45);
     byId("painting").style.setProperty("--blur", `${blur}px`);
     byId("painting").alt = finished
       ? `${painting.title}, ${painting.artist}, ${painting.date}`

@@ -186,6 +186,7 @@ function makeGuess(id) {
   }
 }
 function saveAndRender() {
+  byId("reveal").classList.toggle("is-discovered", evaluate(state).finished);
   write(storageKey, state);
   render();
 }

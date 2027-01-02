@@ -53,15 +53,15 @@
 /*____________________________________ SETTINGS ____________________________________*/
 
 :root {
-  --paper: #f5f1e8;
-  --surface: #fcfaf5;
+  --paper: #f0f1e9;
+  --surface: #fafbf5;
   --control-edge: #b7bcaf;
   --green-hover: #153a2d;
   --motion-fast: 180ms;
   --action-hover: #e8ebe3;
   --ink: #282d29;
-  --green: #214c3b;
-  --muted: #62685f;
+  --green: #193f32;
+  --muted: #60695f;
   --font-body: "DM Sans", sans-serif;
   --font-display: "Libre Baskerville", serif;
   --font-signature: "DynaPuff", system-ui;
@@ -80,8 +80,10 @@
   --form-width: 620px;
   --control-height: 48px;
   --page-gutter: clamp(20px, 4vw, 40px);
-  --line: #d5d1c4;
-  --brass: #9a8458;
+  --line: #cfd5c9;
+  --brass: #95805b;
+  --fog: #b6c5b6;
+  --motion-reveal: 900ms;
 
   @media (min-width: 1200px) {
     --content-width: 1120px;
@@ -371,6 +373,8 @@ main {
 }
 
 .artwork-frame {
+  position: relative;
+  isolation: isolate;
   --frame-width: min(clamp(10px, 1.6vw + 6px, 28px) * var(--frame-scale), 6vh);
   --frame-drop: calc(var(--frame-width) * 0.25);
   max-width: 100%;
@@ -389,6 +393,21 @@ main {
     --frame-float: 1px 2px 3px rgba(0, 0, 0, 0.45);
   }
 }
+
+/* The haze stays behind the frame, leaving the painting’s clues untouched. */
+.artwork-frame::before {
+  content: "";
+  position: absolute;
+  inset: -18px;
+  z-index: -1;
+  border-radius: 44% 56% 58% 42%;
+  box-shadow: 0 0 32px 20px var(--fog), 14px 10px 52px 24px var(--fog);
+  filter: blur(18px);
+  opacity: var(--fog-density, 0);
+  pointer-events: none;
+  transition: opacity var(--motion-reveal) ease;
+}
+
 
 .painting-clip {
   position: relative;
@@ -454,6 +473,7 @@ main {
   border: var(--bleed) solid transparent;
   border-image: none 1 stretch;
   filter: blur(var(--blur, 34px));
+  transition: filter var(--motion-reveal) ease;
 
   @media (min-width: 768px) {
     max-height: 480px;
@@ -770,12 +790,27 @@ input::placeholder {
 
 .museum-label {
   padding: 4px 0 0 18px;
-  border-left: 2px solid var(--green);
+  border-left: 2px solid var(--brass);
 
   @media (min-width: 768px) {
     padding-left: 25px;
   }
 }
+
+#reveal.is-discovered {
+  animation: artwork-discovery var(--motion-reveal) ease both;
+}
+
+@keyframes artwork-discovery {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.museum-label h2 {
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
 
 .artist {
   margin: 0 0 8px;
